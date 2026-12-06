@@ -155,14 +155,31 @@ def fallback_summary(item):
     return desc[:140] if desc else f"{item['title']} ({item['source']})"
 
 
+def discover_gemini_model(api_key):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
+    req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    candidates = [
+        m.get("name", "").removeprefix("models/")
+        for m in data.get("models", [])
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+        and "flash" in m.get("name", "").lower()
+    ]
+    for pref in ("gemini-2.5-flash", "gemini-3-flash-preview"):
+        if pref in candidates:
+            return pref
+    if candidates:
+        return candidates[0]
+    raise RuntimeError("No flash model supporting generateContent found")
+
+
 def gemini_summarize_batch(items):
     if not items:
         return []
     if not GEMINI_KEY:
         print("Gemini error: GEMINI_API_KEY is not set", file=sys.stderr)
-        out = [fallback_summary(it) for it in items]
-        out[0] += " [Err: NO_KEY]"
-        return out
+        return [fallback_summary(it) for it in items]
 
     entries = []
     for idx, it in enumerate(items):
@@ -183,42 +200,36 @@ def gemini_summarize_batch(items):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
     }
-    models = ["gemini-2.5-flash", "gemini-2.0-flash"]
     data = json.dumps(payload).encode("utf-8")
-    last_err = "UNKNOWN"
-    for model in models:
+    try:
+        model = discover_gemini_model(GEMINI_KEY)
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             "?key=" + GEMINI_KEY
         )
-        try:
-            req = urllib.request.Request(
-                url,
-                data=data,
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            with urllib.request.urlopen(req, timeout=60) as r:
-                res = json.loads(r.read().decode("utf-8"))
-            text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
-            parsed = {}
-            for line in text.splitlines():
-                m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
-                if m:
-                    parsed[int(m.group(1))] = m.group(2).strip()
-            if len(parsed) < len(items) // 2:
-                raise ValueError(f"Parsed only {len(parsed)}/{len(items)} lines. Raw: {text[:300]}")
-            return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
-        except urllib.error.HTTPError as e:
-            body = e.read().decode("utf-8", errors="replace")
-            last_err = f"HTTP_{e.code}"
-            print(f"Gemini API HTTP error ({model}) {e.code}: {body}", file=sys.stderr)
-        except Exception as e:
-            last_err = type(e).__name__
-            print(f"Gemini error ({model}): {e}", file=sys.stderr)
-    out = [fallback_summary(it) for it in items]
-    out[0] += f" [Err: {last_err}]"
-    return out
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=60) as r:
+            res = json.loads(r.read().decode("utf-8"))
+        text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
+        parsed = {}
+        for line in text.splitlines():
+            m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
+            if m:
+                parsed[int(m.group(1))] = m.group(2).strip()
+        if len(parsed) < len(items) // 2:
+            raise ValueError(f"Parsed only {len(parsed)}/{len(items)} lines. Raw: {text[:300]}")
+        return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        print(f"Gemini API HTTP error {e.code}: {body}", file=sys.stderr)
+    except Exception as e:
+        print(f"Gemini error: {e}", file=sys.stderr)
+    return [fallback_summary(it) for it in items]
 
 
 def categorize(title):
