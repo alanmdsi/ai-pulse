@@ -160,7 +160,9 @@ def gemini_summarize_batch(items):
         return []
     if not GEMINI_KEY:
         print("Gemini error: GEMINI_API_KEY is not set", file=sys.stderr)
-        return [fallback_summary(it) for it in items]
+        out = [fallback_summary(it) for it in items]
+        out[0] += " [Err: NO_KEY]"
+        return out
 
     entries = []
     for idx, it in enumerate(items):
@@ -180,10 +182,10 @@ def gemini_summarize_batch(items):
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.4},
     }
     models = ["gemini-2.5-flash", "gemini-2.0-flash"]
     data = json.dumps(payload).encode("utf-8")
+    last_err = "UNKNOWN"
     for model in models:
         url = (
             f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -209,10 +211,14 @@ def gemini_summarize_batch(items):
             return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", errors="replace")
+            last_err = f"HTTP_{e.code}"
             print(f"Gemini API HTTP error ({model}) {e.code}: {body}", file=sys.stderr)
         except Exception as e:
+            last_err = type(e).__name__
             print(f"Gemini error ({model}): {e}", file=sys.stderr)
-    return [fallback_summary(it) for it in items]
+    out = [fallback_summary(it) for it in items]
+    out[0] += f" [Err: {last_err}]"
+    return out
 
 
 def categorize(title):
