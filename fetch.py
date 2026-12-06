@@ -10,7 +10,7 @@ import urllib.request
 from datetime import datetime, timezone, timedelta
 
 DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 TH = timezone(timedelta(hours=7))
 
 SOURCES = {
@@ -231,7 +231,11 @@ TH_FIXES = (
     ("ตัวแทน", "Agent"),
     ("การเข้ารหัส", "เขียนโค้ด"),
     ("เซฟเทนเซอร์", "safetensors"),
+    ("ตัวป้องกัน", "safetensors"),
     ("ข่าวแฮ็กเกอร์", "Hacker News"),
+    ("พร้อมจ่าย", "Prompt"),
+    ("พร้อมรับเงิน", "Prompt"),
+    ("รูปภาพข้อความเป็นข้อความ", "Image-Text-to-Text"),
 )
 
 
@@ -254,8 +258,16 @@ def google_translate_th(text):
 
 
 def fallback_summary(item):
+    source = item.get("source", "")
     desc = item.get("description", "")
-    raw_text = desc[:180] if desc else f"{item['title']} ({item['source']})"
+    if source in ("Hacker News", "HN Indie") and not desc:
+        return f"{item['title']} ({source})"
+    if source == "OpenRouter" and " — " in desc:
+        meta, body = desc.split(" — ", 1)
+        return f"{meta} | {google_translate_th(body)}"
+    if source == "Hugging Face" and desc:
+        return desc
+    raw_text = desc[:180] if desc else f"{item['title']} ({source})"
     return google_translate_th(raw_text)
 
 
@@ -308,6 +320,7 @@ def gemini_summarize_batch(items):
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.2},
     }
     data = json.dumps(payload).encode("utf-8")
     try:
