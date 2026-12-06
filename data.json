@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T21:05:29.345725+07:00",
+  "generated_at": "2026-12-06T21:08:43.276768+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "source": "Hacker News",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 1159,
+        "score": 1160,
         "summary_th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 135,
+        "score": 138,
         "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 246,
+        "score": 247,
         "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
@@ -76,7 +76,7 @@
         "title": "Folkbench/folkbench",
         "source": "GitHub",
         "url": "https://github.com/Folkbench/folkbench",
-        "score": 6480,
+        "score": 6481,
         "summary_th": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。"
       },
       {
@@ -92,14 +92,14 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 403,
+        "score": 404,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 443,
+        "score": 444,
         "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
       },
       {
@@ -110,25 +110,25 @@
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "Drix10/ai-resources",
+        "title": "call518/MCP-OpenStack-Ops",
         "source": "GitHub",
-        "url": "https://github.com/Drix10/ai-resources",
-        "score": 136,
-        "summary_th": "100,000+ AI briefings in 41 categories: models, dev tools, agents, research, funding. New briefings are fact-checked against their source po"
+        "url": "https://github.com/call518/MCP-OpenStack-Ops",
+        "score": 54,
+        "summary_th": "100+ OpenStack tools for AI agents via MCP: compute, network, storage, identity, Heat, Octavia load balancing and Gnocchi telemetry. Read-on"
       },
       {
-        "title": "NodeDB-Lab/nodedb",
+        "title": "nightly-labs/openbot",
         "source": "GitHub",
-        "url": "https://github.com/NodeDB-Lab/nodedb",
-        "score": 258,
-        "summary_th": "The memory & storage database engine for AI agents. Multi-model, edge-to-cloud, PostgreSQL-compatible. Supports graph, vector, array, timese"
+        "url": "https://github.com/nightly-labs/openbot",
+        "score": 14703,
+        "summary_th": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharin"
       },
       {
-        "title": "dragonked2/alphacode",
+        "title": "sleep2agi/agent-network",
         "source": "GitHub",
-        "url": "https://github.com/dragonked2/alphacode",
-        "score": 749,
-        "summary_th": "Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ "
+        "url": "https://github.com/sleep2agi/agent-network",
+        "score": 127,
+        "summary_th": "助力搭建你的数字 AI 员工军团 — 多 Agent 一行命令组网协作。Claude Code / Claude Agent SDK / Codex / Grok Build 4 runtime + 8+ 家 LLM（Anthropic / OpenAI / xAI / Mini"
       }
     ],
     "Game/App": [
