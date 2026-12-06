@@ -165,8 +165,13 @@ MOCK = {
 TH_FIXES = (
     ("กอดหน้า", "Hugging Face"),
     ("หม้อแปลงประโยค", "Sentence-Transformers"),
+    ("Transformersไฟฟ้า", "Transformers"),
     ("หม้อแปลง", "Transformers"),
     ("ตัวแทน AI", "AI Agent"),
+    ("ตัวแทน", "Agent"),
+    ("การเข้ารหัส", "เขียนโค้ด"),
+    ("เซฟเทนเซอร์", "safetensors"),
+    ("ข่าวแฮ็กเกอร์", "Hacker News"),
 )
 
 
