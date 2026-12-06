@@ -15,7 +15,7 @@ TH = timezone(timedelta(hours=7))
 
 SOURCES = {
     "hackernews": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "huggingface": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=12",
+    "huggingface": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=8",
     "github_trending": "https://github-trending-api.now.sh/repositories",
 }
 
@@ -61,18 +61,30 @@ def fetch_hn(limit=6):
     return items
 
 
-def fetch_hf(limit=6):
+def fetch_hf(limit=8):
     items = []
     try:
         models = json.loads(http_get(SOURCES["huggingface"]))[:limit]
         for m in models:
+            model_id = m.get("modelId", "")
+            pipeline = m.get("pipeline_tag") or ""
+            tags = [t for t in (m.get("tags") or []) if not t.startswith(("license:", "arxiv:", "region:"))][:5]
+            downloads = m.get("downloads", 0) or 0
+            parts = []
+            if pipeline:
+                parts.append(f"Task: {pipeline}")
+            if tags:
+                parts.append(f"Tags: {', '.join(tags)}")
+            if downloads:
+                parts.append(f"Downloads: {downloads:,}")
             items.append(
                 {
-                    "title": m.get("modelId", ""),
+                    "title": model_id,
+                    "description": " | ".join(parts),
                     "source": "Hugging Face",
-                    "url": f"https://huggingface.co/{m.get('modelId','')}",
-                    "download_url": f"https://huggingface.co/{m.get('modelId','')}/tree/main",
-                    "score": m.get("downloads", 0) or m.get("likes", 0),
+                    "url": f"https://huggingface.co/{model_id}",
+                    "download_url": f"https://huggingface.co/{model_id}/tree/main",
+                    "score": downloads or m.get("likes", 0),
                 }
             )
     except Exception as e:
@@ -150,6 +162,14 @@ MOCK = {
 }
 
 
+TH_FIXES = (
+    ("กอดหน้า", "Hugging Face"),
+    ("หม้อแปลงประโยค", "Sentence-Transformers"),
+    ("หม้อแปลง", "Transformers"),
+    ("ตัวแทน AI", "AI Agent"),
+)
+
+
 def google_translate_th(text):
     if not text:
         return ""
@@ -159,8 +179,10 @@ def google_translate_th(text):
         req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
         with urllib.request.urlopen(req, timeout=10) as r:
             res = json.loads(r.read().decode("utf-8"))
-        translated = "".join(seg[0] for seg in res[0] if seg and seg[0])
-        return translated.strip() or text
+        translated = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
+        for bad, good in TH_FIXES:
+            translated = translated.replace(bad, good)
+        return translated or text
     except Exception as e:
         print(f"Translate fallback error: {e}", file=sys.stderr)
         return text
@@ -212,10 +234,10 @@ def gemini_summarize_batch(items):
         entries.append(line)
 
     prompt = (
-        f"Summarize each of the {len(items)} items below into 1 concise, natural Thai sentence. "
-        "Translate any English or Chinese descriptions into Thai, keeping technical terms in English "
-        "(e.g., CLI, Agent, LLM, Token, Repo, Workflow, Benchmark). "
-        "Explain what it does and how it saves time or makes money. "
+        f"Summarize each of the {len(items)} items below into 1-2 crisp, natural Thai sentences. "
+        "Explain what the tool/model does and its practical, coding, or money-making value. "
+        "Strictly keep proper nouns and technical terms in English "
+        "(Hugging Face, Transformers, CLI, Agent, LLM, Token, Repo, Workflow, OpenAI, Claude, Gemini). "
         "Output ONLY a numbered list matching the exact input numbers (0. ... 1. ... etc.), one item per line.\n\n"
         + "\n".join(entries)
     )
@@ -224,9 +246,8 @@ def gemini_summarize_batch(items):
     }
     data = json.dumps(payload).encode("utf-8")
     try:
-        model = discover_gemini_model(GEMINI_KEY)
         url = (
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
             "?key=" + GEMINI_KEY
         )
         req = urllib.request.Request(
