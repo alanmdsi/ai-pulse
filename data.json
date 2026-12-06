@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-07T00:55:27.756121+07:00",
+  "generated_at": "2026-12-07T00:57:37.740184+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 311,
+        "score": 317,
         "summary_th": "LLM UI กลิ่นและวิธีหลีกเลี่ยง (Hacker News)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 173,
+        "score": 177,
         "summary_th": "CFO ของ OpenAI เผย \"อัตราการแสดงโฆษณา $3B\" ได้รับการปรับเป็นรายปีในหนึ่งวัน (Hacker News)"
       },
       {
         "title": "Mid-conversation system instructions in the Gemini API",
         "source": "Hacker News",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "score": 5,
+        "score": 6,
         "summary_th": "คำแนะนำระบบการสนทนากลางใน Gemini API (Hacker News)"
+      },
+      {
+        "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+        "source": "Hacker News",
+        "url": "https://opsh.dev/",
+        "score": 3,
+        "summary_th": "แสดง HN: Opsh – ผู้ช่วย AI เทอร์มินัลสำหรับเซิร์ฟเวอร์ Linux บน SSH (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 194,
+        "score": 195,
         "summary_th": "การบรรยายที่ Stanford: Dr. Don Knuth – Claude และศิลปะการเขียนโปรแกรมคอมพิวเตอร์ (Hacker News)"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "source": "Hacker News",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 300,
-        "summary_th": "ฉันมอบโดรนราคา $100 ให้กับ Claude พร้อมคำแนะนำบางอย่าง (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
@@ -83,7 +83,7 @@
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
         "score": 1876298,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การเลิกจ้าง | ดาวน์โหลด: 1,876,298"
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การระเหย | ดาวน์โหลด: 1,876,298"
       },
       {
         "title": "ibm-granite/granite-docling-v2-2b",
@@ -123,7 +123,7 @@
         "url": "https://github.com/inoio/agents-sandbox",
         "download_url": "https://github.com/inoio/agents-sandbox/releases",
         "score": 93,
-        "summary_th": "แซนด์บ็อกซ์สำหรับเอเจนต์เขียนโค้ด AI (Claude Code, opencode, pi): รันแต่ละโปรเจ็กต์ใน microVM ที่แยกออกมาพร้อมการแทรกความลับฝั่งโฮสต์ ลินุกซ์/KVM และ macOS"
+        "summary_th": "แซนด์บ็อกซ์สำหรับเอเจนต์เขียนโค้ด AI (Claude Code, opencode, pi): รันแต่ละโปรเจ็กต์ใน microVM ที่แยกเดี่ยวพร้อมการแทรกความลับฝั่งโฮสต์ ลินุกซ์/KVM และ macOS"
       }
     ],
     "AI Agent": [
@@ -131,8 +131,16 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 477,
+        "score": 478,
         "summary_th": "บทเรียนอันขมขื่นสำหรับความทรงจำของAgent (Hacker News)"
+      },
+      {
+        "title": "unslothai/unsloth",
+        "source": "GitHub",
+        "url": "https://github.com/unslothai/unsloth",
+        "download_url": "https://github.com/unslothai/unsloth/releases",
+        "score": 81556,
+        "summary_th": "UI ภายในเครื่องเพื่อรันและฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
       },
       {
         "title": "mob3net/mob3",
@@ -143,20 +151,12 @@
         "summary_th": "MOB3 เป็นเว็บเบราว์เซอร์เทอร์มินัลที่สร้างขึ้นสำหรับผู้ที่ชื่นชอบ Vim และAI Agent"
       },
       {
-        "title": "unslothai/unsloth",
+        "title": "wrong-nebula/forma",
         "source": "GitHub",
-        "url": "https://github.com/unslothai/unsloth",
-        "download_url": "https://github.com/unslothai/unsloth/releases",
-        "score": 81555,
-        "summary_th": "UI ภายในเครื่องเพื่อเรียกใช้และฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
-      },
-      {
-        "title": "eugeniughelbur/obsidian-second-brain",
-        "source": "GitHub",
-        "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
-        "download_url": "https://github.com/eugeniughelbur/obsidian-second-brain/releases",
-        "score": 5583,
-        "summary_th": "หน่วยความจำถาวรสำหรับ Claude Code, Codex และเอเจนต์ AI อีก 6 ตัว ซึ่งจัดเก็บไว้ใน Obsidian vault ของคุณ ใหม่: Crew, สมุดบันทึกที่ใช้ร่วมกันหนึ่งเล่ม เช่น Claude Code, Codex, Cursor และ Gro"
+        "url": "https://github.com/wrong-nebula/forma",
+        "download_url": "https://github.com/wrong-nebula/forma/releases",
+        "score": 10966,
+        "summary_th": "การเขียนใหม่แบบ pure-Rust ขนาด 1.2 MB ของ Blender แบบไม่มีหัวที่สร้างขึ้นสำหรับเอเจนต์ AI — กลไกการสร้างแบบจำลอง 3D B-rep, CLI และเซิร์ฟเวอร์ MCP"
       }
     ],
     "Game/App": [
