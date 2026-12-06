@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-07T00:57:37.740184+07:00",
+  "generated_at": "2026-12-07T01:10:23.365095+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 317,
-        "summary_th": "LLM UI กลิ่นและวิธีหลีกเลี่ยง (Hacker News)"
-      },
-      {
-        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-        "source": "Hacker News",
-        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 177,
-        "summary_th": "CFO ของ OpenAI เผย \"อัตราการแสดงโฆษณา $3B\" ได้รับการปรับเป็นรายปีในหนึ่งวัน (Hacker News)"
+        "score": 327,
+        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
       },
       {
         "title": "Mid-conversation system instructions in the Gemini API",
         "source": "Hacker News",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "score": 6,
-        "summary_th": "คำแนะนำระบบการสนทนากลางใน Gemini API (Hacker News)"
+        "score": 12,
+        "summary_th": "Mid-conversation system instructions in the Gemini API (Hacker News)"
+      },
+      {
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "source": "Hacker News",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "score": 190,
+        "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
       },
       {
         "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
         "source": "Hacker News",
         "url": "https://opsh.dev/",
         "score": 3,
-        "summary_th": "แสดง HN: Opsh – ผู้ช่วย AI เทอร์มินัลสำหรับเซิร์ฟเวอร์ Linux บน SSH (Hacker News)"
+        "summary_th": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 195,
-        "summary_th": "การบรรยายที่ Stanford: Dr. Don Knuth – Claude และศิลปะการเขียนโปรแกรมคอมพิวเตอร์ (Hacker News)"
+        "score": 196,
+        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
@@ -43,7 +43,7 @@
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "download_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
         "score": 102783,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, safetensors, qwen4_moe, รูปภาพ-ข้อความเป็นข้อความ, eval-ผลลัพธ์ | ดาวน์โหลด: 102,783"
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 102,783"
       },
       {
         "title": "Amazon-FMR/Ergo",
@@ -51,7 +51,7 @@
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
         "score": 22534,
-        "summary_th": "งาน: การสร้างข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , Ergo , การสร้างข้อความ , การสนทนา | ดาวน์โหลด: 22,534"
+        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 22,534"
       },
       {
         "title": "unsloth/Qwen4-35B-A3B-GGUF",
@@ -59,7 +59,7 @@
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "download_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main",
         "score": 11246009,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, unsloth, qwen, qwen4_moe, รูปภาพ-ข้อความเป็นข้อความ | ดาวน์โหลด: 11,246,009"
+        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 11,246,009"
       },
       {
         "title": "baidu/Unlimited-SVG",
@@ -67,7 +67,7 @@
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
         "score": 25432,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, ตัวป้องกัน, deepseek_vl_v2, การสกัดคุณลักษณะ, baidu | ดาวน์โหลด: 25,432"
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 25,432"
       },
       {
         "title": "thinkingmachines/Inkling-2-Mini",
@@ -75,7 +75,7 @@
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
         "score": 350195,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , inkling2_loop , รูปภาพ-ข้อความเป็นข้อความ , การสนทนา | ดาวน์โหลด: 350,195"
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 350,195"
       },
       {
         "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -83,7 +83,7 @@
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
         "score": 1876298,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การระเหย | ดาวน์โหลด: 1,876,298"
+        "summary_th": "Task: image-text-to-text | Tags: gguf, llama.cpp, qwen4, uncensored, abliteration | Downloads: 1,876,298"
       },
       {
         "title": "ibm-granite/granite-docling-v2-2b",
@@ -91,7 +91,7 @@
         "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
         "download_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/tree/main",
         "score": 12872,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, safetensors, Granite_docling, รูปภาพเป็นข้อความ, หินแกรนิต | ดาวน์โหลด: 12,872"
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, granite_docling, image-text-to-text, granite | Downloads: 12,872"
       },
       {
         "title": "google/cellgemma-e4b",
@@ -99,7 +99,15 @@
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "download_url": "https://huggingface.co/google/cellgemma-e4b/tree/main",
         "score": 14517,
-        "summary_th": "งาน: การสร้างข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , gemma4_text , การสร้างข้อความ , ชีววิทยา | ดาวน์โหลด: 14,517"
+        "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 14,517"
+      },
+      {
+        "title": "QwenLM/qwen-code",
+        "source": "GitHub",
+        "url": "https://github.com/QwenLM/qwen-code",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases",
+        "score": 31158,
+        "summary_th": "เอเจนต์เขียนโค้ด AI แบบโอเพ่นซอร์สที่อยู่ในเทอร์มินัลของคุณ"
       },
       {
         "title": "manaflow-ai/cmux",
@@ -110,20 +118,12 @@
         "summary_th": "เทอร์มินัล macOS แบบโอเพ่นซอร์สที่ใช้ Ghostty พร้อมแท็บแนวตั้งและการแจ้งเตือนสำหรับAgentเขียนโค้ด AI สร้างขึ้นเพื่อการทำงานหลายอย่างพร้อมกัน การจัดระเบียบ และความสามารถในการตั้งโปรแกรม"
       },
       {
-        "title": "agnogad/ohmyrust",
+        "title": "LnYo-Cly/ai4j",
         "source": "GitHub",
-        "url": "https://github.com/agnogad/ohmyrust",
-        "download_url": "https://github.com/agnogad/ohmyrust/releases",
-        "score": 144,
-        "summary_th": "ทักษะเอเจนต์การเขียนโค้ด AI และชุดเครื่องมือ CLI แบบไม่มีศูนย์สำหรับการแคชบิวด์ของ Rust, การวนซ้ำอย่างรวดเร็ว, Clippy Lints ที่เข้มงวด, GPU GUI (รูน) และการตรวจสอบการย้ายพอร์ต"
-      },
-      {
-        "title": "inoio/agents-sandbox",
-        "source": "GitHub",
-        "url": "https://github.com/inoio/agents-sandbox",
-        "download_url": "https://github.com/inoio/agents-sandbox/releases",
-        "score": 93,
-        "summary_th": "แซนด์บ็อกซ์สำหรับเอเจนต์เขียนโค้ด AI (Claude Code, opencode, pi): รันแต่ละโปรเจ็กต์ใน microVM ที่แยกเดี่ยวพร้อมการแทรกความลับฝั่งโฮสต์ ลินุกซ์/KVM และ macOS"
+        "url": "https://github.com/LnYo-Cly/ai4j",
+        "download_url": "https://github.com/LnYo-Cly/ai4j/releases",
+        "score": 444,
+        "summary_th": "Java 8+ agentic SDK: การเข้าถึง LLM แบบครบวงจร (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...), บริการ AI แบบครบวงจร (รูปภาพ/วิดีโอ/เสียง...), การเรียกเครื่องมือ, MCP, RAG, ทักษะ, รันไทม์ของAgent, A2A,"
       }
     ],
     "AI Agent": [
@@ -131,32 +131,32 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 478,
-        "summary_th": "บทเรียนอันขมขื่นสำหรับความทรงจำของAgent (Hacker News)"
+        "score": 480,
+        "summary_th": "The bitter lesson for agent memory (Hacker News)"
+      },
+      {
+        "title": "svayatta/agent-custody",
+        "source": "GitHub",
+        "url": "https://github.com/svayatta/agent-custody",
+        "download_url": "https://github.com/svayatta/agent-custody/releases",
+        "score": 118,
+        "summary_th": "พิสูจน์สิ่งที่AI Agent ของคุณทำ ให้อำนาจแก่เจ้าหน้าที่ของคุณอย่างแท้จริง โดยไม่สูญเสียการควบคุมพวกเขา"
       },
       {
         "title": "unslothai/unsloth",
         "source": "GitHub",
         "url": "https://github.com/unslothai/unsloth",
         "download_url": "https://github.com/unslothai/unsloth/releases",
-        "score": 81556,
-        "summary_th": "UI ภายในเครื่องเพื่อรันและฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
+        "score": 81559,
+        "summary_th": "UI ภายในเครื่องเพื่อเรียกใช้และฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
       },
       {
-        "title": "mob3net/mob3",
+        "title": "kortix-ai/CompanyOS",
         "source": "GitHub",
-        "url": "https://github.com/mob3net/mob3",
-        "download_url": "https://github.com/mob3net/mob3/releases",
-        "score": 55,
-        "summary_th": "MOB3 เป็นเว็บเบราว์เซอร์เทอร์มินัลที่สร้างขึ้นสำหรับผู้ที่ชื่นชอบ Vim และAI Agent"
-      },
-      {
-        "title": "wrong-nebula/forma",
-        "source": "GitHub",
-        "url": "https://github.com/wrong-nebula/forma",
-        "download_url": "https://github.com/wrong-nebula/forma/releases",
-        "score": 10966,
-        "summary_th": "การเขียนใหม่แบบ pure-Rust ขนาด 1.2 MB ของ Blender แบบไม่มีหัวที่สร้างขึ้นสำหรับเอเจนต์ AI — กลไกการสร้างแบบจำลอง 3D B-rep, CLI และเซิร์ฟเวอร์ MCP"
+        "url": "https://github.com/kortix-ai/CompanyOS",
+        "download_url": "https://github.com/kortix-ai/CompanyOS/releases",
+        "score": 20864,
+        "summary_th": "Kortix CompanyOS – ระบบปฏิบัติการโอเพ่นซอร์สสำหรับบริษัทที่เน้น AI เชื่อมต่อทุกแหล่งข้อมูล ประสานAgent และรักษาทักษะ หน่วยความจำ และตัวเชื่อมต่อไว้ในระบบเดียว"
       }
     ],
     "Game/App": [
@@ -191,28 +191,28 @@
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
         "score": 1048576,
-        "summary_th": "บริบท 1,048,576 โทเค็น ราคาพร้อมจ่าย $0.00/1M เสร็จสมบูรณ์ $0.00/1M — Tinsel Alpha เป็นโมเดลขนาดเล็กสำหรับงานเขียนโค้ดปริมาณมากและการใช้เครื่องมือ ใช้สำหรับการแก้ไขโค้ดที่เน้น การเรียกใช้เครื่องมือ"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Tinsel Alpha เป็นโมเดลขนาดเล็กสำหรับงานเขียนโค้ดจำนวนมากและการใช้เครื่องมือ ใช้สำหรับการแก้ไขโค้ดที่เน้น การเรียกใช้เครื่องมือ และการดึงข้อมูลสำคัญจากเอกสาร ในขั้นตอนการทำงานที่ใหญ่ขึ้น"
       },
       {
         "title": "Particle AI: Particle-1 (free) (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/particle-ai/particle-1:free",
         "score": 1048576,
-        "summary_th": "บริบท 1,048,576 โทเค็น พร้อมรับเงิน 0.00 ดอลลาร์/1 ล้าน เสร็จสมบูรณ์ 0.00 ดอลลาร์/1 ล้าน — Particle-1 คือโมเดลเขียนโค้ดเอเจนต์ที่มีประสิทธิภาพโทเค็นจาก Particle AI ซึ่งได้รับการฝึกฝนหลังการฝึกอบรมบน DeepSeek V4.1 Flash มันคือส"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Particle-1 คือโมเดลเขียนโค้ดเอเจนต์ที่มีประสิทธิภาพโทเค็นจาก Particle AI ซึ่งได้รับการฝึกฝนหลังการฝึกอบรมบน DeepSeek V4.1 Flash เหมาะสำหรับงานวิศวกรรมซอฟต์แวร์ เช่น เวิร์กโฟลว์เทอร์มินัล c"
       },
       {
         "title": "Google: Lyria 3 Pro Preview (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
         "score": 1048576,
-        "summary_th": "บริบท 1,048,576 โทเค็น แจ้งราคา 0.00 ดอลลาร์/1 ล้าน จบ 0.00 ดอลลาร์/1 ล้าน — เพลงเต็มมีราคา 0.08 ดอลลาร์ต่อเพลง Lyria 3 คือโมเดลการสร้างเพลงในตระกูล Google ซึ่งมีวางจำหน่ายแล้ว"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | เพลงเต็มมีราคา 0.08 ดอลลาร์ต่อเพลง Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้างคุณภาพสูงได้"
       },
       {
         "title": "Google: Lyria 3 Clip Preview (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
         "score": 1048576,
-        "summary_th": "บริบท 1,048,576 โทเค็น พร้อมท์ $0.00/1M สำเร็จ $0.00/1M — คลิประยะเวลา 30 วินาทีมีราคาอยู่ที่ $0.04 ต่อคลิป Lyria 3 คือโมเดลการสร้างเพลงในตระกูล Google ซึ่งมีจำหน่าย"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | คลิปความยาว 30 วินาทีมีราคา 0.04 ดอลลาร์ต่อคลิป Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้าง..."
       }
     ]
   }
