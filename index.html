@@ -15,6 +15,7 @@
   --cat1:#22d3ee;
   --cat2:#f472b6;
   --cat3:#34d399;
+  --cat4:#F59E0B;
   --radius:16px;
   --gap:16px;
 }
@@ -44,6 +45,7 @@ h2{
 .cat.cli{ background:rgba(34,211,238,.15); color:var(--cat1); border:1px solid rgba(34,211,238,.25);}
 .cat.agent{ background:rgba(244,114,182,.15); color:var(--cat2); border:1px solid rgba(244,114,182,.25);}
 .cat.game{ background:rgba(52,211,153,.15); color:var(--cat3); border:1px solid rgba(52,211,153,.25);}
+.cat.token{ background:rgba(245,158,11,.15); color:var(--cat4); border:1px solid rgba(245,158,11,.25);}
 .grid{ display:grid; grid-template-columns:1fr; gap:12px; }
 .card{
   background:var(--card); border:1px solid #222222; border-radius:var(--radius);
@@ -88,6 +90,7 @@ footer{ padding:26px var(--gap) 40px; text-align:center; color:var(--muted); fon
   <section id="cli"></section>
   <section id="agent"></section>
   <section id="game"></section>
+  <section id="token"></section>
 </main>
 <footer>ข้อมูลอัปเดตทุกวันเวลา 07:30 น. (เวลาไทย) &middot; รันบน GitHub Actions &middot; เบา &lt;50KB</footer>
 <script>
@@ -95,6 +98,7 @@ const SECTIONS = {
   cli: { id: "cli", label: "CLI / Coding", cls: "cli" },
   agent: { id: "agent", label: "AI Agent", cls: "agent" },
   game: { id: "game", label: "Game / App", cls: "game" },
+  token: { id: "token", label: "TOKEN SAVER & MONETIZE", cls: "token" },
 };
 function esc(t){ return String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[c])); }
 function render(cat, items){
@@ -132,6 +136,7 @@ function load(){
       render(SECTIONS.cli, data.categories["CLI/Coding"]);
       render(SECTIONS.agent, data.categories["AI Agent"]);
       render(SECTIONS.game, data.categories["Game/App"]);
+      render(SECTIONS.token, data.categories["Token Saver & Monetize"]);
     })
     .catch(() => {
       document.getElementById("updated").textContent = "โหลดข้อมูลไม่สำเร็จ";

@@ -131,6 +131,66 @@ def fetch_github(per_category=3):
     return items
 
 
+def fetch_openrouter(limit=4):
+    items = []
+    try:
+        data = json.loads(http_get("https://openrouter.ai/api/v1/models"))
+        models = []
+        for m in data.get("data", []):
+            mid = m.get("id", "")
+            pricing = m.get("pricing") or {}
+            try:
+                p = float(pricing.get("prompt", -1))
+                c = float(pricing.get("completion", -1))
+            except (TypeError, ValueError):
+                continue
+            ctx = m.get("context_length") or 0
+            if p < 0 or c < 0 or ctx <= 0:
+                continue
+            models.append((p + c, -ctx, m, p, c))
+        models.sort(key=lambda x: (x[0], x[1]))
+        for _, _, m, p, c in models[:limit]:
+            mid = m.get("id", "")
+            name = m.get("name") or mid
+            ctx = m.get("context_length") or 0
+            price_str = "FREE" if (p == 0 and c == 0) else f"${p * 1e6:.2f}/1M"
+            desc = (m.get("description") or "").strip().replace("\n", " ")
+            items.append(
+                {
+                    "title": f"{name} ({price_str})",
+                    "description": f"Context {ctx:,} tokens, prompt ${p * 1e6:.2f}/1M, completion ${c * 1e6:.2f}/1M — {desc[:180]}",
+                    "source": "OpenRouter",
+                    "url": f"https://openrouter.ai/models/{mid}",
+                    "score": ctx,
+                    "category": "Token Saver & Monetize",
+                }
+            )
+    except Exception as e:
+        print("OpenRouter error:", e, file=sys.stderr)
+    return items
+
+
+def fetch_monetize(limit=4):
+    items = []
+    try:
+        url = "https://hn.algolia.com/api/v1/search_by_date?query=Show%20HN%20AI%20revenue%20OR%20MRR%20OR%20SaaS&tags=story&numericFilters=points>15&hitsPerPage=6"
+        data = json.loads(http_get(url))
+        for hit in data.get("hits", [])[:limit]:
+            oid = hit.get("objectID", "")
+            items.append(
+                {
+                    "title": hit.get("title", ""),
+                    "source": "HN Indie",
+                    "url": hit.get("url") or f"https://news.ycombinator.com/item?id={oid}",
+                    "score": hit.get("points", 0),
+                    "category": "Token Saver & Monetize",
+                }
+            )
+    except Exception as e:
+        print("Monetize HN error:", e, file=sys.stderr)
+    return items
+
+
 MOCK = {
     "CLI/Coding": [
         {
@@ -294,9 +354,11 @@ def main():
     raw += fetch_hn()
     raw += fetch_hf()
     raw += fetch_github()
+    raw += fetch_openrouter()
+    raw += fetch_monetize()
 
     summaries = gemini_summarize_batch(raw)
-    cats = {"CLI/Coding": [], "AI Agent": [], "Game/App": []}
+    cats = {"CLI/Coding": [], "AI Agent": [], "Game/App": [], "Token Saver & Monetize": []}
     for item, summary in zip(raw, summaries):
         cat = item.pop("category", None) or categorize(item["title"])
         item.pop("description", None)
