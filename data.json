@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-06T23:43:48.947016+07:00",
+  "generated_at": "2026-12-06T23:47:19.109982+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 228,
-        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
+        "score": 229,
+        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News) [Err: HTTP_404]"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 97,
+        "score": 103,
         "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "source": "Hacker News",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 288,
-        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 172,
+        "score": 174,
         "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "source": "Hacker News",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "score": 290,
+        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
         "title": "sentence-transformers/all-MiniLM-L6-v2",
@@ -71,6 +71,14 @@
         "summary_th": "BAAI/bge-m3 (Hugging Face)"
       },
       {
+        "title": "tokensave-dev/tokensave-cli",
+        "source": "GitHub",
+        "url": "https://github.com/tokensave-dev/tokensave-cli",
+        "download_url": "https://github.com/tokensave-dev/tokensave-cli/releases",
+        "score": 777,
+        "summary_th": "The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP."
+      },
+      {
         "title": "QwenLM/qwen-code",
         "source": "GitHub",
         "url": "https://github.com/QwenLM/qwen-code",
@@ -83,16 +91,8 @@
         "source": "GitHub",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "download_url": "https://github.com/sickn33/agentic-awesome-skills/releases",
-        "score": 50928,
+        "score": 50929,
         "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection "
-      },
-      {
-        "title": "manaflow-ai/cmux",
-        "source": "GitHub",
-        "url": "https://github.com/manaflow-ai/cmux",
-        "download_url": "https://github.com/manaflow-ai/cmux/releases",
-        "score": 29093,
-        "summary_th": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, an"
       }
     ],
     "AI Agent": [
@@ -119,28 +119,28 @@
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "QwenLM/qwen-code",
+        "title": "hivecommons/hive",
         "source": "GitHub",
-        "url": "https://github.com/QwenLM/qwen-code",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases",
-        "score": 31153,
-        "summary_th": "An open-source AI coding agent that lives in your terminal."
+        "url": "https://github.com/hivecommons/hive",
+        "download_url": "https://github.com/hivecommons/hive/releases",
+        "score": 100,
+        "summary_th": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro"
       },
       {
-        "title": "gi-dellav/zerostack",
+        "title": "tokensave-dev/tokensave-cli",
         "source": "GitHub",
-        "url": "https://github.com/gi-dellav/zerostack",
-        "download_url": "https://github.com/gi-dellav/zerostack/releases",
-        "score": 1765,
-        "summary_th": "Lightweight coding agent written in Rust, optimized for memory footprint and performance"
+        "url": "https://github.com/tokensave-dev/tokensave-cli",
+        "download_url": "https://github.com/tokensave-dev/tokensave-cli/releases",
+        "score": 777,
+        "summary_th": "The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP."
       },
       {
-        "title": "cortexkit/aft",
+        "title": "makecindy/cindy",
         "source": "GitHub",
-        "url": "https://github.com/cortexkit/aft",
-        "download_url": "https://github.com/cortexkit/aft/releases",
-        "score": 353,
-        "summary_th": "Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, seman"
+        "url": "https://github.com/makecindy/cindy",
+        "download_url": "https://github.com/makecindy/cindy/releases",
+        "score": 11031,
+        "summary_th": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
       }
     ],
     "Game/App": [
