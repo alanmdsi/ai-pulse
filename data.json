@@ -1,92 +1,92 @@
 {
-  "generated_at": "2026-12-06T17:44:07.986924+07:00",
+  "generated_at": "2026-12-06T20:42:35.085891+07:00",
   "categories": {
     "CLI/Coding": [
-      {
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "source": "Hacker News",
-        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "score": 178,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
-      },
-      {
-        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "source": "Hacker News",
-        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "score": 71,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: Intel confirms Hyper-Threading flaw in several CPUs — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
-      },
-      {
-        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "source": "Hacker News",
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "score": 239,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: MAI Transcribe 2.5: The new frontier of speech recognition — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
-      },
-      {
-        "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-        "source": "Hacker News",
-        "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-        "score": 33,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
-      },
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "source": "Hacker News",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 1112,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: Joint statement from Anthropic and OpenAI on recent advances in cryptography — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "score": 1158,
+        "summary_th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Hacker News)"
       },
       {
-        "title": "Minisign 2 Is Here",
+        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
-        "url": "https://00f.net/2026/12/04/minisign2/",
-        "score": 68,
-        "summary_th": "เทรนด์ Hacker News ล่าสุด: Minisign 2 Is Here — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+        "score": 126,
+        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "source": "Hacker News",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "score": 241,
+        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
+      },
+      {
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "source": "Hacker News",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "score": 88,
+        "summary_th": "Plato's Key-a rotation and a global scale let an LLM use other's representations (Hacker News)"
       },
       {
         "title": "sentence-transformers/all-MiniLM-L6-v2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
         "score": 152961331,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: sentence-transformers/all-MiniLM-L6-v2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "sentence-transformers/all-MiniLM-L6-v2 (Hugging Face)"
       },
       {
         "title": "argmaxinc/whisperkit-coreml",
         "source": "Hugging Face",
         "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
         "score": 105817287,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: argmaxinc/whisperkit-coreml — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "argmaxinc/whisperkit-coreml (Hugging Face)"
       },
       {
         "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
         "score": 51089649,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: cross-encoder/ms-marco-MiniLM-L6-v2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "cross-encoder/ms-marco-MiniLM-L6-v2 (Hugging Face)"
       },
       {
         "title": "BAAI/bge-small-en-v1.5",
         "source": "Hugging Face",
         "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
         "score": 40832675,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: BAAI/bge-small-en-v1.5 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "BAAI/bge-small-en-v1.5 (Hugging Face)"
       },
       {
         "title": "BAAI/bge-m3",
         "source": "Hugging Face",
         "url": "https://huggingface.co/BAAI/bge-m3",
         "score": 37624376,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: BAAI/bge-m3 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "BAAI/bge-m3 (Hugging Face)"
       }
     ],
     "AI Agent": [
+      {
+        "title": "The bitter lesson for agent memory",
+        "source": "Hacker News",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 397,
+        "summary_th": "The bitter lesson for agent memory (Hacker News)"
+      },
+      {
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "source": "Hacker News",
+        "url": "https://mistral.ai/products/vibe/",
+        "score": 440,
+        "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
+      },
       {
         "title": "autogluon/chronos-2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/autogluon/chronos-2",
         "score": 95948083,
-        "summary_th": "เทรนด์ Hugging Face ล่าสุด: autogluon/chronos-2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        "summary_th": "autogluon/chronos-2 (Hugging Face)"
       }
     ],
     "Game/App": []
