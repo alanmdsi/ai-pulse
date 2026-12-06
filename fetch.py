@@ -150,9 +150,26 @@ MOCK = {
 }
 
 
+def google_translate_th(text):
+    if not text:
+        return ""
+    try:
+        q = urllib.parse.quote(text[:500])
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=th&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            res = json.loads(r.read().decode("utf-8"))
+        translated = "".join(seg[0] for seg in res[0] if seg and seg[0])
+        return translated.strip() or text
+    except Exception as e:
+        print(f"Translate fallback error: {e}", file=sys.stderr)
+        return text
+
+
 def fallback_summary(item):
     desc = item.get("description", "")
-    return desc[:140] if desc else f"{item['title']} ({item['source']})"
+    raw_text = desc[:180] if desc else f"{item['title']} ({item['source']})"
+    return google_translate_th(raw_text)
 
 
 def discover_gemini_model(api_key):
@@ -160,13 +177,18 @@ def discover_gemini_model(api_key):
     req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8"))
-    candidates = [
-        m.get("name", "").removeprefix("models/")
-        for m in data.get("models", [])
-        if "generateContent" in m.get("supportedGenerationMethods", [])
-        and "flash" in m.get("name", "").lower()
-    ]
-    for pref in ("gemini-2.5-flash", "gemini-3-flash-preview"):
+    excluded = ("-pro", "-lite", "embedding", "vision", "tts", "image")
+    candidates = []
+    for m in data.get("models", []):
+        name = m.get("name", "").removeprefix("models/")
+        low = name.lower()
+        if (
+            "generateContent" in m.get("supportedGenerationMethods", [])
+            and "flash" in low
+            and not any(ex in low for ex in excluded)
+        ):
+            candidates.append(name)
+    for pref in ("gemini-2.5-flash", "gemini-flash-latest"):
         if pref in candidates:
             return pref
     if candidates:
@@ -221,8 +243,8 @@ def gemini_summarize_batch(items):
             m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
             if m:
                 parsed[int(m.group(1))] = m.group(2).strip()
-        if len(parsed) < len(items) // 2:
-            raise ValueError(f"Parsed only {len(parsed)}/{len(items)} lines. Raw: {text[:300]}")
+        if not parsed:
+            raise ValueError(f"Parsed 0/{len(items)} lines. Raw: {text[:300]}")
         return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", errors="replace")
