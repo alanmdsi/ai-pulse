@@ -2,8 +2,10 @@
 """AI Pulse fetcher — pulls AI trends from free APIs, summarizes in Thai via Gemini, saves data.json."""
 import json
 import os
+import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -26,9 +28,15 @@ def http_get(url, timeout=15):
 
 def fetch_hn(limit=6):
     items = []
+    ai_pattern = re.compile(
+        r"\b(ai|llm|llms|gpt|claude|gemini|agent|agents|cli|coding|code|programming|developer|terminal|mcp|openai|anthropic|deepseek|llama|mistral|copilot|cursor|rag|model|neural)\b",
+        re.IGNORECASE,
+    )
     try:
-        ids = json.loads(http_get(SOURCES["hackernews"]))[:limit]
+        ids = json.loads(http_get(SOURCES["hackernews"]))[:50]
         for i in ids:
+            if len(items) >= limit:
+                break
             try:
                 story = json.loads(
                     http_get(f"https://hacker-news.firebaseio.com/v0/item/{i}.json")
@@ -37,9 +45,12 @@ def fetch_hn(limit=6):
                 continue
             if not story or story.get("type") != "story":
                 continue
+            title = story.get("title", "")
+            if not ai_pattern.search(title):
+                continue
             items.append(
                 {
-                    "title": story.get("title", ""),
+                    "title": title,
                     "source": "Hacker News",
                     "url": story.get("url") or f"https://news.ycombinator.com/item?id={i}",
                     "score": story.get("score", 0),
@@ -68,21 +79,42 @@ def fetch_hf(limit=6):
     return items
 
 
-def fetch_github(limit=6):
+def fetch_github(per_category=3):
     items = []
-    try:
-        repos = json.loads(http_get(SOURCES["github_trending"]))[:limit]
-        for r in repos:
-            items.append(
-                {
-                    "title": r.get("name", ""),
-                    "source": "GitHub Trending",
-                    "url": r.get("url", ""),
-                    "score": r.get("stars", 0),
-                }
+    since = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
+    queries = {
+        "CLI/Coding": f'(ai cli OR "coding agent") pushed:>{since}',
+        "AI Agent": f'("ai agent" OR workflow OR orchestra) pushed:>{since}',
+        "Game/App": f'("web game" OR "ai app") pushed:>{since}',
+    }
+    for cat, q in queries.items():
+        try:
+            params = urllib.parse.urlencode(
+                {"q": q, "sort": "stars", "order": "desc", "per_page": per_category}
             )
-    except Exception as e:
-        print("GitHub error:", e, file=sys.stderr)
+            url = f"https://api.github.com/search/repositories?{params}"
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "ai-pulse-fetch/1.0",
+                    "Accept": "application/vnd.github+json",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=15) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            for repo in data.get("items", []):
+                items.append(
+                    {
+                        "title": repo.get("full_name", ""),
+                        "description": repo.get("description") or "",
+                        "source": "GitHub",
+                        "url": repo.get("html_url", ""),
+                        "score": repo.get("stargazers_count", 0),
+                        "category": cat,
+                    }
+                )
+        except Exception as e:
+            print(f"GitHub error ({cat}):", e, file=sys.stderr)
     return items
 
 
@@ -117,20 +149,25 @@ MOCK = {
 }
 
 
-def gemini_summarize(title, source):
+def gemini_summarize(title, source, description=""):
     if not GEMINI_KEY:
-        return f"เทรนด์ {source} ล่าสุด: {title} — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        return description[:140] if description else f"{title} ({source})"
+    context = f"{title}"
+    if description:
+        context += f" — {description}"
     prompt = (
-        "สรุปข้อความต่อไปนี้เป็นภาษาไทย ไม่เกิน 2 บรรทัด กระชับ เป็นมิตร: "
-        + title
-        + " (แหล่งที่มา: " + source + ")"
+        "สรุปโปรเจกต์/ข่าวนี้เป็นภาษาไทยสั้นๆ 1-2 ประโยค โดยอธิบายให้ชัดเจนว่า "
+        "'เอาไว้ทำอะไร และช่วยลดเวลาหรือสร้างโอกาสทำเงินได้อย่างไร' "
+        "(ห้ามใช้คำขึ้นต้นหรือข้อความ template ซ้ำๆ เช่น 'เทรนด์ล่าสุด'):\n"
+        + context
+        + f" (แหล่งที่มา: {source})"
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"maxOutputTokens": 120, "temperature": 0.4},
+        "generationConfig": {"maxOutputTokens": 220, "temperature": 0.5},
     }
     url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent"
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
         "?key=" + GEMINI_KEY
     )
     try:
@@ -146,7 +183,7 @@ def gemini_summarize(title, source):
         return res["candidates"][0]["content"]["parts"][0]["text"].strip()
     except Exception as e:
         print("Gemini error:", e, file=sys.stderr)
-        return f"เทรนด์ {source} ล่าสุด: {title} — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+        return description[:140] if description else f"{title} ({source})"
 
 
 def categorize(title):
@@ -166,8 +203,9 @@ def main():
 
     cats = {"CLI/Coding": [], "AI Agent": [], "Game/App": []}
     for item in raw:
-        cat = categorize(item["title"])
-        item["summary_th"] = gemini_summarize(item["title"], item["source"])
+        cat = item.pop("category", None) or categorize(item["title"])
+        desc = item.pop("description", "")
+        item["summary_th"] = gemini_summarize(item["title"], item["source"], desc)
         cats[cat].append(item)
 
     # Fallback to mock if nothing fetched

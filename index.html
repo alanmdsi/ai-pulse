@@ -109,11 +109,20 @@ function render(cat, items){
   html += `</div>`;
   el.innerHTML = html;
 }
+function formatThaiDate(iso){
+  if (!iso) return "-";
+  const d = new Date(iso);
+  if (isNaN(d.getTime())) return iso;
+  const months = ["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+  const hh = String(d.getHours()).padStart(2, "0");
+  const mm = String(d.getMinutes()).padStart(2, "0");
+  return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()} เวลา ${hh}:${mm} น.`;
+}
 function load(){
   fetch("data.json" + (location.search ? "" : "?t=" + Date.now()))
     .then(r => { if (!r.ok) throw new Error("load fail"); return r.json(); })
     .then(data => {
-      document.getElementById("updated").textContent = "อัปเดตล่าสุด: " + (data.generated_at || "-");
+      document.getElementById("updated").textContent = "อัปเดตล่าสุด: " + formatThaiDate(data.generated_at);
       render(SECTIONS.cli, data.categories["CLI/Coding"]);
       render(SECTIONS.agent, data.categories["AI Agent"]);
       render(SECTIONS.game, data.categories["Game/App"]);
