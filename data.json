@@ -1,26 +1,33 @@
 {
-  "generated_at": "2026-12-07T00:49:05.048106+07:00",
+  "generated_at": "2026-12-07T00:55:27.756121+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 308,
+        "score": 311,
         "summary_th": "LLM UI กลิ่นและวิธีหลีกเลี่ยง (Hacker News)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 169,
+        "score": 173,
         "summary_th": "CFO ของ OpenAI เผย \"อัตราการแสดงโฆษณา $3B\" ได้รับการปรับเป็นรายปีในหนึ่งวัน (Hacker News)"
+      },
+      {
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "source": "Hacker News",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "score": 5,
+        "summary_th": "คำแนะนำระบบการสนทนากลางใน Gemini API (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 193,
+        "score": 194,
         "summary_th": "การบรรยายที่ Stanford: Dr. Don Knuth – Claude และศิลปะการเขียนโปรแกรมคอมพิวเตอร์ (Hacker News)"
       },
       {
@@ -28,7 +35,7 @@
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
         "score": 300,
-        "summary_th": "ฉันมอบโดรนมูลค่า 100 ดอลลาร์ให้ Claude พร้อมคำแนะนำบางอย่าง (Hacker News)"
+        "summary_th": "ฉันมอบโดรนราคา $100 ให้กับ Claude พร้อมคำแนะนำบางอย่าง (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
@@ -60,7 +67,7 @@
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
         "score": 25432,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, ตัวป้องกัน, deepseek_vl_v2, การสกัดคุณลักษณะ, baidu | Downloads: 25,432"
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, ตัวป้องกัน, deepseek_vl_v2, การสกัดคุณลักษณะ, baidu | ดาวน์โหลด: 25,432"
       },
       {
         "title": "thinkingmachines/Inkling-2-Mini",
@@ -76,7 +83,7 @@
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
         "score": 1876298,
-        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การระเหย | ดาวน์โหลด: 1,876,298"
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การเลิกจ้าง | ดาวน์โหลด: 1,876,298"
       },
       {
         "title": "ibm-granite/granite-docling-v2-2b",
@@ -95,6 +102,14 @@
         "summary_th": "งาน: การสร้างข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , gemma4_text , การสร้างข้อความ , ชีววิทยา | ดาวน์โหลด: 14,517"
       },
       {
+        "title": "manaflow-ai/cmux",
+        "source": "GitHub",
+        "url": "https://github.com/manaflow-ai/cmux",
+        "download_url": "https://github.com/manaflow-ai/cmux/releases",
+        "score": 29092,
+        "summary_th": "เทอร์มินัล macOS แบบโอเพ่นซอร์สที่ใช้ Ghostty พร้อมแท็บแนวตั้งและการแจ้งเตือนสำหรับAgentเขียนโค้ด AI สร้างขึ้นเพื่อการทำงานหลายอย่างพร้อมกัน การจัดระเบียบ และความสามารถในการตั้งโปรแกรม"
+      },
+      {
         "title": "agnogad/ohmyrust",
         "source": "GitHub",
         "url": "https://github.com/agnogad/ohmyrust",
@@ -108,15 +123,7 @@
         "url": "https://github.com/inoio/agents-sandbox",
         "download_url": "https://github.com/inoio/agents-sandbox/releases",
         "score": 93,
-        "summary_th": "แซนด์บ็อกซ์สำหรับเอเจนต์เขียนโค้ด AI (Claude Code, opencode, pi): รันแต่ละโปรเจ็กต์ใน microVM ที่แยกเดี่ยวพร้อมการแทรกความลับฝั่งโฮสต์ ลินุกซ์/KVM และ macOS"
-      },
-      {
-        "title": "QwenLM/qwen-code",
-        "source": "GitHub",
-        "url": "https://github.com/QwenLM/qwen-code",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases",
-        "score": 31156,
-        "summary_th": "เอเจนต์เขียนโค้ด AI แบบโอเพ่นซอร์สที่อยู่ในเทอร์มินัลของคุณ"
+        "summary_th": "แซนด์บ็อกซ์สำหรับเอเจนต์เขียนโค้ด AI (Claude Code, opencode, pi): รันแต่ละโปรเจ็กต์ใน microVM ที่แยกออกมาพร้อมการแทรกความลับฝั่งโฮสต์ ลินุกซ์/KVM และ macOS"
       }
     ],
     "AI Agent": [
@@ -124,39 +131,32 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 476,
+        "score": 477,
         "summary_th": "บทเรียนอันขมขื่นสำหรับความทรงจำของAgent (Hacker News)"
       },
       {
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "source": "Hacker News",
-        "url": "https://mistral.ai/products/vibe/",
-        "score": 474,
-        "summary_th": "Mistral Vibe: เอเจนต์เขียนโค้ดสำหรับโค้ดเบสที่หนา (Hacker News)"
-      },
-      {
-        "title": "AnalyseDeCircuit/oxideterm",
+        "title": "mob3net/mob3",
         "source": "GitHub",
-        "url": "https://github.com/AnalyseDeCircuit/oxideterm",
-        "download_url": "https://github.com/AnalyseDeCircuit/oxideterm/releases",
-        "score": 2143,
-        "summary_th": "SSH, Mosh, SFTP, Docker, Serial, Telnet, BLE, RDP/VNC/SPICE, อุโมงค์ SSH, IDE และ AI/MCP ในตัวในหน้าต่างเนทิฟเดียว — Rust + GPUI, ไม่มี GC, ไม่มี WebView, ไม่มีการวัดและส่งข้อมูลทางไกล"
-      },
-      {
-        "title": "agnogad/ohmyrust",
-        "source": "GitHub",
-        "url": "https://github.com/agnogad/ohmyrust",
-        "download_url": "https://github.com/agnogad/ohmyrust/releases",
-        "score": 144,
-        "summary_th": "ทักษะเอเจนต์การเขียนโค้ด AI และชุดเครื่องมือ CLI แบบไม่มีศูนย์สำหรับการแคชบิวด์ของ Rust, การวนซ้ำอย่างรวดเร็ว, Clippy Lints ที่เข้มงวด, GPU GUI (รูน) และการตรวจสอบการย้ายพอร์ต"
+        "url": "https://github.com/mob3net/mob3",
+        "download_url": "https://github.com/mob3net/mob3/releases",
+        "score": 55,
+        "summary_th": "MOB3 เป็นเว็บเบราว์เซอร์เทอร์มินัลที่สร้างขึ้นสำหรับผู้ที่ชื่นชอบ Vim และAI Agent"
       },
       {
         "title": "unslothai/unsloth",
         "source": "GitHub",
         "url": "https://github.com/unslothai/unsloth",
         "download_url": "https://github.com/unslothai/unsloth/releases",
-        "score": 81552,
-        "summary_th": "UI ภายในเครื่องเพื่อรันและฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
+        "score": 81555,
+        "summary_th": "UI ภายในเครื่องเพื่อเรียกใช้และฝึกอบรม LLM และโมเดลการแพร่กระจาย รองรับ GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX และอื่นๆ"
+      },
+      {
+        "title": "eugeniughelbur/obsidian-second-brain",
+        "source": "GitHub",
+        "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
+        "download_url": "https://github.com/eugeniughelbur/obsidian-second-brain/releases",
+        "score": 5583,
+        "summary_th": "หน่วยความจำถาวรสำหรับ Claude Code, Codex และเอเจนต์ AI อีก 6 ตัว ซึ่งจัดเก็บไว้ใน Obsidian vault ของคุณ ใหม่: Crew, สมุดบันทึกที่ใช้ร่วมกันหนึ่งเล่ม เช่น Claude Code, Codex, Cursor และ Gro"
       }
     ],
     "Game/App": [
@@ -181,8 +181,38 @@
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
         "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5605,
+        "score": 5606,
         "summary_th": "สตูดิโอโอเพ่นซอร์สสำหรับสร้างเกมด้วย AI สตูดิโอเกมคนเดียวของคุณเอง ทุกสิ่งที่คุณต้องการเพื่อสร้างเกมด้วย AI ในแอปเดียว ผ้าใบเกม  นำกุญแจมาเอง"
+      }
+    ],
+    "Token Saver & Monetize": [
+      {
+        "title": "Tinsel Alpha (FREE)",
+        "source": "OpenRouter",
+        "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
+        "score": 1048576,
+        "summary_th": "บริบท 1,048,576 โทเค็น ราคาพร้อมจ่าย $0.00/1M เสร็จสมบูรณ์ $0.00/1M — Tinsel Alpha เป็นโมเดลขนาดเล็กสำหรับงานเขียนโค้ดปริมาณมากและการใช้เครื่องมือ ใช้สำหรับการแก้ไขโค้ดที่เน้น การเรียกใช้เครื่องมือ"
+      },
+      {
+        "title": "Particle AI: Particle-1 (free) (FREE)",
+        "source": "OpenRouter",
+        "url": "https://openrouter.ai/models/particle-ai/particle-1:free",
+        "score": 1048576,
+        "summary_th": "บริบท 1,048,576 โทเค็น พร้อมรับเงิน 0.00 ดอลลาร์/1 ล้าน เสร็จสมบูรณ์ 0.00 ดอลลาร์/1 ล้าน — Particle-1 คือโมเดลเขียนโค้ดเอเจนต์ที่มีประสิทธิภาพโทเค็นจาก Particle AI ซึ่งได้รับการฝึกฝนหลังการฝึกอบรมบน DeepSeek V4.1 Flash มันคือส"
+      },
+      {
+        "title": "Google: Lyria 3 Pro Preview (FREE)",
+        "source": "OpenRouter",
+        "url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
+        "score": 1048576,
+        "summary_th": "บริบท 1,048,576 โทเค็น แจ้งราคา 0.00 ดอลลาร์/1 ล้าน จบ 0.00 ดอลลาร์/1 ล้าน — เพลงเต็มมีราคา 0.08 ดอลลาร์ต่อเพลง Lyria 3 คือโมเดลการสร้างเพลงในตระกูล Google ซึ่งมีวางจำหน่ายแล้ว"
+      },
+      {
+        "title": "Google: Lyria 3 Clip Preview (FREE)",
+        "source": "OpenRouter",
+        "url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
+        "score": 1048576,
+        "summary_th": "บริบท 1,048,576 โทเค็น พร้อมท์ $0.00/1M สำเร็จ $0.00/1M — คลิประยะเวลา 30 วินาทีมีราคาอยู่ที่ $0.04 ต่อคลิป Lyria 3 คือโมเดลการสร้างเพลงในตระกูล Google ซึ่งมีจำหน่าย"
       }
     ]
   }
