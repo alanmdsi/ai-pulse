@@ -1,27 +1,20 @@
 {
-  "generated_at": "2026-12-06T23:35:18.832063+07:00",
+  "generated_at": "2026-12-06T23:37:15.721873+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 216,
+        "score": 220,
         "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 86,
+        "score": 88,
         "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
-      },
-      {
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-        "source": "Hacker News",
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 170,
-        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
@@ -29,6 +22,13 @@
         "url": "https://oleksgorpynich.com/blog/claude-drone",
         "score": 287,
         "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
+      },
+      {
+        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+        "source": "Hacker News",
+        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+        "score": 170,
+        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "sentence-transformers/all-MiniLM-L6-v2",
@@ -119,28 +119,28 @@
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "hivecommons/hive",
+        "title": "DIYgod/pinky",
         "source": "GitHub",
-        "url": "https://github.com/hivecommons/hive",
-        "download_url": "https://github.com/hivecommons/hive/releases",
-        "score": 100,
-        "summary_th": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro"
+        "url": "https://github.com/DIYgod/pinky",
+        "download_url": "https://github.com/DIYgod/pinky/releases",
+        "score": 3194,
+        "summary_th": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the pho"
       },
       {
-        "title": "simplexai-labs/linger",
+        "title": "rongxinzy/RongxinAI",
         "source": "GitHub",
-        "url": "https://github.com/simplexai-labs/linger",
-        "download_url": "https://github.com/simplexai-labs/linger/releases",
-        "score": 6271,
-        "summary_th": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to "
+        "url": "https://github.com/rongxinzy/RongxinAI",
+        "download_url": "https://github.com/rongxinzy/RongxinAI/releases",
+        "score": 165,
+        "summary_th": "Open-source desktop AI agent: built-in free model, local GGUF models via llama.cpp, dispatch tasks from WeChat/Feishu/DingTalk. Files, brows"
       },
       {
-        "title": "Amet13/overfull",
+        "title": "hashgraph-online/hol-guard",
         "source": "GitHub",
-        "url": "https://github.com/Amet13/overfull",
-        "download_url": "https://github.com/Amet13/overfull/releases",
-        "score": 101,
-        "summary_th": "Preflight for LaTeX papers and theses, for AI agents and by hand"
+        "url": "https://github.com/hashgraph-online/hol-guard",
+        "download_url": "https://github.com/hashgraph-online/hol-guard/releases",
+        "score": 1140,
+        "summary_th": "Open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugi"
       }
     ],
     "Game/App": [
