@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-06T17:23:27.460023+07:00",
+  "categories": {
+    "CLI/Coding": [
+      {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "source": "Hacker News",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "score": 168,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "source": "Hacker News",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "score": 65,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: Intel confirms Hyper-Threading flaw in several CPUs — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "source": "Hacker News",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "score": 228,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: MAI Transcribe 2.5: The new frontier of speech recognition — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+        "source": "Hacker News",
+        "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+        "score": 20,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "source": "Hacker News",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 1106,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: Joint statement from Anthropic and OpenAI on recent advances in cryptography — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "Minisign 2 Is Here",
+        "source": "Hacker News",
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "score": 63,
+        "summary_th": "เทรนด์ Hacker News ล่าสุด: Minisign 2 Is Here — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "sentence-transformers/all-MiniLM-L6-v2",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+        "score": 152961331,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: sentence-transformers/all-MiniLM-L6-v2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "argmaxinc/whisperkit-coreml",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
+        "score": 105817287,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: argmaxinc/whisperkit-coreml — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+        "score": 51089649,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: cross-encoder/ms-marco-MiniLM-L6-v2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "BAAI/bge-small-en-v1.5",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+        "score": 40832675,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: BAAI/bge-small-en-v1.5 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      },
+      {
+        "title": "BAAI/bge-m3",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/BAAI/bge-m3",
+        "score": 37624376,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: BAAI/bge-m3 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      }
+    ],
+    "AI Agent": [
+      {
+        "title": "autogluon/chronos-2",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/autogluon/chronos-2",
+        "score": 95948083,
+        "summary_th": "เทรนด์ Hugging Face ล่าสุด: autogluon/chronos-2 — น่าจับตามองสำหรับนักพัฒนาและผู้สนใจ AI"
+      }
+    ],
+    "Game/App": []
+  }
+}

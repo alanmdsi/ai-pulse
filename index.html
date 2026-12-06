@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>AI Pulse — เทรนด์ AI รายวัน</title>
+<meta name="description" content="สรุปเทรนด์ AI รายวันจาก GitHub, Hacker News, Hugging Face เป็นภาษาไทย">
+<style>
+:root{
+  --bg:#0b0c10;
+  --card:#16181f;
+  --text:#e8eaf2;
+  --muted:#9aa0ad;
+  --accent:#7c3aed;
+  --cat1:#22d3ee;
+  --cat2:#f472b6;
+  --cat3:#34d399;
+  --radius:16px;
+  --gap:16px;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-tap-highlight-color:transparent; }
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Sukhumwit","Noto Sans Thai",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:16px var(--gap); border-bottom:1px solid #23262e;
+  position:sticky; top:0; background:#0f1118; z-index:10;
+}
+.brand{ display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.15rem; letter-spacing:-0.5px;}
+.dot{ width:8px; height:8px; background:var(--accent); border-radius:50%; box-shadow:0 0 10px var(--accent);}
+.update{ font-size:0.78rem; color:var(--muted); }
+main{ padding:var(--gap); max-width:1000px; margin:0 auto; }
+h2{
+  font-size:1.05rem; margin:24px 0 12px; color:var(--text);
+  display:flex; align-items:center; gap:8px;
+}
+.cat{ font-weight:700; padding:2px 10px; border-radius:20px; font-size:0.82rem; text-transform:uppercase; letter-spacing:0.4px;}
+.cat.cli{ background:rgba(34,211,238,.15); color:var(--cat1); border:1px solid rgba(34,211,238,.25);}
+.cat.agent{ background:rgba(244,114,182,.15); color:var(--cat2); border:1px solid rgba(244,114,182,.25);}
+.cat.game{ background:rgba(52,211,153,.15); color:var(--cat3); border:1px solid rgba(52,211,153,.25);}
+.grid{ display:grid; grid-template-columns:1fr; gap:12px; }
+.card{
+  background:var(--card); border:1px solid #23262e; border-radius:var(--radius);
+  padding:14px 16px; display:flex; flex-direction:column; gap:8px;
+  transition:transform .15s, border-color .15s;
+}
+.card:hover{ transform:translateY(-2px); border-color:#333742; }
+.card a.title{
+  color:var(--text); text-decoration:none; font-weight:700; font-size:1.02rem;
+  line-height:1.35; display:-webkit-box; overflow:hidden;
+}
+.card:hover .title{ text-decoration:underline; }
+.meta{ display:flex; gap:10px; font-size:0.78rem; color:var(--muted); flex-wrap:wrap;}
+.source{ font-weight:700; }
+.score{ color:var(--muted); }
+.summary{
+  color:#c7cbd6; font-size:0.92rem; line-height:1.5; display:-webkit-box; overflow:hidden;
+  -webkit-box-orient:vertical; -webkit-line-clamp:2;
+}
+.empty{ text-align:center; padding:40px 16px; color:var(--muted); font-size:0.95rem;}
+footer{ padding:26px var(--gap) 40px; text-align:center; color:var(--muted); font-size:0.8rem; border-top:1px solid #23262e;}
+@media (min-width:640px){
+  .grid{ grid-template-columns:repeat(2,1fr); }
+  h2{ font-size:1.15rem; }
+}
+@media (min-width:900px){
+  .grid{ grid-template-columns:repeat(3,1fr); }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="dot"></div>AI Pulse</div>
+  <div class="update" id="updated">กำลังอัปเดต…</div>
+</header>
+<main>
+  <section id="cli"></section>
+  <section id="agent"></section>
+  <section id="game"></section>
+</main>
+<footer>ข้อมูลอัปเดตทุกวันเวลา 07:30 น. (เวลาไทย) &middot; รันบน GitHub Actions &middot; เบา &lt;50KB</footer>
+<script>
+const SECTIONS = {
+  cli: { id: "cli", label: "CLI / Coding", cls: "cli" },
+  agent: { id: "agent", label: "AI Agent", cls: "agent" },
+  game: { id: "game", label: "Game / App", cls: "game" },
+};
+function esc(t){ return String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[c])); }
+function render(cat, items){
+  const el = document.getElementById(cat.id);
+  if (!items || items.length === 0){
+    el.innerHTML = `<h2><span class="cat ${cat.cls}">${cat.label}</span></h2><div class="empty">ยังไม่มีข้อมูลในหมวดนี้</div>`;
+    return;
+  }
+  let html = `<h2><span class="cat ${cat.cls}">${cat.label}</span></h2><div class="grid">`;
+  for (const it of items){
+    html += `<article class="card">
+      <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      <div class="meta"><span class="source">${esc(it.source)}</span><span class="score">· ${esc(it.score)}</span></div>
+      <div class="summary">${esc(it.summary_th)}</div>
+    </article>`;
+  }
+  html += `</div>`;
+  el.innerHTML = html;
+}
+function load(){
+  fetch("data.json" + (location.search ? "" : "?t=" + Date.now()))
+    .then(r => { if (!r.ok) throw new Error("load fail"); return r.json(); })
+    .then(data => {
+      document.getElementById("updated").textContent = "อัปเดตล่าสุด: " + (data.generated_at || "-");
+      render(SECTIONS.cli, data.categories["CLI/Coding"]);
+      render(SECTIONS.agent, data.categories["AI Agent"]);
+      render(SECTIONS.game, data.categories["Game/App"]);
+    })
+    .catch(() => {
+      document.getElementById("updated").textContent = "โหลดข้อมูลไม่สำเร็จ";
+      Object.values(SECTIONS).forEach(c => {
+        const el = document.getElementById(c.id);
+        if (el) el.innerHTML = `<h2><span class="cat ${c.cls}">${c.label}</span></h2><div class="empty">โหลดข้อมูลไม่สำเร็จ</div>`;
+      });
+    });
+}
+load();
+</script>
+</body>
+</html>
