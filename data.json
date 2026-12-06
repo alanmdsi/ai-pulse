@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-06T23:47:19.109982+07:00",
+  "generated_at": "2026-12-06T23:58:01.203708+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 229,
-        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News) [Err: HTTP_404]"
+        "score": 241,
+        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 103,
+        "score": 114,
         "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 174,
+        "score": 179,
         "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 290,
+        "score": 291,
         "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
@@ -71,28 +71,28 @@
         "summary_th": "BAAI/bge-m3 (Hugging Face)"
       },
       {
-        "title": "tokensave-dev/tokensave-cli",
+        "title": "sandbaseai/cli",
         "source": "GitHub",
-        "url": "https://github.com/tokensave-dev/tokensave-cli",
-        "download_url": "https://github.com/tokensave-dev/tokensave-cli/releases",
-        "score": 777,
-        "summary_th": "The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP."
+        "url": "https://github.com/sandbaseai/cli",
+        "download_url": "https://github.com/sandbaseai/cli/releases",
+        "score": 184,
+        "summary_th": "Open-source AI CLI and local MCP server connecting 25 clients—Claude Code, Cursor, Codex, ChatGPT, Hermes, and OpenClaw—to 2,900+ models/API"
       },
       {
-        "title": "QwenLM/qwen-code",
+        "title": "earendil-works/pi",
         "source": "GitHub",
-        "url": "https://github.com/QwenLM/qwen-code",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases",
-        "score": 31153,
-        "summary_th": "An open-source AI coding agent that lives in your terminal."
+        "url": "https://github.com/earendil-works/pi",
+        "download_url": "https://github.com/earendil-works/pi/releases",
+        "score": 125863,
+        "summary_th": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
       },
       {
-        "title": "sickn33/agentic-awesome-skills",
+        "title": "Cookieboty/nomi",
         "source": "GitHub",
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "download_url": "https://github.com/sickn33/agentic-awesome-skills/releases",
-        "score": 50929,
-        "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection "
+        "url": "https://github.com/Cookieboty/nomi",
+        "download_url": "https://github.com/Cookieboty/nomi/releases",
+        "score": 81,
+        "summary_th": "Nomi·诺米 — 让每一种 AI 能力，都为你所用。One place. Every AI capability. Agent workbench for Claude Code, Codex, Gemini CLI and more: run them side by sid"
       }
     ],
     "AI Agent": [
@@ -100,14 +100,14 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 453,
+        "score": 456,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 464,
+        "score": 465,
         "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
       },
       {
@@ -119,31 +119,39 @@
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "hivecommons/hive",
+        "title": "MengTo/Skills",
         "source": "GitHub",
-        "url": "https://github.com/hivecommons/hive",
-        "download_url": "https://github.com/hivecommons/hive/releases",
-        "score": 100,
-        "summary_th": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro"
+        "url": "https://github.com/MengTo/Skills",
+        "download_url": "https://github.com/MengTo/Skills/releases",
+        "score": 9392,
+        "summary_th": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
       },
       {
-        "title": "tokensave-dev/tokensave-cli",
+        "title": "rocketride-org/rocketride-server",
         "source": "GitHub",
-        "url": "https://github.com/tokensave-dev/tokensave-cli",
-        "download_url": "https://github.com/tokensave-dev/tokensave-cli/releases",
-        "score": 777,
-        "summary_th": "The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP."
+        "url": "https://github.com/rocketride-org/rocketride-server",
+        "download_url": "https://github.com/rocketride-org/rocketride-server/releases",
+        "score": 19915,
+        "summary_th": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents tha"
       },
       {
-        "title": "makecindy/cindy",
+        "title": "NousResearch/hermes-agent",
         "source": "GitHub",
-        "url": "https://github.com/makecindy/cindy",
-        "download_url": "https://github.com/makecindy/cindy/releases",
-        "score": 11031,
-        "summary_th": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "download_url": "https://github.com/NousResearch/hermes-agent/releases",
+        "score": 268720,
+        "summary_th": "The agent that grows with you"
       }
     ],
     "Game/App": [
+      {
+        "title": "jofizcd/Soul-of-Waifu",
+        "source": "GitHub",
+        "url": "https://github.com/jofizcd/Soul-of-Waifu",
+        "download_url": "https://github.com/jofizcd/Soul-of-Waifu/releases",
+        "score": 1502,
+        "summary_th": "🌌 Soul of Waifu is a desktop roleplay & AI companion app. Create characters, chat and call them, bring them together in group rooms, play ta"
+      },
       {
         "title": "Wendystar0628/AI-All-Round-Bench",
         "source": "GitHub",
@@ -159,14 +167,6 @@
         "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
         "score": 5602,
         "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Gam"
-      },
-      {
-        "title": "uruskan/EliteNexus",
-        "source": "GitHub",
-        "url": "https://github.com/uruskan/EliteNexus",
-        "download_url": "https://github.com/uruskan/EliteNexus/releases",
-        "score": 53,
-        "summary_th": "Free, open-source Elite Dangerous companion app for Windows, Linux and macOS. One native app instead of EDDiscovery, EDMC, Observatory and y"
       }
     ]
   }
