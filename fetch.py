@@ -71,6 +71,7 @@ def fetch_hf(limit=6):
                     "title": m.get("modelId", ""),
                     "source": "Hugging Face",
                     "url": f"https://huggingface.co/{m.get('modelId','')}",
+                    "download_url": f"https://huggingface.co/{m.get('modelId','')}/tree/main",
                     "score": m.get("downloads", 0) or m.get("likes", 0),
                 }
             )
@@ -108,6 +109,7 @@ def fetch_github(per_category=3):
                         "description": repo.get("description") or "",
                         "source": "GitHub",
                         "url": repo.get("html_url", ""),
+                        "download_url": f"{repo.get('html_url', '')}/releases" if repo.get("html_url") else "",
                         "score": repo.get("stargazers_count", 0),
                         "category": cat,
                     }
@@ -169,8 +171,9 @@ def gemini_summarize_batch(items):
         entries.append(line)
 
     prompt = (
-        f"You are a Thai tech analyst. Summarize each of the {len(items)} items below into 1-2 clear Thai sentences. "
-        "Translate any English or Chinese text into natural Thai. "
+        f"You are a Thai tech analyst. Summarize each of the {len(items)} items below into 1-2 clear, natural Thai sentences. "
+        "Translate any English or Chinese descriptions into natural Thai, while keeping technical terms in English "
+        "(e.g., CLI, Agent, LLM, Token, Repo, Workflow, Benchmark). "
         "Explain clearly what it is used for and how it saves time or creates money-making opportunities. "
         "Return ONLY a JSON array of strings in the exact same order and length as the input items.\n\n"
         + "\n".join(entries)
@@ -182,32 +185,34 @@ def gemini_summarize_batch(items):
             "responseMimeType": "application/json",
         },
     }
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
-        "?key=" + GEMINI_KEY
-    )
-    try:
-        data = json.dumps(payload).encode("utf-8")
-        req = urllib.request.Request(
-            url,
-            data=data,
-            headers={"Content-Type": "application/json"},
-            method="POST",
+    models = ["gemini-2.5-flash", "gemini-2.0-flash"]
+    data = json.dumps(payload).encode("utf-8")
+    for model in models:
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            "?key=" + GEMINI_KEY
         )
-        with urllib.request.urlopen(req, timeout=60) as r:
-            res = json.loads(r.read().decode("utf-8"))
-        text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if text.startswith("```"):
-            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
-        summaries = json.loads(text)
-        if not isinstance(summaries, list) or len(summaries) != len(items):
-            raise ValueError(f"Expected {len(items)} summaries, got {len(summaries) if isinstance(summaries, list) else type(summaries).__name__}")
-        return [str(s).strip() for s in summaries]
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")
-        print(f"Gemini API HTTP error {e.code}: {body}", file=sys.stderr)
-    except Exception as e:
-        print(f"Gemini error: {e}", file=sys.stderr)
+        try:
+            req = urllib.request.Request(
+                url,
+                data=data,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=60) as r:
+                res = json.loads(r.read().decode("utf-8"))
+            text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
+            if text.startswith("```"):
+                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
+            summaries = json.loads(text)
+            if not isinstance(summaries, list) or len(summaries) != len(items):
+                raise ValueError(f"Expected {len(items)} summaries, got {len(summaries) if isinstance(summaries, list) else type(summaries).__name__}")
+            return [str(s).strip() for s in summaries]
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="replace")
+            print(f"Gemini API HTTP error ({model}) {e.code}: {body}", file=sys.stderr)
+        except Exception as e:
+            print(f"Gemini error ({model}): {e}", file=sys.stderr)
     return [fallback_summary(it) for it in items]
 
 

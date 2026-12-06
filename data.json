@@ -1,39 +1,40 @@
 {
-  "generated_at": "2026-12-06T23:29:53.937348+07:00",
+  "generated_at": "2026-12-06T23:35:18.832063+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 208,
+        "score": 216,
         "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 82,
+        "score": 86,
         "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "source": "Hacker News",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 285,
-        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 168,
+        "score": 170,
         "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "source": "Hacker News",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "score": 287,
+        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
         "title": "sentence-transformers/all-MiniLM-L6-v2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+        "download_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/main",
         "score": 152961331,
         "summary_th": "sentence-transformers/all-MiniLM-L6-v2 (Hugging Face)"
       },
@@ -41,6 +42,7 @@
         "title": "argmaxinc/whisperkit-coreml",
         "source": "Hugging Face",
         "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
+        "download_url": "https://huggingface.co/argmaxinc/whisperkit-coreml/tree/main",
         "score": 105817287,
         "summary_th": "argmaxinc/whisperkit-coreml (Hugging Face)"
       },
@@ -48,6 +50,7 @@
         "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+        "download_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main",
         "score": 51089649,
         "summary_th": "cross-encoder/ms-marco-MiniLM-L6-v2 (Hugging Face)"
       },
@@ -55,6 +58,7 @@
         "title": "BAAI/bge-small-en-v1.5",
         "source": "Hugging Face",
         "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+        "download_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/tree/main",
         "score": 40832675,
         "summary_th": "BAAI/bge-small-en-v1.5 (Hugging Face)"
       },
@@ -62,6 +66,7 @@
         "title": "BAAI/bge-m3",
         "source": "Hugging Face",
         "url": "https://huggingface.co/BAAI/bge-m3",
+        "download_url": "https://huggingface.co/BAAI/bge-m3/tree/main",
         "score": 37624376,
         "summary_th": "BAAI/bge-m3 (Hugging Face)"
       },
@@ -69,6 +74,7 @@
         "title": "vinta/hal-9000",
         "source": "GitHub",
         "url": "https://github.com/vinta/hal-9000",
+        "download_url": "https://github.com/vinta/hal-9000/releases",
         "score": 144,
         "summary_th": "Opinionated AI coding agent and dev environment automation for macOS"
       },
@@ -76,6 +82,7 @@
         "title": "QwenLM/qwen-code",
         "source": "GitHub",
         "url": "https://github.com/QwenLM/qwen-code",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases",
         "score": 31153,
         "summary_th": "An open-source AI coding agent that lives in your terminal."
       },
@@ -83,6 +90,7 @@
         "title": "manaflow-ai/cmux",
         "source": "GitHub",
         "url": "https://github.com/manaflow-ai/cmux",
+        "download_url": "https://github.com/manaflow-ai/cmux/releases",
         "score": 29092,
         "summary_th": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, an"
       }
@@ -92,43 +100,47 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 447,
+        "score": 451,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 463,
+        "score": 464,
         "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
       },
       {
         "title": "autogluon/chronos-2",
         "source": "Hugging Face",
         "url": "https://huggingface.co/autogluon/chronos-2",
+        "download_url": "https://huggingface.co/autogluon/chronos-2/tree/main",
         "score": 95948083,
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "vfarcic/dot-agent-deck",
+        "title": "hivecommons/hive",
         "source": "GitHub",
-        "url": "https://github.com/vfarcic/dot-agent-deck",
-        "score": 141,
-        "summary_th": "DOT Deck (dot-agent-deck): run Claude Code, Codex, OpenCode and other AI coding agents in parallel, in a desktop app or your terminal, and o"
+        "url": "https://github.com/hivecommons/hive",
+        "download_url": "https://github.com/hivecommons/hive/releases",
+        "score": 100,
+        "summary_th": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro"
       },
       {
         "title": "simplexai-labs/linger",
         "source": "GitHub",
         "url": "https://github.com/simplexai-labs/linger",
-        "score": 6270,
+        "download_url": "https://github.com/simplexai-labs/linger/releases",
+        "score": 6271,
         "summary_th": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to "
       },
       {
-        "title": "Liam-Frost/AutoApply",
+        "title": "Amet13/overfull",
         "source": "GitHub",
-        "url": "https://github.com/Liam-Frost/AutoApply",
-        "score": 83,
-        "summary_th": "A personal job application AI Agent for job discovery, fit scoring, tailored materials, form filling, human-gated submission and application"
+        "url": "https://github.com/Amet13/overfull",
+        "download_url": "https://github.com/Amet13/overfull/releases",
+        "score": 101,
+        "summary_th": "Preflight for LaTeX papers and theses, for AI agents and by hand"
       }
     ],
     "Game/App": [
@@ -136,6 +148,7 @@
         "title": "Wendystar0628/AI-All-Round-Bench",
         "source": "GitHub",
         "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+        "download_url": "https://github.com/Wendystar0628/AI-All-Round-Bench/releases",
         "score": 276,
         "summary_th": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10"
       },
@@ -143,13 +156,15 @@
         "title": "WhiteTowerAI/ohmygame",
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
-        "score": 5599,
+        "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
+        "score": 5600,
         "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Gam"
       },
       {
         "title": "uruskan/EliteNexus",
         "source": "GitHub",
         "url": "https://github.com/uruskan/EliteNexus",
+        "download_url": "https://github.com/uruskan/EliteNexus/releases",
         "score": 53,
         "summary_th": "Free, open-source Elite Dangerous companion app for Windows, Linux and macOS. One native app instead of EDDiscovery, EDMC, Observatory and y"
       }
