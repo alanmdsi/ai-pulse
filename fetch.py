@@ -171,19 +171,16 @@ def gemini_summarize_batch(items):
         entries.append(line)
 
     prompt = (
-        f"You are a Thai tech analyst. Summarize each of the {len(items)} items below into 1-2 clear, natural Thai sentences. "
-        "Translate any English or Chinese descriptions into natural Thai, while keeping technical terms in English "
+        f"Summarize each of the {len(items)} items below into 1 concise, natural Thai sentence. "
+        "Translate any English or Chinese descriptions into Thai, keeping technical terms in English "
         "(e.g., CLI, Agent, LLM, Token, Repo, Workflow, Benchmark). "
-        "Explain clearly what it is used for and how it saves time or creates money-making opportunities. "
-        "Return ONLY a JSON array of strings in the exact same order and length as the input items.\n\n"
+        "Explain what it does and how it saves time or makes money. "
+        "Output ONLY a numbered list matching the exact input numbers (0. ... 1. ... etc.), one item per line.\n\n"
         + "\n".join(entries)
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.4,
-            "responseMimeType": "application/json",
-        },
+        "generationConfig": {"temperature": 0.4},
     }
     models = ["gemini-2.5-flash", "gemini-2.0-flash"]
     data = json.dumps(payload).encode("utf-8")
@@ -202,12 +199,14 @@ def gemini_summarize_batch(items):
             with urllib.request.urlopen(req, timeout=60) as r:
                 res = json.loads(r.read().decode("utf-8"))
             text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
-            if text.startswith("```"):
-                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
-            summaries = json.loads(text)
-            if not isinstance(summaries, list) or len(summaries) != len(items):
-                raise ValueError(f"Expected {len(items)} summaries, got {len(summaries) if isinstance(summaries, list) else type(summaries).__name__}")
-            return [str(s).strip() for s in summaries]
+            parsed = {}
+            for line in text.splitlines():
+                m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
+                if m:
+                    parsed[int(m.group(1))] = m.group(2).strip()
+            if len(parsed) < len(items) // 2:
+                raise ValueError(f"Parsed only {len(parsed)}/{len(items)} lines. Raw: {text[:300]}")
+            return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", errors="replace")
             print(f"Gemini API HTTP error ({model}) {e.code}: {body}", file=sys.stderr)
