@@ -148,22 +148,39 @@ MOCK = {
 }
 
 
-def gemini_summarize(title, source, description=""):
+def fallback_summary(item):
+    desc = item.get("description", "")
+    return desc[:140] if desc else f"{item['title']} ({item['source']})"
+
+
+def gemini_summarize_batch(items):
+    if not items:
+        return []
     if not GEMINI_KEY:
-        return description[:140] if description else f"{title} ({source})"
-    context = f"{title}"
-    if description:
-        context += f" — {description}"
+        print("Gemini error: GEMINI_API_KEY is not set", file=sys.stderr)
+        return [fallback_summary(it) for it in items]
+
+    entries = []
+    for idx, it in enumerate(items):
+        desc = it.get("description", "")
+        line = f"{idx}. {it['title']} (Source: {it['source']})"
+        if desc:
+            line += f" — {desc[:300]}"
+        entries.append(line)
+
     prompt = (
-        "สรุปโปรเจกต์/ข่าวนี้เป็นภาษาไทยสั้นๆ 1-2 ประโยค โดยอธิบายให้ชัดเจนว่า "
-        "'เอาไว้ทำอะไร และช่วยลดเวลาหรือสร้างโอกาสทำเงินได้อย่างไร' "
-        "(ห้ามใช้คำขึ้นต้นหรือข้อความ template ซ้ำๆ เช่น 'เทรนด์ล่าสุด'):\n"
-        + context
-        + f" (แหล่งที่มา: {source})"
+        f"You are a Thai tech analyst. Summarize each of the {len(items)} items below into 1-2 clear Thai sentences. "
+        "Translate any English or Chinese text into natural Thai. "
+        "Explain clearly what it is used for and how it saves time or creates money-making opportunities. "
+        "Return ONLY a JSON array of strings in the exact same order and length as the input items.\n\n"
+        + "\n".join(entries)
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"maxOutputTokens": 220, "temperature": 0.5},
+        "generationConfig": {
+            "temperature": 0.4,
+            "responseMimeType": "application/json",
+        },
     }
     url = (
         "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
@@ -177,12 +194,21 @@ def gemini_summarize(title, source, description=""):
             headers={"Content-Type": "application/json"},
             method="POST",
         )
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=60) as r:
             res = json.loads(r.read().decode("utf-8"))
-        return res["candidates"][0]["content"]["parts"][0]["text"].strip()
+        text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if text.startswith("```"):
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
+        summaries = json.loads(text)
+        if not isinstance(summaries, list) or len(summaries) != len(items):
+            raise ValueError(f"Expected {len(items)} summaries, got {len(summaries) if isinstance(summaries, list) else type(summaries).__name__}")
+        return [str(s).strip() for s in summaries]
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        print(f"Gemini API HTTP error {e.code}: {body}", file=sys.stderr)
     except Exception as e:
-        print("Gemini error:", e, file=sys.stderr)
-        return description[:140] if description else f"{title} ({source})"
+        print(f"Gemini error: {e}", file=sys.stderr)
+    return [fallback_summary(it) for it in items]
 
 
 def categorize(title):
@@ -200,11 +226,12 @@ def main():
     raw += fetch_hf()
     raw += fetch_github()
 
+    summaries = gemini_summarize_batch(raw)
     cats = {"CLI/Coding": [], "AI Agent": [], "Game/App": []}
-    for item in raw:
+    for item, summary in zip(raw, summaries):
         cat = item.pop("category", None) or categorize(item["title"])
-        desc = item.pop("description", "")
-        item["summary_th"] = gemini_summarize(item["title"], item["source"], desc)
+        item.pop("description", None)
+        item["summary_th"] = summary
         cats[cat].append(item)
 
     # Fallback to mock if nothing fetched

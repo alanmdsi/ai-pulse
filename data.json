@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-06T21:08:43.276768+07:00",
+  "generated_at": "2026-12-06T23:22:16.084123+07:00",
   "categories": {
     "CLI/Coding": [
       {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 1160,
-        "summary_th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Hacker News)"
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 195,
+        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
       },
       {
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 138,
-        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "score": 69,
+        "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 247,
+        "score": 285,
         "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
-        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
-        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "score": 89,
-        "summary_th": "Plato's Key-a rotation and a global scale let an LLM use other's representations (Hacker News)"
+        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+        "score": 166,
+        "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "sentence-transformers/all-MiniLM-L6-v2",
@@ -66,25 +66,25 @@
         "summary_th": "BAAI/bge-m3 (Hugging Face)"
       },
       {
-        "title": "dragonked2/alphacode",
+        "title": "sickn33/agentic-awesome-skills",
         "source": "GitHub",
-        "url": "https://github.com/dragonked2/alphacode",
-        "score": 749,
-        "summary_th": "Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ "
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "score": 50926,
+        "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection "
       },
       {
-        "title": "Folkbench/folkbench",
+        "title": "coleam00/Archon",
         "source": "GitHub",
-        "url": "https://github.com/Folkbench/folkbench",
-        "score": 6481,
-        "summary_th": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。"
+        "url": "https://github.com/coleam00/Archon",
+        "score": 24071,
+        "summary_th": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable."
       },
       {
-        "title": "career-ops-hq/career-ops",
+        "title": "RealZST/HarnessKit",
         "source": "GitHub",
-        "url": "https://github.com/career-ops-hq/career-ops",
-        "score": 86697,
-        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly"
+        "url": "https://github.com/RealZST/HarnessKit",
+        "score": 510,
+        "summary_th": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star i"
       }
     ],
     "AI Agent": [
@@ -92,14 +92,14 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 404,
+        "score": 442,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 444,
+        "score": 462,
         "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
       },
       {
@@ -110,33 +110,40 @@
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
       },
       {
-        "title": "call518/MCP-OpenStack-Ops",
+        "title": "wangzan101/Mika",
         "source": "GitHub",
-        "url": "https://github.com/call518/MCP-OpenStack-Ops",
-        "score": 54,
-        "summary_th": "100+ OpenStack tools for AI agents via MCP: compute, network, storage, identity, Heat, Octavia load balancing and Gnocchi telemetry. Read-on"
+        "url": "https://github.com/wangzan101/Mika",
+        "score": 10872,
+        "summary_th": "An on-device AI agent for Android that operates apps and the web to get things done for you."
       },
       {
-        "title": "nightly-labs/openbot",
+        "title": "omacom/omarchy-local-ai",
         "source": "GitHub",
-        "url": "https://github.com/nightly-labs/openbot",
-        "score": 14703,
-        "summary_th": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharin"
+        "url": "https://github.com/omacom/omarchy-local-ai",
+        "score": 59,
+        "summary_th": "Local model catalog for Omarchy agent use"
       },
       {
-        "title": "sleep2agi/agent-network",
+        "title": "preloop/preloop",
         "source": "GitHub",
-        "url": "https://github.com/sleep2agi/agent-network",
-        "score": 127,
-        "summary_th": "助力搭建你的数字 AI 员工军团 — 多 Agent 一行命令组网协作。Claude Code / Claude Agent SDK / Codex / Grok Build 4 runtime + 8+ 家 LLM（Anthropic / OpenAI / xAI / Mini"
+        "url": "https://github.com/preloop/preloop",
+        "score": 98,
+        "summary_th": "The open-source AI agent control plane and software factory: govern every tool and model call."
       }
     ],
     "Game/App": [
       {
+        "title": "Wendystar0628/AI-All-Round-Bench",
+        "source": "GitHub",
+        "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+        "score": 275,
+        "summary_th": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10"
+      },
+      {
         "title": "WhiteTowerAI/ohmygame",
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
-        "score": 5585,
+        "score": 5597,
         "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Gam"
       },
       {
@@ -145,13 +152,6 @@
         "url": "https://github.com/uruskan/EliteNexus",
         "score": 53,
         "summary_th": "Free, open-source Elite Dangerous companion app for Windows, Linux and macOS. One native app instead of EDDiscovery, EDMC, Observatory and y"
-      },
-      {
-        "title": "Lebbitheplow/open-game-master",
-        "source": "GitHub",
-        "url": "https://github.com/Lebbitheplow/open-game-master",
-        "score": 105,
-        "summary_th": "The first easy-to-use, fully local AI 5e app. Story and inline scene images generated 100% on your machine or with cloud providers."
       }
     ]
   }

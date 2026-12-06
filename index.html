@@ -7,9 +7,9 @@
 <meta name="description" content="สรุปเทรนด์ AI รายวันจาก GitHub, Hacker News, Hugging Face เป็นภาษาไทย">
 <style>
 :root{
-  --bg:#0b0c10;
-  --card:#16181f;
-  --text:#e8eaf2;
+  --bg:#000000;
+  --card:#0a0a0a;
+  --text:#F3F4F6;
   --muted:#9aa0ad;
   --accent:#7c3aed;
   --cat1:#22d3ee;
@@ -29,8 +29,8 @@ body{
 }
 header{
   display:flex; align-items:center; justify-content:space-between;
-  padding:16px var(--gap); border-bottom:1px solid #23262e;
-  position:sticky; top:0; background:#0f1118; z-index:10;
+  padding:16px var(--gap); border-bottom:1px solid #222222;
+  position:sticky; top:0; background:#000000; z-index:10;
 }
 .brand{ display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.15rem; letter-spacing:-0.5px;}
 .dot{ width:8px; height:8px; background:var(--accent); border-radius:50%; box-shadow:0 0 10px var(--accent);}
@@ -46,13 +46,14 @@ h2{
 .cat.game{ background:rgba(52,211,153,.15); color:var(--cat3); border:1px solid rgba(52,211,153,.25);}
 .grid{ display:grid; grid-template-columns:1fr; gap:12px; }
 .card{
-  background:var(--card); border:1px solid #23262e; border-radius:var(--radius);
+  background:var(--card); border:1px solid #222222; border-radius:var(--radius);
   padding:14px 16px; display:flex; flex-direction:column; gap:8px;
   transition:transform .15s, border-color .15s;
 }
-.card:hover{ transform:translateY(-2px); border-color:#333742; }
+.card:hover{ transform:translateY(-2px); border-color:#333333; }
 .card a.title{
-  color:var(--text); text-decoration:none; font-weight:700; font-size:1.02rem;
+  color:#FACC15; text-decoration:none; font-weight:700; font-size:1.05rem;
+  font-family:"Inter","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
   line-height:1.35; display:-webkit-box; overflow:hidden;
 }
 .card:hover .title{ text-decoration:underline; }
@@ -60,8 +61,7 @@ h2{
 .source{ font-weight:700; }
 .score{ color:var(--muted); }
 .summary{
-  color:#c7cbd6; font-size:0.92rem; line-height:1.5; display:-webkit-box; overflow:hidden;
-  -webkit-box-orient:vertical; -webkit-line-clamp:2;
+  color:#F3F4F6; font-size:0.94rem; line-height:1.6;
 }
 .empty{ text-align:center; padding:40px 16px; color:var(--muted); font-size:0.95rem;}
 footer{ padding:26px var(--gap) 40px; text-align:center; color:var(--muted); font-size:0.8rem; border-top:1px solid #23262e;}
