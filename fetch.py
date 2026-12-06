@@ -81,16 +81,15 @@ def fetch_hf(limit=6):
 
 def fetch_github(per_category=3):
     items = []
-    since = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
     queries = {
-        "CLI/Coding": f'(ai cli OR "coding agent") pushed:>{since}',
-        "AI Agent": f'("ai agent" OR workflow OR orchestra) pushed:>{since}',
-        "Game/App": f'("web game" OR "ai app") pushed:>{since}',
+        "CLI/Coding": "ai cli coding stars:>50",
+        "AI Agent": "ai agent stars:>50",
+        "Game/App": "ai game app stars:>50",
     }
     for cat, q in queries.items():
         try:
             params = urllib.parse.urlencode(
-                {"q": q, "sort": "stars", "order": "desc", "per_page": per_category}
+                {"q": q, "sort": "updated", "order": "desc", "per_page": per_category}
             )
             url = f"https://api.github.com/search/repositories?{params}"
             req = urllib.request.Request(

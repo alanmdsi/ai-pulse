@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-06T20:42:35.085891+07:00",
+  "generated_at": "2026-12-06T21:05:29.345725+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "source": "Hacker News",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 1158,
+        "score": 1159,
         "summary_th": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Hacker News)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 126,
+        "score": 135,
         "summary_th": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 241,
+        "score": 246,
         "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
       },
       {
         "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
         "source": "Hacker News",
         "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "score": 88,
+        "score": 89,
         "summary_th": "Plato's Key-a rotation and a global scale let an LLM use other's representations (Hacker News)"
       },
       {
@@ -64,6 +64,27 @@
         "url": "https://huggingface.co/BAAI/bge-m3",
         "score": 37624376,
         "summary_th": "BAAI/bge-m3 (Hugging Face)"
+      },
+      {
+        "title": "dragonked2/alphacode",
+        "source": "GitHub",
+        "url": "https://github.com/dragonked2/alphacode",
+        "score": 749,
+        "summary_th": "Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ "
+      },
+      {
+        "title": "Folkbench/folkbench",
+        "source": "GitHub",
+        "url": "https://github.com/Folkbench/folkbench",
+        "score": 6480,
+        "summary_th": "Folkbench（https://folkbench.com）AI API 中转站评测与排行榜：可用率、稳定性、延迟与成本对比，以及 Folkbench Switch（Claude Code / Codex / Gemini CLI）。"
+      },
+      {
+        "title": "career-ops-hq/career-ops",
+        "source": "GitHub",
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "score": 86697,
+        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly"
       }
     ],
     "AI Agent": [
@@ -71,14 +92,14 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 397,
+        "score": 403,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 440,
+        "score": 443,
         "summary_th": "Mistral Vibe: The coding agent for chonky codebases (Hacker News)"
       },
       {
@@ -87,8 +108,51 @@
         "url": "https://huggingface.co/autogluon/chronos-2",
         "score": 95948083,
         "summary_th": "autogluon/chronos-2 (Hugging Face)"
+      },
+      {
+        "title": "Drix10/ai-resources",
+        "source": "GitHub",
+        "url": "https://github.com/Drix10/ai-resources",
+        "score": 136,
+        "summary_th": "100,000+ AI briefings in 41 categories: models, dev tools, agents, research, funding. New briefings are fact-checked against their source po"
+      },
+      {
+        "title": "NodeDB-Lab/nodedb",
+        "source": "GitHub",
+        "url": "https://github.com/NodeDB-Lab/nodedb",
+        "score": 258,
+        "summary_th": "The memory & storage database engine for AI agents. Multi-model, edge-to-cloud, PostgreSQL-compatible. Supports graph, vector, array, timese"
+      },
+      {
+        "title": "dragonked2/alphacode",
+        "source": "GitHub",
+        "url": "https://github.com/dragonked2/alphacode",
+        "score": 749,
+        "summary_th": "Free MIT AI coding agent — no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ "
       }
     ],
-    "Game/App": []
+    "Game/App": [
+      {
+        "title": "WhiteTowerAI/ohmygame",
+        "source": "GitHub",
+        "url": "https://github.com/WhiteTowerAI/ohmygame",
+        "score": 5585,
+        "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Gam"
+      },
+      {
+        "title": "uruskan/EliteNexus",
+        "source": "GitHub",
+        "url": "https://github.com/uruskan/EliteNexus",
+        "score": 53,
+        "summary_th": "Free, open-source Elite Dangerous companion app for Windows, Linux and macOS. One native app instead of EDDiscovery, EDMC, Observatory and y"
+      },
+      {
+        "title": "Lebbitheplow/open-game-master",
+        "source": "GitHub",
+        "url": "https://github.com/Lebbitheplow/open-game-master",
+        "score": 105,
+        "summary_th": "The first easy-to-use, fully local AI 5e app. Story and inline scene images generated 100% on your machine or with cloud providers."
+      }
+    ]
   }
 }
