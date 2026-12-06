@@ -1,98 +1,122 @@
 {
-  "generated_at": "2026-12-07T00:01:53.560056+07:00",
+  "generated_at": "2026-12-07T00:43:56.362113+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "LLM UI Smells and How to Avoid Them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 243,
+        "score": 300,
         "summary_th": "LLM UI กลิ่นและวิธีหลีกเลี่ยง (ข่าวแฮ็กเกอร์)"
       },
       {
         "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
         "source": "Hacker News",
         "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 120,
+        "score": 166,
         "summary_th": "CFO ของ OpenAI เผย \"อัตราการแสดงโฆษณา $3B\" ได้รับการปรับเป็นรายปีในหนึ่งวัน (ข่าวแฮ็กเกอร์)"
       },
       {
         "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
         "source": "Hacker News",
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 179,
+        "score": 192,
         "summary_th": "การบรรยายที่ Stanford: Dr. Don Knuth – Claude และศิลปะการเขียนโปรแกรมคอมพิวเตอร์ (Hacker News)"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "source": "Hacker News",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 292,
-        "summary_th": "ฉันมอบโดรนมูลค่า 100 ดอลลาร์ให้ Claude พร้อมคำแนะนำบางอย่าง (Hacker News)"
+        "score": 299,
+        "summary_th": "ฉันมอบโดรนราคา $100 ให้กับ Claude พร้อมคำแนะนำบางอย่าง (Hacker News)"
       },
       {
-        "title": "sentence-transformers/all-MiniLM-L6-v2",
+        "title": "Qwen/Qwen4-35B-A3B",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
-        "download_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/main",
-        "score": 152961331,
-        "summary_th": "ประโยคหม้อแปลง/all-MiniLM-L6-v2 (กอดหน้า)"
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "download_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
+        "score": 102783,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, เซฟเทนเซอร์, qwen4_moe, รูปภาพ-ข้อความเป็นข้อความ, eval-ผลลัพธ์ | ดาวน์โหลด: 102,783"
       },
       {
-        "title": "argmaxinc/whisperkit-coreml",
+        "title": "Amazon-FMR/Ergo",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/argmaxinc/whisperkit-coreml",
-        "download_url": "https://huggingface.co/argmaxinc/whisperkit-coreml/tree/main",
-        "score": 105817287,
-        "summary_th": "argmaxinc/whisperkit-coreml (กอดหน้า)"
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
+        "score": 22534,
+        "summary_th": "งาน: การสร้างข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , Ergo , การสร้างข้อความ , การสนทนา | ดาวน์โหลด: 22,534"
       },
       {
-        "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
-        "download_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main",
-        "score": 51089649,
-        "summary_th": "cross-encoder/ms-marco-MiniLM-L6-v2 (กอดหน้า)"
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "download_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main",
+        "score": 11246009,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, unsloth, qwen, qwen4_moe, รูปภาพ-ข้อความเป็นข้อความ | ดาวน์โหลด: 11,246,009"
       },
       {
-        "title": "BAAI/bge-small-en-v1.5",
+        "title": "baidu/Unlimited-SVG",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
-        "download_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/tree/main",
-        "score": 40832675,
-        "summary_th": "BAAI/bge-small-en-v1.5 (กอดหน้า)"
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
+        "score": 25432,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, ตัวป้องกัน, deepseek_vl_v2, การสกัดคุณลักษณะ, baidu | ดาวน์โหลด: 25,432"
       },
       {
-        "title": "BAAI/bge-m3",
+        "title": "thinkingmachines/Inkling-2-Mini",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/BAAI/bge-m3",
-        "download_url": "https://huggingface.co/BAAI/bge-m3/tree/main",
-        "score": 37624376,
-        "summary_th": "BAAI/bge-m3 (กอดหน้า)"
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
+        "score": 350195,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , inkling2_loop , รูปภาพ-ข้อความเป็นข้อความ , การสนทนา | ดาวน์โหลด: 350,195"
       },
       {
-        "title": "sandbaseai/cli",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
+        "score": 1876298,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | แท็ก: gguf, llama.cpp, qwen4, ไม่ถูกเซ็นเซอร์, การเลิกจ้าง | ดาวน์โหลด: 1,876,298"
+      },
+      {
+        "title": "ibm-granite/granite-docling-v2-2b",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "download_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/tree/main",
+        "score": 12872,
+        "summary_th": "งาน: รูปภาพข้อความเป็นข้อความ | Tags: Transformersไฟฟ้า, เซฟเทนเซอร์, Granite_docling, รูปภาพเป็นข้อความ, หินแกรนิต | ดาวน์โหลด: 12,872"
+      },
+      {
+        "title": "google/cellgemma-e4b",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "download_url": "https://huggingface.co/google/cellgemma-e4b/tree/main",
+        "score": 14517,
+        "summary_th": "งาน: การสร้างข้อความ | แท็ก: Transformersไฟฟ้า , ตัวป้องกัน , gemma4_text , การสร้างข้อความ , ชีววิทยา | ดาวน์โหลด: 14,517"
+      },
+      {
+        "title": "QwenLM/qwen-code",
         "source": "GitHub",
-        "url": "https://github.com/sandbaseai/cli",
-        "download_url": "https://github.com/sandbaseai/cli/releases",
-        "score": 184,
-        "summary_th": "AI CLI แบบโอเพ่นซอร์สและเซิร์ฟเวอร์ MCP ภายในที่เชื่อมต่อไคลเอนต์ 25 ตัว ได้แก่ Claude Code, Cursor, Codex, ChatGPT, Hermes และ OpenClaw ไปยังโมเดล/API มากกว่า 2,900 รายการ พร้อม OAuth และการย้อนกลับ"
+        "url": "https://github.com/QwenLM/qwen-code",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases",
+        "score": 31156,
+        "summary_th": "เอเจนต์การเข้ารหัส AI แบบโอเพ่นซอร์สที่อยู่ในเทอร์มินัลของคุณ"
       },
       {
-        "title": "earendil-works/pi",
+        "title": "agent-sh/agnix",
         "source": "GitHub",
-        "url": "https://github.com/earendil-works/pi",
-        "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": 125863,
-        "summary_th": "ชุดเครื่องมือตัวแทน AI: LLM API แบบรวม, ลูปตัวแทน, TUI, CLI ตัวแทนการเข้ารหัส"
+        "url": "https://github.com/agent-sh/agnix",
+        "download_url": "https://github.com/agent-sh/agnix/releases",
+        "score": 514,
+        "summary_th": "linter และ lsp ที่หายไปสำหรับผู้ช่วยเขียนโค้ด AI ตรวจสอบ CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP รวมปลั๊กอินสำหรับ IDE หลักทั้งหมดพร้อมการแก้ไขอัตโนมัติ"
       },
       {
-        "title": "Cookieboty/nomi",
+        "title": "coleam00/Archon",
         "source": "GitHub",
-        "url": "https://github.com/Cookieboty/nomi",
-        "download_url": "https://github.com/Cookieboty/nomi/releases",
-        "score": 81,
-        "summary_th": "Nomi·Nomi — ทำให้ทุกความสามารถของ AI ทำงานเพื่อคุณ ที่เดียว. ทุกความสามารถของ AI โต๊ะทำงานตัวแทนสำหรับ Claude Code, Codex, Gemini CLI และอื่นๆ อีกมากมาย: เรียกใช้งานแบบเคียงข้างกัน มีบอร์ดเดียวสำหรับดูและจัดการ เชื่อมต่อ"
+        "url": "https://github.com/coleam00/Archon",
+        "download_url": "https://github.com/coleam00/Archon/releases",
+        "score": 24071,
+        "summary_th": "เครื่องมือสร้างสายรัดแบบโอเพ่นซอร์สตัวแรกสำหรับการเข้ารหัส AI ทำให้การเข้ารหัส AI ถูกกำหนดและสามารถทำซ้ำได้"
       }
     ],
     "AI Agent": [
@@ -100,47 +124,39 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 457,
+        "score": 475,
         "summary_th": "บทเรียนอันขมขื่นสำหรับความทรงจำของตัวแทน (Hacker News)"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "source": "Hacker News",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 465,
-        "summary_th": "Mistral Vibe: เอเจนต์การเข้ารหัสสำหรับโค้ดเบสที่หนา (Hacker News)"
+        "score": 474,
+        "summary_th": "Mistral Vibe: เอเจนต์การเข้ารหัสสำหรับโค้ดเบส chonky (Hacker News)"
       },
       {
-        "title": "autogluon/chronos-2",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/autogluon/chronos-2",
-        "download_url": "https://huggingface.co/autogluon/chronos-2/tree/main",
-        "score": 95948083,
-        "summary_th": "autogluon/chronos-2 (กอดหน้า)"
-      },
-      {
-        "title": "NousResearch/hermes-agent",
+        "title": "QwenLM/qwen-code",
         "source": "GitHub",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": 268723,
-        "summary_th": "ตัวแทนที่เติบโตไปพร้อมกับคุณ"
+        "url": "https://github.com/QwenLM/qwen-code",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases",
+        "score": 31156,
+        "summary_th": "เอเจนต์การเข้ารหัส AI แบบโอเพ่นซอร์สที่อยู่ในเทอร์มินัลของคุณ"
       },
       {
-        "title": "AnalyseDeCircuit/oxideterm",
+        "title": "Gentleman-Programming/gentle-shell-gpui",
         "source": "GitHub",
-        "url": "https://github.com/AnalyseDeCircuit/oxideterm",
-        "download_url": "https://github.com/AnalyseDeCircuit/oxideterm/releases",
-        "score": 2143,
-        "summary_th": "SSH, Mosh, SFTP, Docker, Serial, Telnet, BLE, RDP/VNC/SPICE, อุโมงค์ SSH, IDE และ AI/MCP ในตัวในหน้าต่างเนทิฟเดียว — Rust + GPUI, ไม่มี GC, ไม่มี WebView, ไม่มีการวัดและส่งข้อมูลทางไกล"
+        "url": "https://github.com/Gentleman-Programming/gentle-shell-gpui",
+        "download_url": "https://github.com/Gentleman-Programming/gentle-shell-gpui/releases",
+        "score": 147,
+        "summary_th": "แอปเดสก์ท็อป Gentle Shell: พื้นที่ทำงาน Rust + GPUI ดั้งเดิมสำหรับเอเจนต์การเขียนโค้ด AI พร้อมบานหน้าต่างการเรียงต่อกัน เทอร์มินัล Git UI ทั่วไป และเบราว์เซอร์ในแอป macOS, Windows และ Linux เปา"
       },
       {
-        "title": "nightly-labs/openbot",
+        "title": "ruvnet/ruflo",
         "source": "GitHub",
-        "url": "https://github.com/nightly-labs/openbot",
-        "download_url": "https://github.com/nightly-labs/openbot/releases",
-        "score": 14733,
-        "summary_th": "พื้นที่ทำงานบนเดสก์ท็อปแห่งแรกในเครื่องสำหรับเพื่อนร่วมทีม AI ที่คงอยู่ รัน Codex, Claude และ Grok ด้วยพื้นที่ทำงานเฉพาะ คิวงาน การแชร์ไฟล์ การควบคุมเบราว์เซอร์ และ c agent-to-agent"
+        "url": "https://github.com/ruvnet/ruflo",
+        "download_url": "https://github.com/ruvnet/ruflo/releases",
+        "score": 82958,
+        "summary_th": "🌊 บังเหียนตัวแทนเดิม. ปรับใช้กลุ่มผู้เล่นหลายคนอันชาญฉลาด ประสานงานเวิร์กโฟลว์อัตโนมัติ และสร้างระบบ AI เชิงสนทนา มีหน่วยความจำแบบปรับตัวและการเรียนรู้ด้วยตนเอง"
       }
     ],
     "Game/App": [
@@ -157,7 +173,7 @@
         "source": "GitHub",
         "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
         "download_url": "https://github.com/Wendystar0628/AI-All-Round-Bench/releases",
-        "score": 276,
+        "score": 278,
         "summary_th": "AI 全能测评 | AI All-Round Bench: การวัดประสิทธิภาพความท้าทายตามเวลาสำหรับเอเจนต์การเขียนโค้ด AI ซึ่งจัดเป็นหัวข้อต่างๆ สด: AI Decathlon — 13 งานใน 10 หมวดหมู่ (การพิสูจน์แบบลีน การแข่งขัน ma"
       },
       {
@@ -165,7 +181,7 @@
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
         "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5602,
+        "score": 5605,
         "summary_th": "สตูดิโอโอเพ่นซอร์สสำหรับสร้างเกมด้วย AI สตูดิโอเกมคนเดียวของคุณเอง ทุกสิ่งที่คุณต้องการเพื่อสร้างเกมด้วย AI ในแอปเดียว ผ้าใบเกม  นำกุญแจมาเอง"
       }
     ]
