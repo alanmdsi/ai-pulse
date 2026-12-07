@@ -1,20 +1,27 @@
 {
-  "generated_at": "2026-12-07T15:45:41.023704+07:00",
+  "generated_at": "2026-12-07T15:54:14.263340+07:00",
   "categories": {
     "CLI/Coding": [
       {
         "title": "NSA weighing restrictions on AI-powered cryptography work",
         "source": "Hacker News",
         "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "score": 299,
+        "score": 302,
         "summary_th": "NSA weighing restrictions on AI-powered cryptography work (Hacker News)"
       },
       {
         "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
         "source": "Hacker News",
         "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "score": 372,
+        "score": 380,
         "summary_th": "Claude now burns your own tokens preparing bug reports for Anthropic (Hacker News)"
+      },
+      {
+        "title": "LLM UI smells and how to avoid them",
+        "source": "Hacker News",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 931,
+        "summary_th": "LLM UI smells and how to avoid them (Hacker News)"
       },
       {
         "title": "The Proof in the Code",
@@ -22,13 +29,6 @@
         "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
         "score": 26,
         "summary_th": "The Proof in the Code (Hacker News)"
-      },
-      {
-        "title": "LLM UI smells and how to avoid them",
-        "source": "Hacker News",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 929,
-        "summary_th": "LLM UI smells and how to avoid them (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
@@ -83,7 +83,7 @@
         "source": "Hugging Face",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "download_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main",
-        "score": 667,
+        "score": 668,
         "summary_th": "Task: text-generation | Tags: gguf, gsq, rco, quantization, mixed-precision"
       },
       {
@@ -95,28 +95,28 @@
         "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 14,517"
       },
       {
-        "title": "n8n-io/n8n",
+        "title": "clipy-recorder/clipy",
         "source": "GitHub",
-        "url": "https://github.com/n8n-io/n8n",
-        "download_url": "https://github.com/n8n-io/n8n/releases",
-        "score": 213378,
-        "summary_th": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+        "url": "https://github.com/clipy-recorder/clipy",
+        "download_url": "https://github.com/clipy-recorder/clipy/releases",
+        "score": 2070,
+        "summary_th": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
       },
       {
         "title": "sickn33/agentic-awesome-skills",
         "source": "GitHub",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "download_url": "https://github.com/sickn33/agentic-awesome-skills/releases",
-        "score": 50962,
+        "score": 50963,
         "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
       },
       {
-        "title": "QwenLM/qwen-code",
+        "title": "wink-run/tokenbank",
         "source": "GitHub",
-        "url": "https://github.com/QwenLM/qwen-code",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases",
-        "score": 31176,
-        "summary_th": "An open-source AI coding agent that lives in your terminal."
+        "url": "https://github.com/wink-run/tokenbank",
+        "download_url": "https://github.com/wink-run/tokenbank/releases",
+        "score": 111,
+        "summary_th": "Token Bank — the local LLM gateway that sits between your AI agents and every provider.  Know where tokens go · Spend less with smart routing to Ollama, Groq, GitHub Models · Earn "
       }
     ],
     "AI Agent": [
@@ -124,7 +124,7 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 615,
+        "score": 616,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
@@ -135,28 +135,28 @@
         "summary_th": "Sovereign Agents: The Pathway to Irreversible Loss of Control (Hacker News)"
       },
       {
-        "title": "ccfos/nightingale",
+        "title": "unslothai/unsloth",
         "source": "GitHub",
-        "url": "https://github.com/ccfos/nightingale",
-        "download_url": "https://github.com/ccfos/nightingale/releases",
-        "score": 13552,
-        "summary_th": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server."
+        "url": "https://github.com/unslothai/unsloth",
+        "download_url": "https://github.com/unslothai/unsloth/releases",
+        "score": 81839,
+        "summary_th": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
       },
       {
-        "title": "Raven-Gt/ai-agent-attack-signatures",
+        "title": "JeffSteinbok/reMarkableSync",
         "source": "GitHub",
-        "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
-        "download_url": "https://github.com/Raven-Gt/ai-agent-attack-signatures/releases",
-        "score": 55,
-        "summary_th": "Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 frameworks; only 10 leave an attributable fingerprint on the target side."
+        "url": "https://github.com/JeffSteinbok/reMarkableSync",
+        "download_url": "https://github.com/JeffSteinbok/reMarkableSync/releases",
+        "score": 66,
+        "summary_th": "Sync reMarkable to PDF and MarkDown via either USB or Wifi. Backup your device and let your AI agents reason over the content."
       },
       {
-        "title": "langmail/caldav-mcp",
+        "title": "bex-co/beancount-io",
         "source": "GitHub",
-        "url": "https://github.com/langmail/caldav-mcp",
-        "download_url": "https://github.com/langmail/caldav-mcp/releases",
-        "score": 118,
-        "summary_th": "CalDAV MCP server: gives your AI agent the events and tasks of your CalDAV calendars."
+        "url": "https://github.com/bex-co/beancount-io",
+        "download_url": "https://github.com/bex-co/beancount-io/releases",
+        "score": 921,
+        "summary_th": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo."
       }
     ],
     "Game/App": [
@@ -165,7 +165,7 @@
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
         "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5681,
+        "score": 5682,
         "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key."
       },
       {
