@@ -1,41 +1,34 @@
 {
-  "generated_at": "2026-12-07T01:13:02.674602+07:00",
+  "generated_at": "2026-12-07T15:45:41.023704+07:00",
   "categories": {
     "CLI/Coding": [
       {
-        "title": "LLM UI Smells and How to Avoid Them",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "source": "Hacker News",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "score": 299,
+        "summary_th": "NSA weighing restrictions on AI-powered cryptography work (Hacker News)"
+      },
+      {
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "source": "Hacker News",
+        "url": "https://twitter.com/game00dev/status/2129709935953076495",
+        "score": 372,
+        "summary_th": "Claude now burns your own tokens preparing bug reports for Anthropic (Hacker News)"
+      },
+      {
+        "title": "The Proof in the Code",
+        "source": "Hacker News",
+        "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+        "score": 26,
+        "summary_th": "The Proof in the Code (Hacker News)"
+      },
+      {
+        "title": "LLM UI smells and how to avoid them",
         "source": "Hacker News",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 330,
-        "summary_th": "LLM UI Smells and How to Avoid Them (Hacker News)"
-      },
-      {
-        "title": "Mid-conversation system instructions in the Gemini API",
-        "source": "Hacker News",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "score": 14,
-        "summary_th": "Mid-conversation system instructions in the Gemini API (Hacker News)"
-      },
-      {
-        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-        "source": "Hacker News",
-        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "score": 191,
-        "summary_th": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY (Hacker News)"
-      },
-      {
-        "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-        "source": "Hacker News",
-        "url": "https://opsh.dev/",
-        "score": 3,
-        "summary_th": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH (Hacker News)"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "source": "Hacker News",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 304,
-        "summary_th": "I gave Claude a $100 drone and some instructions (Hacker News)"
+        "score": 929,
+        "summary_th": "LLM UI smells and how to avoid them (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
@@ -70,14 +63,6 @@
         "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 25,432"
       },
       {
-        "title": "thinkingmachines/Inkling-2-Mini",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
-        "score": 350195,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 350,195"
-      },
-      {
         "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -86,12 +71,20 @@
         "summary_th": "Task: image-text-to-text | Tags: gguf, llama.cpp, qwen4, uncensored, abliteration | Downloads: 1,876,298"
       },
       {
-        "title": "ibm-granite/granite-docling-v2-2b",
+        "title": "thinkingmachines/Inkling-2-Mini",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-        "download_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/tree/main",
-        "score": 12872,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, granite_docling, image-text-to-text, granite | Downloads: 12,872"
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
+        "score": 350195,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 350,195"
+      },
+      {
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "download_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main",
+        "score": 667,
+        "summary_th": "Task: text-generation | Tags: gguf, gsq, rco, quantization, mixed-precision"
       },
       {
         "title": "google/cellgemma-e4b",
@@ -102,28 +95,28 @@
         "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 14,517"
       },
       {
+        "title": "n8n-io/n8n",
+        "source": "GitHub",
+        "url": "https://github.com/n8n-io/n8n",
+        "download_url": "https://github.com/n8n-io/n8n/releases",
+        "score": 213378,
+        "summary_th": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+      },
+      {
+        "title": "sickn33/agentic-awesome-skills",
+        "source": "GitHub",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "download_url": "https://github.com/sickn33/agentic-awesome-skills/releases",
+        "score": 50962,
+        "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+      },
+      {
         "title": "QwenLM/qwen-code",
         "source": "GitHub",
         "url": "https://github.com/QwenLM/qwen-code",
         "download_url": "https://github.com/QwenLM/qwen-code/releases",
-        "score": 31158,
-        "summary_th": "เอเจนต์เขียนโค้ด AI แบบโอเพ่นซอร์สที่อยู่ในเทอร์มินัลของคุณ"
-      },
-      {
-        "title": "manaflow-ai/cmux",
-        "source": "GitHub",
-        "url": "https://github.com/manaflow-ai/cmux",
-        "download_url": "https://github.com/manaflow-ai/cmux/releases",
-        "score": 29092,
-        "summary_th": "เทอร์มินัล macOS แบบโอเพ่นซอร์สที่ใช้ Ghostty พร้อมแท็บแนวตั้งและการแจ้งเตือนสำหรับAgentเขียนโค้ด AI สร้างขึ้นเพื่อการทำงานหลายอย่างพร้อมกัน การจัดระเบียบ และความสามารถในการตั้งโปรแกรม"
-      },
-      {
-        "title": "LnYo-Cly/ai4j",
-        "source": "GitHub",
-        "url": "https://github.com/LnYo-Cly/ai4j",
-        "download_url": "https://github.com/LnYo-Cly/ai4j/releases",
-        "score": 444,
-        "summary_th": "Java 8+ agentic SDK: การเข้าถึง LLM แบบครบวงจร (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...), บริการ AI แบบครบวงจร (รูปภาพ/วิดีโอ/เสียง...), การเรียกเครื่องมือ, MCP, RAG, ทักษะ, รันไทม์ของAgent, A2A,"
+        "score": 31176,
+        "summary_th": "An open-source AI coding agent that lives in your terminal."
       }
     ],
     "AI Agent": [
@@ -131,58 +124,65 @@
         "title": "The bitter lesson for agent memory",
         "source": "Hacker News",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 481,
+        "score": 615,
         "summary_th": "The bitter lesson for agent memory (Hacker News)"
       },
       {
-        "title": "swk-tools/threebot",
-        "source": "GitHub",
-        "url": "https://github.com/swk-tools/threebot",
-        "download_url": "https://github.com/swk-tools/threebot/releases",
-        "score": 76,
-        "summary_th": "แอปAI Agent ส่วนตัวโอเพ่นซอร์สที่โฮสต์เองซึ่งสร้างขึ้นบนรหัส T3 Think Grok Bot บนเครื่องของคุณเองและการสมัครสมาชิก AI"
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "source": "Hacker News",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+        "score": 86,
+        "summary_th": "Sovereign Agents: The Pathway to Irreversible Loss of Control (Hacker News)"
       },
       {
-        "title": "Kangentic/kangentic",
+        "title": "ccfos/nightingale",
         "source": "GitHub",
-        "url": "https://github.com/Kangentic/kangentic",
-        "download_url": "https://github.com/Kangentic/kangentic/releases",
-        "score": 158,
-        "summary_th": "สภาพแวดล้อมการพัฒนาเอเจนต์สำหรับเอเจนต์เขียนโค้ด AI"
+        "url": "https://github.com/ccfos/nightingale",
+        "download_url": "https://github.com/ccfos/nightingale/releases",
+        "score": 13552,
+        "summary_th": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server."
       },
       {
-        "title": "leandrodaf/3d-new-era-ai",
+        "title": "Raven-Gt/ai-agent-attack-signatures",
         "source": "GitHub",
-        "url": "https://github.com/leandrodaf/3d-new-era-ai",
-        "download_url": "https://github.com/leandrodaf/3d-new-era-ai/releases",
-        "score": 306,
-        "summary_th": "เครื่องมือแก้ไขการออกแบบบ้านและแผนผังชั้นแบบโอเพ่นซอร์สใน Rust (ทางเลือก Sweet Home 3D) พร้อมเซิร์ฟเวอร์ MCP ในตัว: AI Agent ของคุณวาดกำแพง ตกแต่งห้อง ตรวจสอบแสงสว่าง และ Ergo"
+        "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
+        "download_url": "https://github.com/Raven-Gt/ai-agent-attack-signatures/releases",
+        "score": 55,
+        "summary_th": "Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 frameworks; only 10 leave an attributable fingerprint on the target side."
+      },
+      {
+        "title": "langmail/caldav-mcp",
+        "source": "GitHub",
+        "url": "https://github.com/langmail/caldav-mcp",
+        "download_url": "https://github.com/langmail/caldav-mcp/releases",
+        "score": 118,
+        "summary_th": "CalDAV MCP server: gives your AI agent the events and tasks of your CalDAV calendars."
       }
     ],
     "Game/App": [
       {
-        "title": "jofizcd/Soul-of-Waifu",
+        "title": "WhiteTowerAI/ohmygame",
         "source": "GitHub",
-        "url": "https://github.com/jofizcd/Soul-of-Waifu",
-        "download_url": "https://github.com/jofizcd/Soul-of-Waifu/releases",
-        "score": 1502,
-        "summary_th": "🌌 Soul of Waifu เป็นแอปสวมบทบาทบนเดสก์ท็อปและแอปสหาย AI สร้างตัวละคร แชทและโทรหาพวกเขา พาพวกเขามารวมกันในห้องกลุ่ม เล่นเกม RPG บนโต๊ะด้วย AI Game Master สร้าง"
+        "url": "https://github.com/WhiteTowerAI/ohmygame",
+        "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
+        "score": 5681,
+        "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key."
+      },
+      {
+        "title": "genex-games/genex-desktop",
+        "source": "GitHub",
+        "url": "https://github.com/genex-games/genex-desktop",
+        "download_url": "https://github.com/genex-games/genex-desktop/releases",
+        "score": 929,
+        "summary_th": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models."
       },
       {
         "title": "Wendystar0628/AI-All-Round-Bench",
         "source": "GitHub",
         "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
         "download_url": "https://github.com/Wendystar0628/AI-All-Round-Bench/releases",
-        "score": 278,
-        "summary_th": "AI 全能测评 | AI All-Round Bench: การวัดประสิทธิภาพความท้าทายตามเวลาสำหรับเอเจนต์การเขียนโค้ด AI ซึ่งจัดเป็นหัวข้อต่างๆ สด: AI Decathlon — 13 งานใน 10 หมวดหมู่ (การพิสูจน์แบบลีน การแข่งขัน ma"
-      },
-      {
-        "title": "WhiteTowerAI/ohmygame",
-        "source": "GitHub",
-        "url": "https://github.com/WhiteTowerAI/ohmygame",
-        "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5606,
-        "summary_th": "สตูดิโอโอเพ่นซอร์สสำหรับสร้างเกมด้วย AI สตูดิโอเกมคนเดียวของคุณเอง ทุกสิ่งที่คุณต้องการเพื่อสร้างเกมด้วย AI ในแอปเดียว ผ้าใบเกม  นำกุญแจมาเอง"
+        "score": 294,
+        "summary_th": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition ma"
       }
     ],
     "Token Saver & Monetize": [
@@ -191,28 +191,28 @@
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
         "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Tinsel Alpha เป็นโมเดลขนาดเล็กสำหรับงานเขียนโค้ดจำนวนมากและการใช้เครื่องมือ ใช้สำหรับการแก้ไขโค้ดที่เน้น การเรียกใช้เครื่องมือ และการดึงข้อมูลสำคัญจากเอกสาร ในขั้นตอนการทำงานที่ใหญ่ขึ้น"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow"
       },
       {
         "title": "Particle AI: Particle-1 (free) (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/particle-ai/particle-1:free",
         "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Particle-1 คือโมเดลเขียนโค้ดเอเจนต์ที่มีประสิทธิภาพโทเค็นจาก Particle AI ซึ่งได้รับการฝึกฝนหลังการฝึกอบรมบน DeepSeek V4.1 Flash เหมาะสำหรับงานวิศวกรรมซอฟต์แวร์ เช่น เวิร์กโฟลว์เทอร์มินัล c"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, c"
       },
       {
         "title": "Google: Lyria 3 Pro Preview (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
         "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | เพลงเต็มมีราคา 0.08 ดอลลาร์ต่อเพลง Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้างคุณภาพสูงได้"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Full-length songs are priced at $0.08 per song. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate high-quality"
       },
       {
         "title": "Google: Lyria 3 Clip Preview (FREE)",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
         "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | คลิปความยาว 30 วินาทีมีราคา 0.04 ดอลลาร์ต่อคลิป Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้าง..."
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | 30 second duration clips are priced at $0.04 per clip. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate..."
       }
     ]
   }
