@@ -1,188 +1,188 @@
 {
-  "generated_at": "2026-12-07T15:54:14.263340+07:00",
+  "generated_at": "2026-12-08T18:08:07.043246+07:00",
   "categories": {
     "CLI/Coding": [
       {
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
         "source": "Hacker News",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "score": 302,
-        "summary_th": "NSA weighing restrictions on AI-powered cryptography work (Hacker News)"
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "score": 378,
+        "summary_th": "Ask HN: Is AI \"Skill\" Irrelevant? (Hacker News)"
       },
       {
-        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
         "source": "Hacker News",
-        "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "score": 380,
-        "summary_th": "Claude now burns your own tokens preparing bug reports for Anthropic (Hacker News)"
+        "url": "https://zhoujingyu.com/nedo/",
+        "score": 128,
+        "summary_th": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation (Hacker News)"
       },
       {
-        "title": "LLM UI smells and how to avoid them",
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
         "source": "Hacker News",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 931,
-        "summary_th": "LLM UI smells and how to avoid them (Hacker News)"
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "score": 143,
+        "summary_th": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o (Hacker News)"
       },
       {
-        "title": "The Proof in the Code",
+        "title": "Xbox partners CLI",
         "source": "Hacker News",
-        "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-        "score": 26,
-        "summary_th": "The Proof in the Code (Hacker News)"
+        "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+        "score": 188,
+        "summary_th": "Xbox partners CLI (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
         "source": "Hugging Face",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "download_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
-        "score": 102783,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 102,783"
-      },
-      {
-        "title": "Amazon-FMR/Ergo",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
-        "score": 22534,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 22,534"
+        "score": 133411,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 133,411"
       },
       {
         "title": "unsloth/Qwen4-35B-A3B-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "download_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main",
-        "score": 11246009,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 11,246,009"
+        "score": 14430809,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 14,430,809"
+      },
+      {
+        "title": "Amazon-FMR/Ergo",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
+        "score": 27306,
+        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 27,306"
       },
       {
         "title": "baidu/Unlimited-SVG",
         "source": "Hugging Face",
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
-        "score": 25432,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 25,432"
+        "score": 28491,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 28,491"
       },
       {
         "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
-        "score": 1876298,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, llama.cpp, qwen4, uncensored, abliteration | Downloads: 1,876,298"
-      },
-      {
-        "title": "thinkingmachines/Inkling-2-Mini",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
-        "score": 350195,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 350,195"
+        "score": 3389710,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, safetensors, llama.cpp, qwen4, uncensored | Downloads: 3,389,710"
       },
       {
         "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "download_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main",
-        "score": 668,
-        "summary_th": "Task: text-generation | Tags: gguf, gsq, rco, quantization, mixed-precision"
+        "score": 491350,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, gsq, rco, quantization, mixed-precision | Downloads: 491,350"
+      },
+      {
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
+        "score": 368402,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 368,402"
       },
       {
         "title": "google/cellgemma-e4b",
         "source": "Hugging Face",
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "download_url": "https://huggingface.co/google/cellgemma-e4b/tree/main",
-        "score": 14517,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 14,517"
+        "score": 16530,
+        "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 16,530"
       },
       {
-        "title": "clipy-recorder/clipy",
+        "title": "career-ops-hq/career-ops",
         "source": "GitHub",
-        "url": "https://github.com/clipy-recorder/clipy",
-        "download_url": "https://github.com/clipy-recorder/clipy/releases",
-        "score": 2070,
-        "summary_th": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "download_url": "https://github.com/career-ops-hq/career-ops/releases",
+        "score": 87295,
+        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview "
       },
       {
-        "title": "sickn33/agentic-awesome-skills",
+        "title": "n8n-io/n8n",
         "source": "GitHub",
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "download_url": "https://github.com/sickn33/agentic-awesome-skills/releases",
-        "score": 50963,
-        "summary_th": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+        "url": "https://github.com/n8n-io/n8n",
+        "download_url": "https://github.com/n8n-io/n8n/releases",
+        "score": 213461,
+        "summary_th": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
       },
       {
-        "title": "wink-run/tokenbank",
+        "title": "azalio/map-framework",
         "source": "GitHub",
-        "url": "https://github.com/wink-run/tokenbank",
-        "download_url": "https://github.com/wink-run/tokenbank/releases",
-        "score": 111,
-        "summary_th": "Token Bank — the local LLM gateway that sits between your AI agents and every provider.  Know where tokens go · Spend less with smart routing to Ollama, Groq, GitHub Models · Earn "
+        "url": "https://github.com/azalio/map-framework",
+        "download_url": "https://github.com/azalio/map-framework/releases",
+        "score": 143,
+        "summary_th": "Plan-then-build AI coding for Claude Code & Codex CLI — you approve the plan before the model writes a line of code. SPEC → PLAN → TEST → CODE → REVIEW → LEARN"
       }
     ],
     "AI Agent": [
       {
-        "title": "The bitter lesson for agent memory",
+        "title": "Asked coding agents to record the problems while working, they recorded nothing",
         "source": "Hacker News",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 616,
-        "summary_th": "The bitter lesson for agent memory (Hacker News)"
+        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "score": 9,
+        "summary_th": "Asked coding agents to record the problems while working, they recorded nothing (Hacker News)"
       },
       {
-        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-        "source": "Hacker News",
-        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-        "score": 86,
-        "summary_th": "Sovereign Agents: The Pathway to Irreversible Loss of Control (Hacker News)"
-      },
-      {
-        "title": "unslothai/unsloth",
+        "title": "shenyangs/Guanlan",
         "source": "GitHub",
-        "url": "https://github.com/unslothai/unsloth",
-        "download_url": "https://github.com/unslothai/unsloth/releases",
-        "score": 81839,
-        "summary_th": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+        "url": "https://github.com/shenyangs/Guanlan",
+        "download_url": "https://github.com/shenyangs/Guanlan/releases",
+        "score": 57,
+        "summary_th": "观澜 / Guanlan：AI Agent 的中文互联网研究、阅读与信源路由工具。"
       },
       {
-        "title": "JeffSteinbok/reMarkableSync",
+        "title": "career-ops-hq/career-ops",
         "source": "GitHub",
-        "url": "https://github.com/JeffSteinbok/reMarkableSync",
-        "download_url": "https://github.com/JeffSteinbok/reMarkableSync/releases",
-        "score": 66,
-        "summary_th": "Sync reMarkable to PDF and MarkDown via either USB or Wifi. Backup your device and let your AI agents reason over the content."
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "download_url": "https://github.com/career-ops-hq/career-ops/releases",
+        "score": 87295,
+        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview "
       },
       {
-        "title": "bex-co/beancount-io",
+        "title": "thesysdev/openui",
         "source": "GitHub",
-        "url": "https://github.com/bex-co/beancount-io",
-        "download_url": "https://github.com/bex-co/beancount-io/releases",
-        "score": 921,
-        "summary_th": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo."
+        "url": "https://github.com/thesysdev/openui",
+        "download_url": "https://github.com/thesysdev/openui/releases",
+        "score": 21136,
+        "summary_th": "The Open Standard for Generative UI"
       }
     ],
     "Game/App": [
+      {
+        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+        "source": "Hacker News",
+        "url": "https://carol-lyh.github.io/Jeveration/",
+        "score": 36,
+        "summary_th": "Jeveration: A frozen vision-language model –> 512 px image as one decision (Hacker News)"
+      },
       {
         "title": "WhiteTowerAI/ohmygame",
         "source": "GitHub",
         "url": "https://github.com/WhiteTowerAI/ohmygame",
         "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5682,
+        "score": 5851,
         "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key."
-      },
-      {
-        "title": "genex-games/genex-desktop",
-        "source": "GitHub",
-        "url": "https://github.com/genex-games/genex-desktop",
-        "download_url": "https://github.com/genex-games/genex-desktop/releases",
-        "score": 929,
-        "summary_th": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models."
       },
       {
         "title": "Wendystar0628/AI-All-Round-Bench",
         "source": "GitHub",
         "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
         "download_url": "https://github.com/Wendystar0628/AI-All-Round-Bench/releases",
-        "score": 294,
+        "score": 306,
         "summary_th": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition ma"
+      },
+      {
+        "title": "genex-games/genex-desktop",
+        "source": "GitHub",
+        "url": "https://github.com/genex-games/genex-desktop",
+        "download_url": "https://github.com/genex-games/genex-desktop/releases",
+        "score": 932,
+        "summary_th": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models."
       }
     ],
     "Token Saver & Monetize": [
