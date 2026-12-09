@@ -80,6 +80,9 @@ footer{ padding:26px var(--gap) 40px; text-align:center; color:var(--muted); fon
   .grid{ grid-template-columns:repeat(3,1fr); }
 }
 </style>
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
 </head>
 <body>
 <header>
@@ -148,5 +151,6 @@ function load(){
 }
 load();
 </script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script>
 </body>
 </html>
