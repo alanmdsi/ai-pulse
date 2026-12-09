@@ -1,197 +1,123 @@
 {
-  "generated_at": "2026-12-08T18:08:07.043246+07:00",
+  "generated_at": "2026-12-09T18:50:55.125729+07:00",
   "categories": {
     "CLI/Coding": [
       {
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50796504",
-        "score": 378,
-        "summary_th": "Ask HN: Is AI \"Skill\" Irrelevant? (Hacker News)"
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "score": 905,
+        "summary_th": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming” (Hacker News)"
       },
       {
-        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
         "source": "Hacker News",
-        "url": "https://zhoujingyu.com/nedo/",
-        "score": 128,
-        "summary_th": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation (Hacker News)"
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "score": 371,
+        "summary_th": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad (Hacker News)"
       },
       {
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "title": "State of AI, 2026",
         "source": "Hacker News",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 143,
-        "summary_th": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o (Hacker News)"
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "score": 491,
+        "summary_th": "State of AI, 2026 (Hacker News)"
       },
       {
-        "title": "Xbox partners CLI",
+        "title": "Local LLM development is here?",
         "source": "Hacker News",
-        "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-        "score": 188,
-        "summary_th": "Xbox partners CLI (Hacker News)"
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "score": 394,
+        "summary_th": "Local LLM development is here? (Hacker News)"
+      },
+      {
+        "title": "I am curious about the anti-AI motivations",
+        "source": "Hacker News",
+        "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+        "score": 194,
+        "summary_th": "I am curious about the anti-AI motivations (Hacker News)"
+      },
+      {
+        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "source": "Hacker News",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+        "score": 202,
+        "summary_th": "Cloudflare CLI (cf) 1.0 is now generally available (Hacker News)"
       },
       {
         "title": "Qwen/Qwen4-35B-A3B",
         "source": "Hugging Face",
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "download_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
-        "score": 133411,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 133,411"
+        "score": 185717,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 185,717"
       },
       {
         "title": "unsloth/Qwen4-35B-A3B-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "download_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main",
-        "score": 14430809,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 14,430,809"
+        "score": 19657794,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 19,657,794"
       },
       {
         "title": "Amazon-FMR/Ergo",
         "source": "Hugging Face",
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
-        "score": 27306,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 27,306"
-      },
-      {
-        "title": "baidu/Unlimited-SVG",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
-        "score": 28491,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 28,491"
+        "score": 35188,
+        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 35,188"
       },
       {
         "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
-        "score": 3389710,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, safetensors, llama.cpp, qwen4, uncensored | Downloads: 3,389,710"
+        "score": 5282855,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, safetensors, llama.cpp, qwen4, uncensored | Downloads: 5,282,855"
       },
       {
         "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "source": "Hugging Face",
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "download_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main",
-        "score": 491350,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, gsq, rco, quantization, mixed-precision | Downloads: 491,350"
+        "score": 1597387,
+        "summary_th": "Task: image-text-to-text | Tags: gguf, gsq, rco, quantization, mixed-precision | Downloads: 1,597,387"
+      },
+      {
+        "title": "baidu/Unlimited-SVG",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
+        "score": 33180,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 33,180"
+      },
+      {
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "download_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main",
+        "score": 10709,
+        "summary_th": "Task: automatic-speech-recognition | Tags: transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio | Downloads: 10,709"
       },
       {
         "title": "thinkingmachines/Inkling-2-Mini",
         "source": "Hugging Face",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "download_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/main",
-        "score": 368402,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 368,402"
-      },
-      {
-        "title": "google/cellgemma-e4b",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/google/cellgemma-e4b",
-        "download_url": "https://huggingface.co/google/cellgemma-e4b/tree/main",
-        "score": 16530,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, gemma4_text, text-generation, biology | Downloads: 16,530"
-      },
-      {
-        "title": "career-ops-hq/career-ops",
-        "source": "GitHub",
-        "url": "https://github.com/career-ops-hq/career-ops",
-        "download_url": "https://github.com/career-ops-hq/career-ops/releases",
-        "score": 87295,
-        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview "
-      },
-      {
-        "title": "n8n-io/n8n",
-        "source": "GitHub",
-        "url": "https://github.com/n8n-io/n8n",
-        "download_url": "https://github.com/n8n-io/n8n/releases",
-        "score": 213461,
-        "summary_th": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-      },
-      {
-        "title": "azalio/map-framework",
-        "source": "GitHub",
-        "url": "https://github.com/azalio/map-framework",
-        "download_url": "https://github.com/azalio/map-framework/releases",
-        "score": 143,
-        "summary_th": "Plan-then-build AI coding for Claude Code & Codex CLI — you approve the plan before the model writes a line of code. SPEC → PLAN → TEST → CODE → REVIEW → LEARN"
+        "score": 399778,
+        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, inkling2_loop, image-text-to-text, conversational | Downloads: 399,778"
       }
     ],
-    "AI Agent": [
-      {
-        "title": "Asked coding agents to record the problems while working, they recorded nothing",
-        "source": "Hacker News",
-        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-        "score": 9,
-        "summary_th": "Asked coding agents to record the problems while working, they recorded nothing (Hacker News)"
-      },
-      {
-        "title": "shenyangs/Guanlan",
-        "source": "GitHub",
-        "url": "https://github.com/shenyangs/Guanlan",
-        "download_url": "https://github.com/shenyangs/Guanlan/releases",
-        "score": 57,
-        "summary_th": "观澜 / Guanlan：AI Agent 的中文互联网研究、阅读与信源路由工具。"
-      },
-      {
-        "title": "career-ops-hq/career-ops",
-        "source": "GitHub",
-        "url": "https://github.com/career-ops-hq/career-ops",
-        "download_url": "https://github.com/career-ops-hq/career-ops/releases",
-        "score": 87295,
-        "summary_th": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview "
-      },
-      {
-        "title": "thesysdev/openui",
-        "source": "GitHub",
-        "url": "https://github.com/thesysdev/openui",
-        "download_url": "https://github.com/thesysdev/openui/releases",
-        "score": 21136,
-        "summary_th": "The Open Standard for Generative UI"
-      }
-    ],
-    "Game/App": [
-      {
-        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-        "source": "Hacker News",
-        "url": "https://carol-lyh.github.io/Jeveration/",
-        "score": 36,
-        "summary_th": "Jeveration: A frozen vision-language model –> 512 px image as one decision (Hacker News)"
-      },
-      {
-        "title": "WhiteTowerAI/ohmygame",
-        "source": "GitHub",
-        "url": "https://github.com/WhiteTowerAI/ohmygame",
-        "download_url": "https://github.com/WhiteTowerAI/ohmygame/releases",
-        "score": 5851,
-        "summary_th": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key."
-      },
-      {
-        "title": "Wendystar0628/AI-All-Round-Bench",
-        "source": "GitHub",
-        "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
-        "download_url": "https://github.com/Wendystar0628/AI-All-Round-Bench/releases",
-        "score": 306,
-        "summary_th": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition ma"
-      },
-      {
-        "title": "genex-games/genex-desktop",
-        "source": "GitHub",
-        "url": "https://github.com/genex-games/genex-desktop",
-        "download_url": "https://github.com/genex-games/genex-desktop/releases",
-        "score": 932,
-        "summary_th": "Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, Godot, Roblox or Three.js with any AI, including local models."
-      }
-    ],
+    "AI Agent": [],
+    "Game/App": [],
     "Token Saver & Monetize": [
       {
-        "title": "Tinsel Alpha (FREE)",
+        "title": "Meta: Muse Ember 1.1 (free) (FREE)",
         "source": "OpenRouter",
-        "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
+        "url": "https://openrouter.ai/models/meta/muse-ember-1.1:free",
         "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow"
+        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding su"
       },
       {
         "title": "Particle AI: Particle-1 (free) (FREE)",
