@@ -20,7 +20,7 @@ jobs:
 
       - name: Run fetch.py
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python fetch.py
 
       - name: Commit data.json if changed

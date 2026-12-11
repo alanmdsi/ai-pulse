@@ -1,141 +1,199 @@
-#!/usr/bin/env python3
-"""AI Pulse fetcher — pulls AI trends from free APIs, summarizes in Thai via Gemini, saves data.json."""
+##!/usr/bin/env python3
+"""AI Pulse fetcher — fast, lightweight AI CLI, free tools, MCP, token savers & trends."""
 import json
 import os
 import re
 import sys
-import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
-DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_PATH = os.path.join(BASE_DIR, "data.json")
+
+
+def load_dotenv(path=None):
+    """Load KEY=VALUE pairs from .env into os.environ without overriding existing vars."""
+    path = path or os.path.join(BASE_DIR, ".env")
+    if not os.path.isfile(path):
+        return
+    try:
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, _, value = line.partition("=")
+                key = key.strip()
+                value = value.strip().strip("\"'").strip()
+                if key and key not in os.environ:
+                    os.environ[key] = value
+    except OSError:
+        pass
+
+
+def clean_key(value):
+    """Return a usable ASCII key; strip quotes/whitespace and reject empty/placeholder values."""
+    value = (value or "").strip().strip("\"'").strip()
+    if not value or not value.isascii():
+        return ""
+    low = value.lower()
+    placeholders = (
+        "your_", "your-", "changeme", "change-me", "placeholder",
+        "example", "test", "xxxx", "api_key_here", "none", "null", "<", ">",
+    )
+    if any(p in low for p in placeholders):
+        return ""
+    return value
+
+
+load_dotenv()
+
+OPENROUTER_KEY = clean_key(os.environ.get("OPENROUTER_API_KEY"))
+GITHUB_TOKEN = clean_key(os.environ.get("GITHUB_TOKEN"))
 TH = timezone(timedelta(hours=7))
 
-SOURCES = {
-    "hackernews": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "huggingface": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=8",
-    "github_trending": "https://github-trending-api.now.sh/repositories",
-}
+CAT_CLI = "Free AI CLI & Agents"
+CAT_MCP = "MCP, Skills & Workflows"
+CAT_TOKEN = "Token Saver & Free APIs"
+CAT_TREND = "Trends, Releases & Niches"
+
+BLACKLIST_RE = re.compile(
+    r"\b(gguf|quantized|exl2|awq|gptq|brain model|wifi|unbricking|vehicles in games|minecraft|wallpaper|nsfw|uncensored)\b",
+    re.IGNORECASE,
+)
+
+NON_TEXT_MODEL_RE = re.compile(
+    r"(lyria|whisper|tts|audio|music|speech|image|vision|embed|toolcall|tool-call|tool_call|guard|moderation|rerank|sdxl|stable-diffusion|flux)",
+    re.IGNORECASE,
+)
+
+TH_FIXES = (
+    ("ตัวแทน AI", "AI Agent"),
+    ("ตัวแทน", "Agent"),
+    ("การเข้ารหัส", "เขียนโค้ด"),
+    ("พร้อมจ่าย", "Prompt"),
+)
 
 
-def http_get(url, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
+def http_get(url, headers=None, timeout=10):
+    hdrs = {"User-Agent": "ai-pulse-fetch/3.0"}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, headers=hdrs)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def fetch_hn(limit=6):
+def gh_headers():
+    h = {"Accept": "application/vnd.github+json"}
+    if GITHUB_TOKEN:
+        h["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+    return h
+
+
+def infer_badges(item):
+    text = f"{item.get('title', '')} {item.get('description', '')} {item.get('source', '')}".lower()
+    badges = []
+    if any(k in text for k in ["free", "$0.00", "open-source", "open source", "mit", "apache-2.0", "byok", "ollama", "local"]):
+        badges.append("FREE/OSS")
+    if any(k in text for k in ["cli", "terminal", "tui", "command-line", "command line", "shell"]):
+        badges.append("CLI")
+    if any(k in text for k in ["mcp", "model context protocol", "skill", "workflow", "subagent"]):
+        badges.append("MCP/AGENT")
+    if any(k in text for k in ["router", "proxy", "token", "context", "compress", "cache", "quota"]):
+        badges.append("TOKEN SAVER")
+    if "release" in text or re.search(r"\bv\d+\.\d+", text):
+        badges.append("RELEASE")
+    return badges[:3]
+
+
+def fetch_github_tools():
     items = []
-    ai_pattern = re.compile(
-        r"\b(ai|llm|llms|gpt|claude|gemini|agent|agents|cli|coding|code|programming|developer|terminal|mcp|openai|anthropic|deepseek|llama|mistral|copilot|cursor|rag|model|neural)\b",
-        re.IGNORECASE,
-    )
-    try:
-        ids = json.loads(http_get(SOURCES["hackernews"]))[:50]
-        for i in ids:
-            if len(items) >= limit:
-                break
-            try:
-                story = json.loads(
-                    http_get(f"https://hacker-news.firebaseio.com/v0/item/{i}.json")
-                )
-            except Exception:
-                continue
-            if not story or story.get("type") != "story":
-                continue
-            title = story.get("title", "")
-            if not ai_pattern.search(title):
-                continue
-            items.append(
-                {
-                    "title": title,
-                    "source": "Hacker News",
-                    "url": story.get("url") or f"https://news.ycombinator.com/item?id={i}",
-                    "score": story.get("score", 0),
-                }
-            )
-    except Exception as e:
-        print("HN error:", e, file=sys.stderr)
-    return items
-
-
-def fetch_hf(limit=8):
-    items = []
-    try:
-        models = json.loads(http_get(SOURCES["huggingface"]))[:limit]
-        for m in models:
-            model_id = m.get("modelId", "")
-            pipeline = m.get("pipeline_tag") or ""
-            tags = [t for t in (m.get("tags") or []) if not t.startswith(("license:", "arxiv:", "region:"))][:5]
-            downloads = m.get("downloads", 0) or 0
-            parts = []
-            if pipeline:
-                parts.append(f"Task: {pipeline}")
-            if tags:
-                parts.append(f"Tags: {', '.join(tags)}")
-            if downloads:
-                parts.append(f"Downloads: {downloads:,}")
-            items.append(
-                {
-                    "title": model_id,
-                    "description": " | ".join(parts),
-                    "source": "Hugging Face",
-                    "url": f"https://huggingface.co/{model_id}",
-                    "download_url": f"https://huggingface.co/{model_id}/tree/main",
-                    "score": downloads or m.get("likes", 0),
-                }
-            )
-    except Exception as e:
-        print("HF error:", e, file=sys.stderr)
-    return items
-
-
-def fetch_github(per_category=3):
-    items = []
-    queries = {
-        "CLI/Coding": "ai cli coding stars:>50",
-        "AI Agent": "ai agent stars:>50",
-        "Game/App": "ai game app stars:>50",
-    }
-    for cat, q in queries.items():
+    seen = set()
+    since_date = (datetime.now(timezone.utc) - timedelta(days=45)).strftime("%Y-%m-%d")
+    searches = [
+        (CAT_CLI, f"(cli OR terminal OR tui) (coding OR agent OR llm) pushed:>={since_date} stars:>80", 5),
+        (CAT_MCP, f"(mcp OR \"model context protocol\" OR \"agent skill\" OR \"context compression\") pushed:>={since_date} stars:>50", 5),
+        (CAT_TOKEN, f"(llm router OR api proxy OR token saver OR free api) pushed:>={since_date} stars:>50", 3),
+    ]
+    for cat, q, limit in searches:
         try:
             params = urllib.parse.urlencode(
-                {"q": q, "sort": "updated", "order": "desc", "per_page": per_category}
+                {"q": q, "sort": "stars", "order": "desc", "per_page": limit + 3}
             )
             url = f"https://api.github.com/search/repositories?{params}"
-            req = urllib.request.Request(
-                url,
-                headers={
-                    "User-Agent": "ai-pulse-fetch/1.0",
-                    "Accept": "application/vnd.github+json",
-                },
-            )
-            with urllib.request.urlopen(req, timeout=15) as r:
-                data = json.loads(r.read().decode("utf-8"))
+            data = json.loads(http_get(url, headers=gh_headers(), timeout=10).decode("utf-8"))
+            count = 0
             for repo in data.get("items", []):
+                full_name = repo.get("full_name", "")
+                desc = (repo.get("description") or "").strip()
+                if not full_name or full_name in seen or BLACKLIST_RE.search(f"{full_name} {desc}"):
+                    continue
+                seen.add(full_name)
+                lic = (repo.get("license") or {}).get("spdx_id") or ""
+                lic_str = f" [{lic}]" if lic and lic != "NOASSERTION" else ""
                 items.append(
                     {
-                        "title": repo.get("full_name", ""),
-                        "description": repo.get("description") or "",
+                        "title": full_name,
+                        "description": f"{desc}{lic_str}".strip(),
                         "source": "GitHub",
                         "url": repo.get("html_url", ""),
-                        "download_url": f"{repo.get('html_url', '')}/releases" if repo.get("html_url") else "",
-                        "score": repo.get("stargazers_count", 0),
+                        "download_url": f"{repo.get('html_url', '')}/releases",
+                        "score": f"★ {repo.get('stargazers_count', 0):,}",
                         "category": cat,
                     }
                 )
+                count += 1
+                if count >= limit:
+                    break
         except Exception as e:
-            print(f"GitHub error ({cat}):", e, file=sys.stderr)
+            print(f"GitHub error ({cat}): {e}", file=sys.stderr)
     return items
 
 
-def fetch_openrouter(limit=4):
+def fetch_core_cli_releases():
+    repos = [
+        "anomalyco/opencode",
+        "openai/codex",
+        "QwenLM/qwen-code",
+        "block/goose",
+        "cline/cline",
+        "aider-ai/aider",
+    ]
     items = []
+    for repo in repos:
+        try:
+            url = f"https://api.github.com/repos/{repo}/releases/latest"
+            rel = json.loads(http_get(url, headers=gh_headers(), timeout=8).decode("utf-8"))
+            tag = rel.get("tag_name") or ""
+            body = re.sub(r"\s+", " ", (rel.get("body") or "").strip())
+            if not tag:
+                continue
+            items.append(
+                {
+                    "title": f"{repo.split('/')[-1]} {tag}",
+                    "description": f"Release {tag}: {body[:220]}",
+                    "source": "CLI Release",
+                    "url": rel.get("html_url") or f"https://github.com/{repo}/releases",
+                    "download_url": rel.get("html_url") or f"https://github.com/{repo}/releases",
+                    "score": tag,
+                    "category": CAT_TREND,
+                }
+            )
+            if len(items) >= 4:
+                break
+        except Exception:
+            continue
+    return items
+
+
+def fetch_openrouter_free_models(limit=5):
+    free_models = []
+    cards = []
     try:
-        data = json.loads(http_get("https://openrouter.ai/api/v1/models"))
-        models = []
+        data = json.loads(http_get("https://openrouter.ai/api/v1/models", timeout=10).decode("utf-8"))
+        ranked = []
         for m in data.get("data", []):
             mid = m.get("id", "")
             pricing = m.get("pricing") or {}
@@ -145,246 +203,161 @@ def fetch_openrouter(limit=4):
             except (TypeError, ValueError):
                 continue
             ctx = m.get("context_length") or 0
-            if p < 0 or c < 0 or ctx <= 0:
-                continue
-            models.append((p + c, -ctx, m, p, c))
-        models.sort(key=lambda x: (x[0], x[1]))
-        for _, _, m, p, c in models[:limit]:
-            mid = m.get("id", "")
-            name = m.get("name") or mid
+            if p == 0 and c == 0 and ctx > 0 and mid and not NON_TEXT_MODEL_RE.search(mid):
+                ranked.append((-ctx, mid, m))
+        ranked.sort(key=lambda x: x[0])
+        free_models = [mid for _, mid, _ in ranked[:4]]
+
+        for _, mid, m in ranked[:limit]:
+            name = (m.get("name") or mid).replace(" (free)", "")
             ctx = m.get("context_length") or 0
-            price_str = "FREE" if (p == 0 and c == 0) else f"${p * 1e6:.2f}/1M"
-            desc = (m.get("description") or "").strip().replace("\n", " ")
-            items.append(
+            desc = re.sub(r"\s+", " ", (m.get("description") or "").strip())
+            cards.append(
                 {
-                    "title": f"{name} ({price_str})",
-                    "description": f"Context {ctx:,} tokens, prompt ${p * 1e6:.2f}/1M, completion ${c * 1e6:.2f}/1M — {desc[:180]}",
+                    "title": f"{name} [FREE]",
+                    "description": f"Context {ctx:,} tokens ($0.00/1M) — {desc[:160]}",
                     "source": "OpenRouter",
                     "url": f"https://openrouter.ai/models/{mid}",
-                    "score": ctx,
-                    "category": "Token Saver & Monetize",
+                    "score": f"{ctx // 1024}K ctx",
+                    "category": CAT_TOKEN,
                 }
             )
     except Exception as e:
         print("OpenRouter error:", e, file=sys.stderr)
-    return items
+    if not free_models:
+        free_models = ["openrouter/free"]
+    return free_models, cards
 
 
-def fetch_monetize(limit=4):
+def fetch_hn_dev_trends(limit=5):
     items = []
+    seen = set()
+    params = urllib.parse.urlencode(
+        {
+            "query": "Show HN CLI OR terminal OR MCP OR coding agent OR token",
+            "tags": "story",
+            "numericFilters": "points>12",
+            "hitsPerPage": 12,
+        }
+    )
     try:
-        url = "https://hn.algolia.com/api/v1/search_by_date?query=Show%20HN%20AI%20revenue%20OR%20MRR%20OR%20SaaS&tags=story&numericFilters=points>15&hitsPerPage=6"
-        data = json.loads(http_get(url))
-        for hit in data.get("hits", [])[:limit]:
+        data = json.loads(http_get(f"https://hn.algolia.com/api/v1/search_by_date?{params}", timeout=10).decode("utf-8"))
+        for hit in data.get("hits", []):
+            title = hit.get("title", "")
             oid = hit.get("objectID", "")
+            if not title or oid in seen or BLACKLIST_RE.search(title):
+                continue
+            seen.add(oid)
             items.append(
                 {
-                    "title": hit.get("title", ""),
-                    "source": "HN Indie",
+                    "title": title,
+                    "description": f"HN ({hit.get('points', 0)} pts, {hit.get('num_comments', 0)} comments)",
+                    "source": "Hacker News",
                     "url": hit.get("url") or f"https://news.ycombinator.com/item?id={oid}",
-                    "score": hit.get("points", 0),
-                    "category": "Token Saver & Monetize",
+                    "score": f"▲ {hit.get('points', 0)}",
+                    "category": CAT_TREND,
                 }
             )
+            if len(items) >= limit:
+                break
     except Exception as e:
-        print("Monetize HN error:", e, file=sys.stderr)
+        print("HN error:", e, file=sys.stderr)
     return items
 
 
-MOCK = {
-    "CLI/Coding": [
-        {
-            "title": " ripgrep — ค้นหาข้อความเร็วระดับเครื่อง",
-            "source": "GitHub Trending",
-            "url": "https://github.com/BurntSushi/ripgrep",
-            "score": 45000,
-            "summary_th": "เครื่องมือค้นหาข้อความในไดเรกทอรีที่เร็วมาก เหมาะสำหรับนักพัฒนาที่ต้องการหาโค้ดหรือล็อกอย่างรวดเร็ว",
-        }
-    ],
-    "AI Agent": [
-        {
-            "title": " AutoGPT — เอเจนต์ AI อัตโนมัติ",
-            "source": "GitHub Trending",
-            "url": "https://github.com/Significant-Gravitas/AutoGPT",
-            "score": 160000,
-            "summary_th": "เอเจนต์ AI ที่วางแผนและดำเนินงานหลายขั้นตอนได้ด้วยตนเอง เหมาะสำหรับงานวิจัยและเขียนโค้ดอัตโนมัติ",
-        }
-    ],
-    "Game/App": [
-        {
-            "title": " Stable Diffusion WebUI — วาดภาพด้วย AI",
-            "source": "Hugging Face",
-            "url": "https://huggingface.co/spaces",
-            "score": 90000,
-            "summary_th": "เว็บอินเทอร์เฟซสำหรับสร้างภาพจากข้อความ usando โมเดล Stable Diffusion เล่นได้บนมือถือและเดสก์ท็อป",
-        }
-    ],
-}
-
-
-TH_FIXES = (
-    ("กอดหน้า", "Hugging Face"),
-    ("หม้อแปลงประโยค", "Sentence-Transformers"),
-    ("Transformersไฟฟ้า", "Transformers"),
-    ("หม้อแปลง", "Transformers"),
-    ("ตัวแทน AI", "AI Agent"),
-    ("ตัวแทน", "Agent"),
-    ("การเข้ารหัส", "เขียนโค้ด"),
-    ("เซฟเทนเซอร์", "safetensors"),
-    ("ตัวป้องกัน", "safetensors"),
-    ("ข่าวแฮ็กเกอร์", "Hacker News"),
-    ("พร้อมจ่าย", "Prompt"),
-    ("พร้อมรับเงิน", "Prompt"),
-    ("รูปภาพข้อความเป็นข้อความ", "Image-Text-to-Text"),
-)
-
-
-def google_translate_th(text):
+def translate_th_light(text):
     if not text:
         return ""
     try:
-        q = urllib.parse.quote(text[:500])
+        q = urllib.parse.quote(text[:350])
         url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=th&dt=t&q={q}"
-        req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            res = json.loads(r.read().decode("utf-8"))
-        translated = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
+        res = json.loads(http_get(url, timeout=5).decode("utf-8"))
+        out = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
         for bad, good in TH_FIXES:
-            translated = translated.replace(bad, good)
-        return translated or text
-    except Exception as e:
-        print(f"Translate fallback error: {e}", file=sys.stderr)
+            out = out.replace(bad, good)
+        return out or text
+    except Exception:
         return text
 
 
-def fallback_summary(item):
-    source = item.get("source", "")
-    desc = item.get("description", "")
-    if source in ("Hacker News", "HN Indie") and not desc:
-        return f"{item['title']} ({source})"
-    if source == "OpenRouter" and " — " in desc:
-        meta, body = desc.split(" — ", 1)
-        return f"{meta} | {google_translate_th(body)}"
-    if source == "Hugging Face" and desc:
-        return desc
-    raw_text = desc[:180] if desc else f"{item['title']} ({source})"
-    return google_translate_th(raw_text)
+def fast_fallback(item):
+    desc = (item.get("description") or "").strip()
+    if not desc:
+        return item.get("title", "")
+    # แปลเฉพาะส่วนคำอธิบายสั้นๆ แบบไม่ค้างนาน
+    if re.search(r"[A-Za-z]{4,}", desc):
+        return translate_th_light(desc[:220])
+    return desc[:220]
 
 
-def discover_gemini_model(api_key):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
-    req = urllib.request.Request(url, headers={"User-Agent": "ai-pulse-fetch/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        data = json.loads(r.read().decode("utf-8"))
-    excluded = ("-pro", "-lite", "embedding", "vision", "tts", "image")
-    candidates = []
-    for m in data.get("models", []):
-        name = m.get("name", "").removeprefix("models/")
-        low = name.lower()
-        if (
-            "generateContent" in m.get("supportedGenerationMethods", [])
-            and "flash" in low
-            and not any(ex in low for ex in excluded)
-        ):
-            candidates.append(name)
-    for pref in ("gemini-2.5-flash", "gemini-flash-latest"):
-        if pref in candidates:
-            return pref
-    if candidates:
-        return candidates[0]
-    raise RuntimeError("No flash model supporting generateContent found")
-
-
-def gemini_summarize_batch(items):
+def openrouter_free_summarize(items, free_models):
     if not items:
         return []
-    if not GEMINI_KEY:
-        print("Gemini error: GEMINI_API_KEY is not set", file=sys.stderr)
-        return [fallback_summary(it) for it in items]
+    if not OPENROUTER_KEY or not free_models:
+        return [fast_fallback(it) for it in items]
 
-    entries = []
+    lines = []
     for idx, it in enumerate(items):
-        desc = it.get("description", "")
-        line = f"{idx}. {it['title']} (Source: {it['source']})"
-        if desc:
-            line += f" — {desc[:300]}"
-        entries.append(line)
+        d = it.get("description", "")
+        lines.append(f"{idx}. [{it.get('category','')}] {it['title']} — {d[:200]}")
 
     prompt = (
-        f"Summarize each of the {len(items)} items below into 1-2 crisp, natural Thai sentences. "
-        "Explain what the tool/model does and its practical, coding, or money-making value. "
-        "Strictly keep proper nouns and technical terms in English "
-        "(Hugging Face, Transformers, CLI, Agent, LLM, Token, Repo, Workflow, OpenAI, Claude, Gemini). "
-        "Output ONLY a numbered list matching the exact input numbers (0. ... 1. ... etc.), one item per line.\n\n"
-        + "\n".join(entries)
+        f"Summarize each of the {len(items)} items in 1 short, sharp Thai sentence focusing on painpoint solved "
+        "and free/open-source/token-saving value. Keep English terms: CLI, TUI, MCP, Agent, LLM, Token, BYOK, Local, Repo. "
+        "Output ONLY numbered lines (0. ... 1. ...).\n\n" + "\n".join(lines)
     )
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2},
-    }
-    data = json.dumps(payload).encode("utf-8")
-    try:
-        url = (
-            "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
-            "?key=" + GEMINI_KEY
-        )
-        req = urllib.request.Request(
-            url,
-            data=data,
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=60) as r:
-            res = json.loads(r.read().decode("utf-8"))
-        text = res["candidates"][0]["content"]["parts"][0]["text"].strip()
-        parsed = {}
-        for line in text.splitlines():
-            m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
-            if m:
-                parsed[int(m.group(1))] = m.group(2).strip()
-        if not parsed:
-            raise ValueError(f"Parsed 0/{len(items)} lines. Raw: {text[:300]}")
-        return [parsed.get(i) or fallback_summary(items[i]) for i in range(len(items))]
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")
-        print(f"Gemini API HTTP error {e.code}: {body}", file=sys.stderr)
-    except Exception as e:
-        print(f"Gemini error: {e}", file=sys.stderr)
-    return [fallback_summary(it) for it in items]
 
+    for model_id in free_models:
+        try:
+            payload = {
+                "model": model_id,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.2,
+                "max_tokens": 1200,
+            }
+            req = urllib.request.Request(
+                "https://openrouter.ai/api/v1/chat/completions",
+                data=json.dumps(payload).encode("utf-8"),
+                headers={
+                    "Authorization": f"Bearer {OPENROUTER_KEY}",
+                    "Content-Type": "application/json",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=20) as r:
+                res = json.loads(r.read().decode("utf-8"))
+            content = (res["choices"][0]["message"]["content"] or "").strip()
+            parsed = {}
+            for line in content.splitlines():
+                m = re.match(r"^\s*(\d+)[\.\)]\s*(.+)$", line.strip())
+                if m:
+                    parsed[int(m.group(1))] = m.group(2).strip()
+            if len(parsed) >= max(1, len(items) // 2):
+                return [parsed.get(i) or fast_fallback(items[i]) for i in range(len(items))]
+        except Exception as e:
+            print(f"OpenRouter summary skip ({model_id}): {e}", file=sys.stderr)
+            continue
 
-def categorize(title):
-    t = title.lower()
-    if any(k in t for k in ["agent", "autogpt", "auto", "workflow", "autonomous"]):
-        return "AI Agent"
-    if any(k in t for k in ["game", "app", "diffusion", "image", "video", "space"]):
-        return "Game/App"
-    return "CLI/Coding"
+    return [fast_fallback(it) for it in items]
 
 
 def main():
     raw = []
-    raw += fetch_hn()
-    raw += fetch_hf()
-    raw += fetch_github()
-    raw += fetch_openrouter()
-    raw += fetch_monetize()
+    free_models, or_cards = fetch_openrouter_free_models(limit=5)
+    raw += fetch_github_tools()
+    raw += or_cards
+    raw += fetch_core_cli_releases()
+    raw += fetch_hn_dev_trends()
 
-    summaries = gemini_summarize_batch(raw)
-    cats = {"CLI/Coding": [], "AI Agent": [], "Game/App": [], "Token Saver & Monetize": []}
+    summaries = openrouter_free_summarize(raw, free_models)
+    cats = {CAT_CLI: [], CAT_MCP: [], CAT_TOKEN: [], CAT_TREND: []}
+
     for item, summary in zip(raw, summaries):
-        cat = item.pop("category", None) or categorize(item["title"])
+        cat = item.pop("category", CAT_CLI)
+        item["badges"] = infer_badges(item)
         item.pop("description", None)
         item["summary_th"] = summary
         cats[cat].append(item)
-
-    # Fallback to mock if nothing fetched
-    if not any(cats.values()):
-        print("No live data — using mock data.", file=sys.stderr)
-        cats = {
-            k: [dict(v) for v in vs]
-            for k, vs in MOCK.items()
-        }
 
     out = {
         "generated_at": datetime.now(TH).isoformat(),
@@ -392,7 +365,7 @@ def main():
     }
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
-    print("Wrote", DATA_PATH)
+    print(f"Wrote {DATA_PATH} ({sum(len(v) for v in cats.values())} items)")
 
 
 if __name__ == "__main__":

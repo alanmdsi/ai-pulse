@@ -1,145 +1,203 @@
 {
-  "generated_at": "2026-12-10T21:44:26.766581+07:00",
+  "generated_at": "2026-12-11T10:00:00.184698+07:00",
   "categories": {
-    "CLI/Coding": [
+    "Free AI CLI & Agents": [
       {
-        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-        "source": "Hacker News",
-        "url": "https://github.com/facebookresearch/universal-brain",
-        "score": 281,
-        "summary_th": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours (Hacker News)"
+        "title": "mattpocock/skills",
+        "source": "GitHub",
+        "url": "https://github.com/mattpocock/skills",
+        "download_url": "https://github.com/mattpocock/skills/releases",
+        "score": "★ 344,497",
+        "badges": [
+          "FREE/OSS",
+          "MCP/AGENT"
+        ],
+        "summary_th": "ทักษะสำหรับวิศวกรตัวจริง ส่งตรงจากไดเร็กทอรี .agents ของฉัน [เอ็มไอที]"
       },
       {
-        "title": "Toaster – Turns whatever’s playing into live Strudel code",
-        "source": "Hacker News",
-        "url": "https://toaster.locust.lol",
-        "score": 132,
-        "summary_th": "Toaster – Turns whatever’s playing into live Strudel code (Hacker News)"
+        "title": "obra/superpowers",
+        "source": "GitHub",
+        "url": "https://github.com/obra/superpowers",
+        "download_url": "https://github.com/obra/superpowers/releases",
+        "score": "★ 336,043",
+        "badges": [
+          "FREE/OSS",
+          "MCP/AGENT"
+        ],
+        "summary_th": "กรอบทักษะAgentและวิธีการพัฒนาซอฟต์แวร์ที่ใช้งานได้ [เอ็มไอที]"
       },
       {
-        "title": ".NET Framework flaw lets unauthenticated attackers run code",
-        "source": "Hacker News",
-        "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-        "score": 294,
-        "summary_th": ".NET Framework flaw lets unauthenticated attackers run code (Hacker News)"
+        "title": "affaan-m/ECC",
+        "source": "GitHub",
+        "url": "https://github.com/affaan-m/ECC",
+        "download_url": "https://github.com/affaan-m/ECC/releases",
+        "score": "★ 320,925",
+        "badges": [
+          "FREE/OSS",
+          "MCP/AGENT"
+        ],
+        "summary_th": "เจ้าหน้าที่ควบคุมระบบเพิ่มประสิทธิภาพการทำงาน ทักษะ สัญชาตญาณ ความจำ ความปลอดภัย และการพัฒนาที่เน้นการวิจัยเป็นหลักสำหรับ Claude Code, Codex, Opencode, Cursor และอื่นๆ [เอ็มไอที]"
       },
       {
-        "title": "Theta – A foundation model trained on neural network weights directly",
-        "source": "Hacker News",
-        "url": "https://weightspacelabs.ai/theta/",
-        "score": 577,
-        "summary_th": "Theta – A foundation model trained on neural network weights directly (Hacker News)"
+        "title": "NousResearch/hermes-agent",
+        "source": "GitHub",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "download_url": "https://github.com/NousResearch/hermes-agent/releases",
+        "score": "★ 270,308",
+        "badges": [],
+        "summary_th": "Agentที่เติบโตไปพร้อมกับคุณ"
       },
       {
-        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-        "source": "Hacker News",
-        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-        "score": 100,
-        "summary_th": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall (Hacker News)"
-      },
-      {
-        "title": "Qwen/Qwen4-35B-A3B",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "download_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
-        "score": 214555,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, eval-results | Downloads: 214,555"
-      },
-      {
-        "title": "unsloth/Qwen4-35B-A3B-GGUF",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-        "download_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main",
-        "score": 22053345,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text | Downloads: 22,053,345"
-      },
-      {
-        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "download_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main",
-        "score": 6120465,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, safetensors, llama.cpp, qwen4, uncensored | Downloads: 6,120,465"
-      },
-      {
-        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "download_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/tree/main",
-        "score": 2238683,
-        "summary_th": "Task: image-text-to-text | Tags: gguf, gsq, rco, quantization, mixed-precision | Downloads: 2,238,683"
-      },
-      {
-        "title": "baidu/Unlimited-SVG",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "download_url": "https://huggingface.co/baidu/Unlimited-SVG/tree/main",
-        "score": 35075,
-        "summary_th": "Task: image-text-to-text | Tags: transformers, safetensors, deepseek_vl_v2, feature-extraction, baidu | Downloads: 35,075"
-      },
-      {
-        "title": "Amazon-FMR/Ergo",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "download_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
-        "score": 39690,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, ergo, text-generation, conversational | Downloads: 39,690"
-      },
-      {
-        "title": "CohereLabs/cohere-transcribe-2.0",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-        "download_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main",
-        "score": 15019,
-        "summary_th": "Task: automatic-speech-recognition | Tags: transformers, safetensors, cohere_asr_v2, automatic-speech-recognition, audio | Downloads: 15,019"
-      },
-      {
-        "title": "openbmb/MiniCPM5-15B-A2.5B",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-        "download_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/tree/main",
-        "score": 33718,
-        "summary_th": "Task: text-generation | Tags: transformers, safetensors, minicpm5_moe, text-generation, minicpm | Downloads: 33,718"
+        "title": "anomalyco/opencode",
+        "source": "GitHub",
+        "url": "https://github.com/anomalyco/opencode",
+        "download_url": "https://github.com/anomalyco/opencode/releases",
+        "score": "★ 232,342",
+        "badges": [
+          "FREE/OSS"
+        ],
+        "summary_th": "เอเจนต์เขียนโค้ดโอเพ่นซอร์ส [เอ็มไอที]"
       }
     ],
-    "AI Agent": [],
-    "Game/App": [
+    "MCP, Skills & Workflows": [],
+    "Token Saver & Free APIs": [
       {
-        "title": "Programming Vehicles in Games",
-        "source": "Hacker News",
-        "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-        "score": 53,
-        "summary_th": "Programming Vehicles in Games (Hacker News)"
-      }
-    ],
-    "Token Saver & Monetize": [
+        "title": "earendil-works/pi",
+        "source": "GitHub",
+        "url": "https://github.com/earendil-works/pi",
+        "download_url": "https://github.com/earendil-works/pi/releases",
+        "score": "★ 126,644",
+        "badges": [
+          "FREE/OSS",
+          "CLI"
+        ],
+        "summary_th": "ชุดเครื่องมือเอเจนต์ AI: LLM API แบบรวม, ลูปเอเจนต์, TUI, เอเจนต์เขียนโค้ด CLI [MIT]"
+      },
       {
-        "title": "Meta: Muse Ember 1.1 (free) (FREE)",
+        "title": "BerriAI/litellm",
+        "source": "GitHub",
+        "url": "https://github.com/BerriAI/litellm",
+        "download_url": "https://github.com/BerriAI/litellm/releases",
+        "score": "★ 64,929",
+        "badges": [],
+        "summary_th": "เกตเวย์ AI ที่เร็วที่สุดและเล็กที่สุด แกนสนิมด้วย Python SDK เรียกใช้ LLM API มากกว่า 100+ รูปแบบในรูปแบบ OpenAI (หรือเนทิฟ) พร้อมการติดตามต้นทุน รั้ว การปรับสมดุลโหลด และการบันทึก [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
+      },
+      {
+        "title": "QuantumNous/new-api",
+        "source": "GitHub",
+        "url": "https://github.com/QuantumNous/new-api",
+        "download_url": "https://github.com/QuantumNous/new-api/releases",
+        "score": "★ 53,318",
+        "badges": [
+          "FREE/OSS"
+        ],
+        "summary_th": "เกตเวย์ AI แบบโอเพ่นซอร์ส เกตเวย์ LLM ที่โฮสต์ด้วยตนเองพร้อม API ที่เข้ากันได้กับ OpenAI, Claude และ Gemini, การกำหนดเส้นทางแบบจำลอง, การควบคุมการเข้าถึง, การติดตามการใช้งาน และการบัญชีต้นทุน [AGPL-3.0]"
+      },
+      {
+        "title": "Meta: Muse Ember 1.1 [FREE]",
         "source": "OpenRouter",
         "url": "https://openrouter.ai/models/meta/muse-ember-1.1:free",
-        "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | Muse Ember 1.1 เป็นโมเดลการดำเนินการแบบน้ำหนักเบาจาก Meta และรุ่นต่อจาก [Muse Ember](/meta/muse-ember) เหมาะสำหรับงานเขียนโค้ดและAgentจำนวนมาก เช่น การเขียนโค้ด su"
+        "score": "1024K ctx",
+        "badges": [
+          "FREE/OSS",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — Muse Ember 1.1 เป็นโมเดลการดำเนินการแบบน้ำหนักเบาจาก Meta และเป็นตัวตายAgentของ [Muse Ember](/meta/muse-ember) เหมาะสำหรับการเขียนโค้ดปริมาณมากและงานAgent"
       },
       {
-        "title": "Google: Lyria 3 Pro Preview (FREE)",
+        "title": "NVIDIA: Nemotron 3.5 Super VL [FREE]",
         "source": "OpenRouter",
-        "url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
-        "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | เพลงเต็มมีราคา 0.08 ดอลลาร์ต่อเพลง Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้างคุณภาพสูงได้"
+        "url": "https://openrouter.ai/models/nvidia/nemotron-3.5-super-vl:free",
+        "score": "976K ctx",
+        "badges": [
+          "FREE/OSS",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Super VL เป็นโมเดลแบบผสมผสานหลายรูปแบบแบบเปิดแบบผสมผสานของผู้เชี่ยวชาญจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งานอยู่ 12B จากทั้งหมด 120B ต้องใช้ข้อความ รูปภาพ ทำ"
       },
       {
-        "title": "Google: Lyria 3 Clip Preview (FREE)",
+        "title": "NVIDIA: Nemotron 3.5 Lightning [FREE]",
         "source": "OpenRouter",
-        "url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
-        "score": 1048576,
-        "summary_th": "Context 1,048,576 tokens, prompt $0.00/1M, completion $0.00/1M | คลิปความยาว 30 วินาทีมีราคา 0.04 ดอลลาร์ต่อคลิป Lyria 3 คือโมเดลการสร้างเพลงในตระกูลของ Google ซึ่งมีให้บริการผ่าน Gemini API ด้วย Lyria 3 คุณสามารถสร้าง..."
+        "url": "https://openrouter.ai/models/nvidia/nemotron-3.5-lightning:free",
+        "score": "976K ctx",
+        "badges": [
+          "FREE/OSS",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Lightning เป็นโมเดลที่ผสมผสานระหว่างผู้เชี่ยวชาญแบบเปิดจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งาน 3B จากทั้งหมด 30B เหมาะสำหรับเอเจนซี่ที่มีปริมาณงานสูง"
       },
       {
-        "title": "ScaleDown: Toolcall (free) (FREE)",
+        "title": "NVIDIA: Nemotron 3 Ultra [FREE]",
         "source": "OpenRouter",
-        "url": "https://openrouter.ai/models/scaledown/toolcall:free",
-        "score": 1000000,
-        "summary_th": "Context 1,000,000 tokens, prompt $0.00/1M, completion $0.00/1M | Toolcall เป็น Constrained Decoding Model (CDM) จาก ScaleDown ScaleDown Toolcall ถูกจำกัดอยู่ที่เครื่องมือที่คุณจัดหา ดังนั้นจึงไม่สร้างข้อความหรือเนื้อหา แต่จะส่งคืนเฉพาะ"
+        "url": "https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b:free",
+        "score": "976K ctx",
+        "badges": [
+          "FREE/OSS",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "โทเค็นตามบริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3 Ultra เป็นโมเดลการให้เหตุผลและการจัดการแนวเขตแบบเปิดจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งานอยู่ 55B จากทั้งหมด 550B (MoE) สร้างขึ้นบนไฮบริด"
+      },
+      {
+        "title": "Recursive: Flint Latest [FREE]",
+        "source": "OpenRouter",
+        "url": "https://openrouter.ai/models/~recursive/flint-latest:free",
+        "score": "256K ctx",
+        "badges": [
+          "FREE/OSS",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "บริบท 262,144 โทเค็น ($0.00/1M) — โมเดลนี้จะเปลี่ยนเส้นทางไปยังโมเดลล่าสุดในตระกูล Flint เสมอ"
+      }
+    ],
+    "Trends, Releases & Niches": [
+      {
+        "title": "opencode v2.5.1",
+        "source": "CLI Release",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+        "download_url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+        "score": "v2.5.1",
+        "badges": [
+          "CLI",
+          "RELEASE"
+        ],
+        "summary_th": "เผยแพร่เวอร์ชัน 2.5.1: ### ไฮไลต์ - **แถบแท็บเดสก์ท็อปที่เร็วขึ้น**: แถบแท็บแถบหัวเรื่องไม่ทำงานต่อแท็บสำหรับแท็บอื่นๆ อีกต่อไป ดังนั้นหน้าต่างที่มีแท็บที่เปิดอยู่จำนวนมากจะยังคงตอบสนอง ([#69411](https://github.com/anomalyc"
+      },
+      {
+        "title": "codex rust-v0.177.0",
+        "source": "CLI Release",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+        "download_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+        "score": "rust-v0.177.0",
+        "badges": [
+          "CLI",
+          "RELEASE"
+        ],
+        "summary_th": "Releaserust-v0.177.0: ## คุณสมบัติใหม่ - ค้นหาปลั๊กอิน ChatGPT ที่ติดตั้งด้วย `/plugins` ใน Cloud และพูดถึงพวกมันโดยใช้การเติมข้อความอัตโนมัติ (#66558, #66567, #66589) - สลับระหว่างการสนทนา แชทด้านข้าง และ Command Cen"
+      },
+      {
+        "title": "qwen-code sdk-typescript-v0.1.50",
+        "source": "CLI Release",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50",
+        "score": "sdk-typescript-v0.1.50",
+        "badges": [
+          "CLI",
+          "RELEASE"
+        ],
+        "summary_th": "Release sdk-typescript-v0.1.50: ## Bundled CLI Version This SDK release Bundles CLI version: 0.29.9 Source: CLI build from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release Bundles CLI version:"
+      },
+      {
+        "title": "goose v1.63.0",
+        "source": "CLI Release",
+        "url": "https://github.com/aaif-goose/goose/releases/tag/v1.63.0",
+        "download_url": "https://github.com/aaif-goose/goose/releases/tag/v1.63.0",
+        "score": "v1.63.0",
+        "badges": [
+          "CLI",
+          "TOKEN SAVER",
+          "RELEASE"
+        ],
+        "summary_th": "ปล่อย v1.63.0: ## 🐛 **แก้ไขข้อบกพร่อง** - ส่งคำแนะนำไดเรกทอรีย่อยในผลลัพธ์ของเครื่องมือเพื่อรักษาแคชพร้อมท์ [#14144](https://github.com/aaif-goose/goose/pull/14144) - หลีกเลี่ยงการโหลดคำแนะนำบรรพบุรุษซ้ำ [#13223](https://git"
       }
     ]
   }
