@@ -71,9 +71,20 @@ NON_TEXT_MODEL_RE = re.compile(
 TH_FIXES = (
     ("ตัวแทน AI", "AI Agent"),
     ("ตัวแทน", "Agent"),
+    ("ตัวตายAgent", "Subagent"),
+    ("เอ็มไอที", "MIT"),
     ("การเข้ารหัส", "เขียนโค้ด"),
     ("พร้อมจ่าย", "Prompt"),
 )
+
+
+def clean_md(text):
+    """Flatten markdown release notes: drop headings, images, links and emphasis."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
+    text = re.sub(r"[`*_>]+", "", text)
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def http_get(url, headers=None, timeout=10):
@@ -114,7 +125,8 @@ def fetch_github_tools():
     since_date = (datetime.now(timezone.utc) - timedelta(days=45)).strftime("%Y-%m-%d")
     searches = [
         (CAT_CLI, f"(cli OR terminal OR tui) (coding OR agent OR llm) pushed:>={since_date} stars:>80", 5),
-        (CAT_MCP, f"(mcp OR \"model context protocol\" OR \"agent skill\" OR \"context compression\") pushed:>={since_date} stars:>50", 5),
+        (CAT_MCP, f"\"mcp server\" pushed:>={since_date} stars:>20", 2),
+        (CAT_MCP, f"\"model context protocol\" pushed:>={since_date} stars:>10", 1),
         (CAT_TOKEN, f"(llm router OR api proxy OR token saver OR free api) pushed:>={since_date} stars:>50", 3),
     ]
     for cat, q, limit in searches:
@@ -167,7 +179,7 @@ def fetch_core_cli_releases():
             url = f"https://api.github.com/repos/{repo}/releases/latest"
             rel = json.loads(http_get(url, headers=gh_headers(), timeout=8).decode("utf-8"))
             tag = rel.get("tag_name") or ""
-            body = re.sub(r"\s+", " ", (rel.get("body") or "").strip())
+            body = clean_md(rel.get("body") or "")
             if not tag:
                 continue
             items.append(

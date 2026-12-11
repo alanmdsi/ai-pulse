@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:00:00.184698+07:00",
+  "generated_at": "2026-12-11T10:15:24.478481+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,43 +7,43 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 344,497",
+        "score": "★ 344,503",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "ทักษะสำหรับวิศวกรตัวจริง ส่งตรงจากไดเร็กทอรี .agents ของฉัน [เอ็มไอที]"
+        "summary_th": "ทักษะสำหรับวิศวกรตัวจริง ส่งตรงจากไดเร็กทอรี .agents ของฉัน [MIT]"
       },
       {
         "title": "obra/superpowers",
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 336,043",
+        "score": "★ 336,049",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "กรอบทักษะAgentและวิธีการพัฒนาซอฟต์แวร์ที่ใช้งานได้ [เอ็มไอที]"
+        "summary_th": "กรอบทักษะAgentและวิธีการพัฒนาซอฟต์แวร์ที่ใช้งานได้ [MIT]"
       },
       {
         "title": "affaan-m/ECC",
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 320,925",
+        "score": "★ 320,928",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "เจ้าหน้าที่ควบคุมระบบเพิ่มประสิทธิภาพการทำงาน ทักษะ สัญชาตญาณ ความจำ ความปลอดภัย และการพัฒนาที่เน้นการวิจัยเป็นหลักสำหรับ Claude Code, Codex, Opencode, Cursor และอื่นๆ [เอ็มไอที]"
+        "summary_th": "เจ้าหน้าที่ควบคุมระบบเพิ่มประสิทธิภาพการทำงาน ทักษะ สัญชาตญาณ ความจำ ความปลอดภัย และการพัฒนาที่เน้นการวิจัยเป็นหลักสำหรับ Claude Code, Codex, Opencode, Cursor และอื่นๆ [MIT]"
       },
       {
         "title": "NousResearch/hermes-agent",
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 270,308",
+        "score": "★ 270,315",
         "badges": [],
         "summary_th": "Agentที่เติบโตไปพร้อมกับคุณ"
       },
@@ -52,21 +52,58 @@
         "source": "GitHub",
         "url": "https://github.com/anomalyco/opencode",
         "download_url": "https://github.com/anomalyco/opencode/releases",
-        "score": "★ 232,342",
+        "score": "★ 232,343",
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "เอเจนต์เขียนโค้ดโอเพ่นซอร์ส [เอ็มไอที]"
+        "summary_th": "เอเจนต์เขียนโค้ดโอเพ่นซอร์ส [MIT]"
       }
     ],
-    "MCP, Skills & Workflows": [],
+    "MCP, Skills & Workflows": [
+      {
+        "title": "punkpeye/awesome-mcp-servers",
+        "source": "GitHub",
+        "url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
+        "score": "★ 99,032",
+        "badges": [
+          "FREE/OSS",
+          "MCP/AGENT"
+        ],
+        "summary_th": "คอลเลกชันของเซิร์ฟเวอร์ MCP [MIT]"
+      },
+      {
+        "title": "koala73/worldmonitor",
+        "source": "GitHub",
+        "url": "https://github.com/koala73/worldmonitor",
+        "download_url": "https://github.com/koala73/worldmonitor/releases",
+        "score": "★ 92,369",
+        "badges": [
+          "FREE/OSS",
+          "MCP/AGENT"
+        ],
+        "summary_th": "แดชบอร์ดข่าวกรองทั่วโลกแบบเรียลไทม์แบบโอเพ่นซอร์ส, REST API และเซิร์ฟเวอร์ MCP — ภูมิศาสตร์การเมืองสด ความขัดแย้ง จุดควบคุมการขนส่ง ตลาด และความเสี่ยงของประเทศ [AGPL-3.0]"
+      },
+      {
+        "title": "modelcontextprotocol/servers",
+        "source": "GitHub",
+        "url": "https://github.com/modelcontextprotocol/servers",
+        "download_url": "https://github.com/modelcontextprotocol/servers/releases",
+        "score": "★ 92,731",
+        "badges": [
+          "MCP/AGENT",
+          "TOKEN SAVER"
+        ],
+        "summary_th": "โมเดลเซิร์ฟเวอร์อ้างอิงโปรโตคอลบริบท"
+      }
+    ],
     "Token Saver & Free APIs": [
       {
         "title": "earendil-works/pi",
         "source": "GitHub",
         "url": "https://github.com/earendil-works/pi",
         "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": "★ 126,644",
+        "score": "★ 126,643",
         "badges": [
           "FREE/OSS",
           "CLI"
@@ -78,7 +115,7 @@
         "source": "GitHub",
         "url": "https://github.com/BerriAI/litellm",
         "download_url": "https://github.com/BerriAI/litellm/releases",
-        "score": "★ 64,929",
+        "score": "★ 64,932",
         "badges": [],
         "summary_th": "เกตเวย์ AI ที่เร็วที่สุดและเล็กที่สุด แกนสนิมด้วย Python SDK เรียกใช้ LLM API มากกว่า 100+ รูปแบบในรูปแบบ OpenAI (หรือเนทิฟ) พร้อมการติดตามต้นทุน รั้ว การปรับสมดุลโหลด และการบันทึก [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
       },
@@ -87,7 +124,7 @@
         "source": "GitHub",
         "url": "https://github.com/QuantumNous/new-api",
         "download_url": "https://github.com/QuantumNous/new-api/releases",
-        "score": "★ 53,318",
+        "score": "★ 53,319",
         "badges": [
           "FREE/OSS"
         ],
@@ -102,7 +139,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — Muse Ember 1.1 เป็นโมเดลการดำเนินการแบบน้ำหนักเบาจาก Meta และเป็นตัวตายAgentของ [Muse Ember](/meta/muse-ember) เหมาะสำหรับการเขียนโค้ดปริมาณมากและงานAgent"
+        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — Muse Ember 1.1 เป็นโมเดลการดำเนินการแบบน้ำหนักเบาจาก Meta และเป็นSubagentของ [Muse Ember](/meta/muse-ember) เหมาะสำหรับการเขียนโค้ดปริมาณมากและงานAgent"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Super VL [FREE]",
@@ -160,7 +197,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "เผยแพร่เวอร์ชัน 2.5.1: ### ไฮไลต์ - **แถบแท็บเดสก์ท็อปที่เร็วขึ้น**: แถบแท็บแถบหัวเรื่องไม่ทำงานต่อแท็บสำหรับแท็บอื่นๆ อีกต่อไป ดังนั้นหน้าต่างที่มีแท็บที่เปิดอยู่จำนวนมากจะยังคงตอบสนอง ([#69411](https://github.com/anomalyc"
+        "summary_th": "เวอร์ชัน 2.5.1: ไฮไลต์ - แถบแท็บบนเดสก์ท็อปที่เร็วขึ้น: แถบแท็บแถบหัวเรื่องไม่ทำงานต่อแท็บสำหรับแท็บอื่นๆ อีกต่อไป ดังนั้นหน้าต่างที่มีแท็บที่เปิดอยู่จำนวนมากจะยังคงตอบสนอง (#69411) - เครื่องมือเลือกโมเดลติดตามไคลเอนต์อื่นๆ"
       },
       {
         "title": "codex rust-v0.177.0",
@@ -172,7 +209,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Releaserust-v0.177.0: ## คุณสมบัติใหม่ - ค้นหาปลั๊กอิน ChatGPT ที่ติดตั้งด้วย `/plugins` ใน Cloud และพูดถึงพวกมันโดยใช้การเติมข้อความอัตโนมัติ (#66558, #66567, #66589) - สลับระหว่างการสนทนา แชทด้านข้าง และ Command Cen"
+        "summary_th": "Releaserust-v0.177.0: คุณสมบัติใหม่ - ค้นหาปลั๊กอิน ChatGPT ที่ติดตั้งด้วย /plugins ใน Cloud และพูดถึงพวกมันโดยใช้การเติมข้อความอัตโนมัติ (#66558, #66567, #66589) - สลับระหว่างการสนทนา แชทด้านข้าง และ Command Center"
       },
       {
         "title": "qwen-code sdk-typescript-v0.1.50",
@@ -184,7 +221,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release sdk-typescript-v0.1.50: ## Bundled CLI Version This SDK release Bundles CLI version: 0.29.9 Source: CLI build from source (same branch/ref as SDK) --- ## Bundled CLI Version This SDK release Bundles CLI version:"
+        "summary_th": "Release sdk-typescript-v0.1.50: Bundled CLI Version This SDK release Bundles CLI version: 0.29.9 Source: CLI build from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release Bundles CLI version: 0.29.8"
       },
       {
         "title": "goose v1.63.0",
@@ -197,7 +234,7 @@
           "TOKEN SAVER",
           "RELEASE"
         ],
-        "summary_th": "ปล่อย v1.63.0: ## 🐛 **แก้ไขข้อบกพร่อง** - ส่งคำแนะนำไดเรกทอรีย่อยในผลลัพธ์ของเครื่องมือเพื่อรักษาแคชพร้อมท์ [#14144](https://github.com/aaif-goose/goose/pull/14144) - หลีกเลี่ยงการโหลดคำแนะนำบรรพบุรุษซ้ำ [#13223](https://git"
+        "summary_th": "ปล่อย v1.63.0: 🐛 แก้ไขข้อผิดพลาด - ให้คำแนะนำไดเรกทอรีย่อยในผลลัพธ์ของเครื่องมือเพื่อรักษาแคชพร้อมท์ #14144 - หลีกเลี่ยงการโหลดคำแนะนำบรรพบุรุษ #13223 - ค่าเริ่มต้นเป็น Claude Sonnet 5.5 สำหรับผู้ให้บริการ Anthropic #14126 - รักษา"
       }
     ]
   }
