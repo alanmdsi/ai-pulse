@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:15:24.478481+07:00",
+  "generated_at": "2026-12-11T10:21:22.940716+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,45 +7,45 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 344,503",
+        "score": "★ 344,507",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "ทักษะสำหรับวิศวกรตัวจริง ส่งตรงจากไดเร็กทอรี .agents ของฉัน [MIT]"
+        "summary_th": "mattpocock/skills ให้ Skills สำเร็จรูปสำหรับ Agent CLI ฟรี MIT แก้ปัญหาเริ่มต้นเขียน Agent ตั้งแต่ศูนย์"
       },
       {
         "title": "obra/superpowers",
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 336,049",
+        "score": "★ 336,052",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "กรอบทักษะAgentและวิธีการพัฒนาซอฟต์แวร์ที่ใช้งานได้ [MIT]"
+        "summary_th": "obra/superpowers ให้ Framework Agentic Skills ฟรี MIT แก้ปัญหาไม่มีเมธอดพัฒนาซอฟต์แวร์ด้วย Agent ที่ทำงานจริง"
       },
       {
         "title": "affaan-m/ECC",
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 320,928",
+        "score": "★ 320,932",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "เจ้าหน้าที่ควบคุมระบบเพิ่มประสิทธิภาพการทำงาน ทักษะ สัญชาตญาณ ความจำ ความปลอดภัย และการพัฒนาที่เน้นการวิจัยเป็นหลักสำหรับ Claude Code, Codex, Opencode, Cursor และอื่นๆ [MIT]"
+        "summary_th": "affaan-m/ECC ให้ Harness เพิ่มประสิทธิภาพ Agent ฟรี MIT แก้ปัญหา Agent ช้า ขาด Memory/Security สำหรับ Claude Code, Codex, Opencode, Cursor"
       },
       {
         "title": "NousResearch/hermes-agent",
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 270,315",
+        "score": "★ 270,316",
         "badges": [],
-        "summary_th": "Agentที่เติบโตไปพร้อมกับคุณ"
+        "summary_th": "NousResearch/hermes-agent ให้ Agent ที่เรียนรู้และเติบโตไปกับคุณ ฟรี แก้ปัญหา Agent แบบ Static ไม่ปรับตัวตามการใช้งาน"
       },
       {
         "title": "anomalyco/opencode",
@@ -56,7 +56,7 @@
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "เอเจนต์เขียนโค้ดโอเพ่นซอร์ส [MIT]"
+        "summary_th": "anomalyco/opencode ให้ Coding Agent เปิดโค้ด MIT แก้ปัญหาจำเป็นต้องจ่ายเงิน Cursor/Copilot สำหรับเขียนโค้ดด้วย AI"
       }
     ],
     "MCP, Skills & Workflows": [
@@ -65,36 +65,36 @@
         "source": "GitHub",
         "url": "https://github.com/punkpeye/awesome-mcp-servers",
         "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
-        "score": "★ 99,032",
+        "score": "★ 99,033",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "คอลเลกชันของเซิร์ฟเวอร์ MCP [MIT]"
+        "summary_th": "punkpeye/awesome-mcp-servers รวม MCP Servers ฟรี MIT แก้ปัญหาหา MCP Server ใช้งานยาก ไม่มีที่รวมศูนย์กลาง"
       },
       {
         "title": "koala73/worldmonitor",
         "source": "GitHub",
         "url": "https://github.com/koala73/worldmonitor",
         "download_url": "https://github.com/koala73/worldmonitor/releases",
-        "score": "★ 92,369",
+        "score": "★ 92,373",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "แดชบอร์ดข่าวกรองทั่วโลกแบบเรียลไทม์แบบโอเพ่นซอร์ส, REST API และเซิร์ฟเวอร์ MCP — ภูมิศาสตร์การเมืองสด ความขัดแย้ง จุดควบคุมการขนส่ง ตลาด และความเสี่ยงของประเทศ [AGPL-3.0]"
+        "summary_th": "koala73/worldmonitor ให้ Dashboard ข่าวโลก Real-time + MCP Server ฟรี AGPL-3.0 แก้ปัญหาขาดข้อมูล Geopolitics สำหรับ Agent/Analyst"
       },
       {
         "title": "modelcontextprotocol/servers",
         "source": "GitHub",
         "url": "https://github.com/modelcontextprotocol/servers",
         "download_url": "https://github.com/modelcontextprotocol/servers/releases",
-        "score": "★ 92,731",
+        "score": "★ 92,732",
         "badges": [
           "MCP/AGENT",
           "TOKEN SAVER"
         ],
-        "summary_th": "โมเดลเซิร์ฟเวอร์อ้างอิงโปรโตคอลบริบท"
+        "summary_th": "modelcontextprotocol/servers ให้ MCP Reference Servers ออฟฟิเชียล ฟรี แก้ปัญหาไม่มีตัวอย่าง MCP Server มาตรฐานให้ดัดแปลง"
       }
     ],
     "Token Saver & Free APIs": [
@@ -108,7 +108,7 @@
           "FREE/OSS",
           "CLI"
         ],
-        "summary_th": "ชุดเครื่องมือเอเจนต์ AI: LLM API แบบรวม, ลูปเอเจนต์, TUI, เอเจนต์เขียนโค้ด CLI [MIT]"
+        "summary_th": "earendil-works/pi ให้ AI Agent Toolkit ครบวงจร (LLM API, Agent Loop, TUI, CLI) ฟรี MIT แก้ปัญหาต้องประกอบเองหลาย Repo ประหยัด Token ด้วย Unified API"
       },
       {
         "title": "BerriAI/litellm",
@@ -117,7 +117,7 @@
         "download_url": "https://github.com/BerriAI/litellm/releases",
         "score": "★ 64,932",
         "badges": [],
-        "summary_th": "เกตเวย์ AI ที่เร็วที่สุดและเล็กที่สุด แกนสนิมด้วย Python SDK เรียกใช้ LLM API มากกว่า 100+ รูปแบบในรูปแบบ OpenAI (หรือเนทิฟ) พร้อมการติดตามต้นทุน รั้ว การปรับสมดุลโหลด และการบันทึก [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
+        "summary_th": "BerriAI/litellm ให้ AI Gateway เร็วที่สุด รองรับ 100+ LLM API แบบ OpenAI Format ฟรี MIT แก้ปัญหา Vendor Lock-in ติดตาม Cost/Token แบบ Real-time"
       },
       {
         "title": "QuantumNous/new-api",
@@ -128,7 +128,7 @@
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "เกตเวย์ AI แบบโอเพ่นซอร์ส เกตเวย์ LLM ที่โฮสต์ด้วยตนเองพร้อม API ที่เข้ากันได้กับ OpenAI, Claude และ Gemini, การกำหนดเส้นทางแบบจำลอง, การควบคุมการเข้าถึง, การติดตามการใช้งาน และการบัญชีต้นทุน [AGPL-3.0]"
+        "summary_th": "QuantumNous/new-api ให้ Self-hosted LLM Gateway ฟรี AGPL-3.0 แก้ปัญหาจำเป็นต้อง BYOK เอง รองรับ Routing/Access Control/Usage Tracking 省 Token"
       },
       {
         "title": "Meta: Muse Ember 1.1 [FREE]",
@@ -139,7 +139,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — Muse Ember 1.1 เป็นโมเดลการดำเนินการแบบน้ำหนักเบาจาก Meta และเป็นSubagentของ [Muse Ember](/meta/muse-ember) เหมาะสำหรับการเขียนโค้ดปริมาณมากและงานAgent"
+        "summary_th": "Meta Muse Ember 1.1 ให้โมเดล 1M Context ฟรี $0/1M Token แก้ปัญหา Context สั้น ราคาแพง สำหรับ Coding/Agent Workload ปริมาณมาก"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Super VL [FREE]",
@@ -150,7 +150,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Super VL เป็นโมเดลแบบผสมผสานหลายรูปแบบแบบเปิดแบบผสมผสานของผู้เชี่ยวชาญจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งานอยู่ 12B จากทั้งหมด 120B ต้องใช้ข้อความ รูปภาพ ทำ"
+        "summary_th": "NVIDIA Nemotron 3.5 Super VL ให้ MoE Multimodal 12B Active/120B Total 1M Context ฟรี $0/1M Token แก้ปัญหาขาดโมเดล Vision+Text ฟรีคุณภาพสูง"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Lightning [FREE]",
@@ -161,7 +161,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Lightning เป็นโมเดลที่ผสมผสานระหว่างผู้เชี่ยวชาญแบบเปิดจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งาน 3B จากทั้งหมด 30B เหมาะสำหรับเอเจนซี่ที่มีปริมาณงานสูง"
+        "summary_th": "NVIDIA Nemotron 3.5 Lightning ให้ MoE 3B Active/30B Total 1M Context ฟรี $0/1M Token แก้ปัญหาต้องการ Throughput สูง Latency ต่ำสำหรับ Agent"
       },
       {
         "title": "NVIDIA: Nemotron 3 Ultra [FREE]",
@@ -172,7 +172,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "โทเค็นตามบริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3 Ultra เป็นโมเดลการให้เหตุผลและการจัดการแนวเขตแบบเปิดจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งานอยู่ 55B จากทั้งหมด 550B (MoE) สร้างขึ้นบนไฮบริด"
+        "summary_th": "NVIDIA Nemotron 3 Ultra ให้ MoE Reasoning 55B Active/550B Total 1M Context ฟรี $0/1M Token แก้ปัญหาขาดโมเดล Reasoning/Orchestration ระดับ Frontier ฟรี"
       },
       {
         "title": "Recursive: Flint Latest [FREE]",
@@ -183,7 +183,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 262,144 โทเค็น ($0.00/1M) — โมเดลนี้จะเปลี่ยนเส้นทางไปยังโมเดลล่าสุดในตระกูล Flint เสมอ"
+        "summary_th": "Recursive Flint Latest ให้โมเดล Flint ล่าสุด 262K Context ฟรี $0/1M Token แก้ปัญหาต้องติดตาม Version เอง Redirect ไป Latest อัตโนมัติ"
       }
     ],
     "Trends, Releases & Niches": [
@@ -197,7 +197,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "เวอร์ชัน 2.5.1: ไฮไลต์ - แถบแท็บบนเดสก์ท็อปที่เร็วขึ้น: แถบแท็บแถบหัวเรื่องไม่ทำงานต่อแท็บสำหรับแท็บอื่นๆ อีกต่อไป ดังนั้นหน้าต่างที่มีแท็บที่เปิดอยู่จำนวนมากจะยังคงตอบสนอง (#69411) - เครื่องมือเลือกโมเดลติดตามไคลเอนต์อื่นๆ"
+        "summary_th": "opencode v2.5.1 ปรับปรุง Tab Strip เร็วขึ้น Model Picker ดีขึ้น ฟรี MIT แก้ปัญหา UI Lag ตอนเปิด Tab เยอะ UX ไม่ราบรื่น"
       },
       {
         "title": "codex rust-v0.177.0",
@@ -209,7 +209,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Releaserust-v0.177.0: คุณสมบัติใหม่ - ค้นหาปลั๊กอิน ChatGPT ที่ติดตั้งด้วย /plugins ใน Cloud และพูดถึงพวกมันโดยใช้การเติมข้อความอัตโนมัติ (#66558, #66567, #66589) - สลับระหว่างการสนทนา แชทด้านข้าง และ Command Center"
+        "summary_th": "codex rust-v0.177.0 เพิ่ม Plugin Search/Switch Conversation ฟรี แก้ปัญหาจัดการ Plugin/Conversation ยุ่งยากใน Cloud"
       },
       {
         "title": "qwen-code sdk-typescript-v0.1.50",
@@ -221,7 +221,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release sdk-typescript-v0.1.50: Bundled CLI Version This SDK release Bundles CLI version: 0.29.9 Source: CLI build from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release Bundles CLI version: 0.29.8"
+        "summary_th": "qwen-code sdk-typescript-v0.1.50 บандิล CLI v0.29.9 พร้อม SDK ฟรี แก้ปัญหาต้องติดตั้ง CLI แยก Version ไม่ตรง"
       },
       {
         "title": "goose v1.63.0",
@@ -234,7 +234,7 @@
           "TOKEN SAVER",
           "RELEASE"
         ],
-        "summary_th": "ปล่อย v1.63.0: 🐛 แก้ไขข้อผิดพลาด - ให้คำแนะนำไดเรกทอรีย่อยในผลลัพธ์ของเครื่องมือเพื่อรักษาแคชพร้อมท์ #14144 - หลีกเลี่ยงการโหลดคำแนะนำบรรพบุรุษ #13223 - ค่าเริ่มต้นเป็น Claude Sonnet 5.5 สำหรับผู้ให้บริการ Anthropic #14126 - รักษา"
+        "summary_th": "goose v1.63.0 แก้ Bug Subdirectory Hints/Cache Reload/Default Sonnet 5.5 ฟรี แก้ปัญหา Prompt Cache แตก Reload ซ้ำ Model Default เก่า"
       }
     ]
   }
