@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:29:28.389424+07:00",
+  "generated_at": "2026-12-21T13:02:19.469555+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,56 +7,56 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 353,204",
+        "score": "★ 354,018",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "ทักษะสำหรับวิศวกรตัวจริง ส่งตรงจากไดเร็กทอรี .agents ของฉัน [MIT]"
+        "summary_th": "Skills for Real Engineers. Straight from my .agents directory. [MIT]"
       },
       {
         "title": "obra/superpowers",
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 340,969",
+        "score": "★ 341,428",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "กรอบทักษะAgentและวิธีการพัฒนาซอฟต์แวร์ที่ใช้งานได้ [MIT]"
+        "summary_th": "An agentic skills framework & software development methodology that works. [MIT]"
       },
       {
         "title": "affaan-m/ECC",
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 325,248",
+        "score": "★ 325,857",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "เจ้าหน้าที่ควบคุมระบบเพิ่มประสิทธิภาพการทำงาน ทักษะ สัญชาตญาณ ความจำ ความปลอดภัย และการพัฒนาที่เน้นการวิจัยเป็นหลักสำหรับ Claude Code, Codex, Opencode, Cursor และอื่นๆ [MIT]"
+        "summary_th": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. [MIT]"
       },
       {
         "title": "NousResearch/hermes-agent",
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 274,642",
+        "score": "★ 274,958",
         "badges": [],
-        "summary_th": "Agentที่เติบโตไปพร้อมกับคุณ"
+        "summary_th": "The agent that grows with you"
       },
       {
         "title": "anomalyco/opencode",
         "source": "GitHub",
         "url": "https://github.com/anomalyco/opencode",
         "download_url": "https://github.com/anomalyco/opencode/releases",
-        "score": "★ 234,577",
+        "score": "★ 234,869",
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "เอเจนต์เขียนโค้ดโอเพ่นซอร์ส [MIT]"
+        "summary_th": "The open source coding agent. [MIT]"
       }
     ],
     "MCP, Skills & Workflows": [
@@ -65,36 +65,36 @@
         "source": "GitHub",
         "url": "https://github.com/punkpeye/awesome-mcp-servers",
         "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
-        "score": "★ 99,379",
+        "score": "★ 99,421",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "คอลเลกชันของเซิร์ฟเวอร์ MCP [MIT]"
+        "summary_th": "A collection of MCP servers. [MIT]"
       },
       {
         "title": "koala73/worldmonitor",
         "source": "GitHub",
         "url": "https://github.com/koala73/worldmonitor",
         "download_url": "https://github.com/koala73/worldmonitor/releases",
-        "score": "★ 95,775",
+        "score": "★ 95,888",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "แดชบอร์ดข่าวกรองทั่วโลกแบบเรียลไทม์แบบโอเพ่นซอร์ส, REST API และเซิร์ฟเวอร์ MCP — ภูมิศาสตร์การเมืองสด ความขัดแย้ง จุดควบคุมการขนส่ง ตลาด และความเสี่ยงของประเทศ [AGPL-3.0]"
+        "summary_th": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. [AGPL-3.0]"
       },
       {
         "title": "modelcontextprotocol/servers",
         "source": "GitHub",
         "url": "https://github.com/modelcontextprotocol/servers",
         "download_url": "https://github.com/modelcontextprotocol/servers/releases",
-        "score": "★ 93,019",
+        "score": "★ 93,053",
         "badges": [
           "MCP/AGENT",
           "TOKEN SAVER"
         ],
-        "summary_th": "โมเดลเซิร์ฟเวอร์อ้างอิงโปรโตคอลบริบท"
+        "summary_th": "Model Context Protocol Reference Servers"
       }
     ],
     "Token Saver & Free APIs": [
@@ -103,32 +103,32 @@
         "source": "GitHub",
         "url": "https://github.com/earendil-works/pi",
         "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": "★ 127,810",
+        "score": "★ 127,921",
         "badges": [
           "FREE/OSS",
           "CLI"
         ],
-        "summary_th": "ชุดเครื่องมือเอเจนต์ AI: LLM API แบบรวม, ลูปเอเจนต์, TUI, เอเจนต์เขียนโค้ด CLI [MIT]"
+        "summary_th": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI [MIT]"
       },
       {
         "title": "BerriAI/litellm",
         "source": "GitHub",
         "url": "https://github.com/BerriAI/litellm",
         "download_url": "https://github.com/BerriAI/litellm/releases",
-        "score": "★ 65,353",
+        "score": "★ 65,410",
         "badges": [],
-        "summary_th": "AI Gateway ที่เร็วที่สุดและเล็กที่สุด แกนสนิมด้วย Python SDK เรียกใช้ LLM API มากกว่า 100 รายการในรูปแบบ OpenAI (หรือเนทิฟ) พร้อมการติดตามต้นทุน รั้ว การปรับสมดุลโหลด และการบันทึก [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
+        "summary_th": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
       },
       {
         "title": "QuantumNous/new-api",
         "source": "GitHub",
         "url": "https://github.com/QuantumNous/new-api",
         "download_url": "https://github.com/QuantumNous/new-api/releases",
-        "score": "★ 53,797",
+        "score": "★ 53,877",
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "เกตเวย์ AI แบบโอเพ่นซอร์ส เกตเวย์ LLM ที่โฮสต์ด้วยตนเองพร้อม API ที่เข้ากันได้กับ OpenAI, Claude และ Gemini, การกำหนดเส้นทางแบบจำลอง, การควบคุมการเข้าถึง, การติดตามการใช้งาน และการบัญชีต้นทุน [AGPL-3.0]"
+        "summary_th": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting. [AGPL-3.0]"
       },
       {
         "title": "Prime Intellect: INTELLECT-4 [FREE]",
@@ -139,7 +139,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — INTELLECT-4 เป็นโมเดล Mixture-of-Experts พารามิเตอร์ 284B (ใช้งานอยู่ 13B) จาก Prime Intellect ซึ่งได้รับการฝึกฝนหลังการฝึกอบรมจาก DeepSeek-V4-Flash-Base สำหรับการทำงานแบบเอเจนต์ระยะยาว"
+        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic wo"
       },
       {
         "title": "Z.ai: GLM Latest [FREE]",
@@ -150,7 +150,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,048,576 โทเค็น ($0.00/1M) — โมเดลนี้จะเปลี่ยนเส้นทางไปยังโมเดล GLM ล่าสุดจาก Z.ai เสมอ"
+        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — This model always redirects to the latest GLM model from Z.ai."
       },
       {
         "title": "Z.ai: GLM 5.3 [FREE]",
@@ -161,7 +161,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "โทเค็นบริบท 1,048,576 ($0.00/1M) — GLM-5.3 เป็นโมเดลการให้เหตุผลขนาดใหญ่จาก Z.ai สร้างขึ้นสำหรับวิศวกรรมซอฟต์แวร์ที่ซับซ้อนและงานAgentในขอบเขตระยะยาว รองรับการป้อนข้อความและส่งออกด้วย"
+        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Super VL [FREE]",
@@ -172,7 +172,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Super VL เป็นโมเดลแบบผสมผสานหลายรูปแบบแบบเปิดแบบผสมผสานของผู้เชี่ยวชาญจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งานอยู่ 12B จากทั้งหมด 120B ต้องใช้ข้อความ รูปภาพ ทำ"
+        "summary_th": "Context 1,000,000 tokens ($0.00/1M) — NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, do"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Lightning [FREE]",
@@ -183,21 +183,21 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "บริบท 1,000,000 โทเค็น ($0.00/1M) — NVIDIA Nemotron 3.5 Lightning เป็นโมเดลที่ผสมผสานระหว่างผู้เชี่ยวชาญแบบเปิดจาก NVIDIA โดยมีพารามิเตอร์ที่ใช้งาน 3B จากทั้งหมด 30B เหมาะสำหรับเอเจนซี่ที่มีปริมาณงานสูง"
+        "summary_th": "Context 1,000,000 tokens ($0.00/1M) — NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agen"
       }
     ],
     "Trends, Releases & Niches": [
       {
-        "title": "opencode v2.6.5",
+        "title": "opencode v2.6.6",
         "source": "CLI Release",
-        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
-        "download_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
-        "score": "v2.6.5",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+        "download_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+        "score": "v2.6.6",
         "badges": [
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "เวอร์ชัน 2.6.5: ไฮไลต์ - ทางลัดพร้อมต์ที่กำหนดค่าได้: ในการตั้งค่า › ทางลัด › แจ้ง คุณสามารถเชื่อมโยงการดำเนินการส่งและขึ้นบรรทัดใหม่ทั้งห้ารายการ รวมถึงการใช้ Mod+Enter เพื่อส่งและ Enter สำหรับการขึ้นบรรทัดใหม่ (#73023) - โครงการ"
+        "summary_th": "Release v2.6.6: Highlights - GUI plugins on Web and remote servers: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. "
       },
       {
         "title": "codex rust-v0.179.0",
@@ -209,19 +209,19 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Releaserust-v0.179.0: คุณสมบัติใหม่ - กด Ctrl+X จากนั้น o เพื่อซ่อนแถบด้านข้างทั้งสองและมุ่งเน้นไปที่การสนทนาโดยไม่สูญเสียร่างจดหมาย (#68006) - ใช้การเคลื่อนไหวแบบ Vim เพื่อคัดลอกข้อความการถอดเสียงแล้วกด Enter เพื่อเปิด li"
+        "summary_th": "Release rust-v0.179.0: New Features - Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text and press Enter to open li"
       },
       {
-        "title": "qwen-code sdk-typescript-v0.1.58",
+        "title": "qwen-code sdk-typescript-v0.1.59",
         "source": "CLI Release",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
-        "score": "sdk-typescript-v0.1.58",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
+        "score": "sdk-typescript-v0.1.59",
         "badges": [
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release sdk-typescript-v0.1.58: Bundled CLI Version This SDK release Bundles CLI version: 0.30.8 Source: CLI build from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release Bundles CLI version: 0.30.6"
+        "summary_th": "Release sdk-typescript-v0.1.59: Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release bundles CLI version: 0.30.8"
       },
       {
         "title": "goose v1.64.0",
@@ -233,7 +233,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "เผยแพร่ v1.64.0: ✨ คุณสมบัติ - ส่งผ่านผลลัพธ์ของเครื่องมือและข้อผิดพลาดไปยัง PostToolUse hooks #13624 - รายชื่อผู้ให้บริการรายหนึ่งที่ได้รับการสนับสนุนจากแค็ตตาล็อก models.dev #14122 🐛 แก้ไขข้อบกพร่อง - Deepseek: ส่งการคิดที่ปิดใช้งานเมื่อการคิดปิดอยู่"
+        "summary_th": "Release v1.64.0: ✨ Features - Pass the tool result and the error to PostToolUse hooks #13624 - One provider list backed by the models.dev catalog #14122 🐛 Bug Fixes - Deepseek: send thinking disabled when thinking is off"
       }
     ]
   }
