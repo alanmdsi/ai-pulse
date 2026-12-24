@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:24:21.579813+07:00",
+  "generated_at": "2026-12-24T13:34:03.320238+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,7 +7,7 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 355,642",
+        "score": "★ 356,421",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -19,7 +19,7 @@
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 342,499",
+        "score": "★ 343,013",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -31,7 +31,7 @@
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 327,025",
+        "score": "★ 327,584",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -43,7 +43,7 @@
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 275,564",
+        "score": "★ 275,817",
         "badges": [],
         "summary_th": "The agent that grows with you"
       },
@@ -52,7 +52,7 @@
         "source": "GitHub",
         "url": "https://github.com/anomalyco/opencode",
         "download_url": "https://github.com/anomalyco/opencode/releases",
-        "score": "★ 235,430",
+        "score": "★ 235,755",
         "badges": [
           "FREE/OSS"
         ],
@@ -65,7 +65,7 @@
         "source": "GitHub",
         "url": "https://github.com/punkpeye/awesome-mcp-servers",
         "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
-        "score": "★ 99,503",
+        "score": "★ 99,537",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -77,7 +77,7 @@
         "source": "GitHub",
         "url": "https://github.com/koala73/worldmonitor",
         "download_url": "https://github.com/koala73/worldmonitor/releases",
-        "score": "★ 96,057",
+        "score": "★ 96,115",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -89,7 +89,7 @@
         "source": "GitHub",
         "url": "https://github.com/modelcontextprotocol/servers",
         "download_url": "https://github.com/modelcontextprotocol/servers/releases",
-        "score": "★ 93,102",
+        "score": "★ 93,141",
         "badges": [
           "MCP/AGENT",
           "TOKEN SAVER"
@@ -103,7 +103,7 @@
         "source": "GitHub",
         "url": "https://github.com/earendil-works/pi",
         "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": "★ 128,661",
+        "score": "★ 129,081",
         "badges": [
           "FREE/OSS",
           "CLI"
@@ -115,7 +115,7 @@
         "source": "GitHub",
         "url": "https://github.com/BerriAI/litellm",
         "download_url": "https://github.com/BerriAI/litellm/releases",
-        "score": "★ 65,566",
+        "score": "★ 65,632",
         "badges": [],
         "summary_th": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
       },
@@ -124,7 +124,7 @@
         "source": "GitHub",
         "url": "https://github.com/QuantumNous/new-api",
         "download_url": "https://github.com/QuantumNous/new-api/releases",
-        "score": "★ 54,043",
+        "score": "★ 54,119",
         "badges": [
           "FREE/OSS"
         ],
