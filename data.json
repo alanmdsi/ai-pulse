@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:32:49.031497+07:00",
+  "generated_at": "2026-12-30T13:59:37.732176+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,7 +7,7 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 359,790",
+        "score": "★ 361,299",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -19,7 +19,7 @@
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 345,231",
+        "score": "★ 345,688",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -31,7 +31,7 @@
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 331,276",
+        "score": "★ 331,862",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -43,7 +43,7 @@
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 277,070",
+        "score": "★ 277,715",
         "badges": [],
         "summary_th": "The agent that grows with you"
       },
@@ -52,7 +52,7 @@
         "source": "GitHub",
         "url": "https://github.com/anomalyco/opencode",
         "download_url": "https://github.com/anomalyco/opencode/releases",
-        "score": "★ 237,362",
+        "score": "★ 237,731",
         "badges": [
           "FREE/OSS"
         ],
@@ -65,7 +65,7 @@
         "source": "GitHub",
         "url": "https://github.com/punkpeye/awesome-mcp-servers",
         "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
-        "score": "★ 99,704",
+        "score": "★ 99,737",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -77,7 +77,7 @@
         "source": "GitHub",
         "url": "https://github.com/koala73/worldmonitor",
         "download_url": "https://github.com/koala73/worldmonitor/releases",
-        "score": "★ 96,395",
+        "score": "★ 96,492",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
@@ -89,7 +89,7 @@
         "source": "GitHub",
         "url": "https://github.com/modelcontextprotocol/servers",
         "download_url": "https://github.com/modelcontextprotocol/servers/releases",
-        "score": "★ 93,277",
+        "score": "★ 93,299",
         "badges": [
           "MCP/AGENT",
           "TOKEN SAVER"
@@ -103,7 +103,7 @@
         "source": "GitHub",
         "url": "https://github.com/earendil-works/pi",
         "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": "★ 130,357",
+        "score": "★ 130,568",
         "badges": [
           "FREE/OSS",
           "CLI"
@@ -115,7 +115,7 @@
         "source": "GitHub",
         "url": "https://github.com/BerriAI/litellm",
         "download_url": "https://github.com/BerriAI/litellm/releases",
-        "score": "★ 66,333",
+        "score": "★ 66,384",
         "badges": [],
         "summary_th": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
       },
@@ -124,7 +124,7 @@
         "source": "GitHub",
         "url": "https://github.com/QuantumNous/new-api",
         "download_url": "https://github.com/QuantumNous/new-api/releases",
-        "score": "★ 54,369",
+        "score": "★ 54,419",
         "badges": [
           "FREE/OSS"
         ],
@@ -189,16 +189,16 @@
     ],
     "Trends, Releases & Niches": [
       {
-        "title": "opencode v2.6.7",
+        "title": "opencode v2.7.0",
         "source": "CLI Release",
-        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-        "download_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-        "score": "v2.6.7",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+        "download_url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+        "score": "v2.7.0",
         "badges": [
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release v2.6.7: Highlights - Persistent mode on more models: The Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. (#74258) - Expo"
+        "summary_th": "Release v2.7.0: Highlights - Call OpenCode from Code Mode: Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\"), controlled by the new opencodeapi permission. (#76688, #76081, #77067, #7"
       },
       {
         "title": "codex rust-v0.180.0",
@@ -214,16 +214,16 @@
         "summary_th": "Release rust-v0.180.0: New Features - Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) - Control service tier, appro"
       },
       {
-        "title": "qwen-code sdk-typescript-v0.1.64",
+        "title": "qwen-code sdk-typescript-v0.1.65",
         "source": "CLI Release",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
-        "score": "sdk-typescript-v0.1.64",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
+        "score": "sdk-typescript-v0.1.65",
         "badges": [
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release sdk-typescript-v0.1.64: Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release bundles CLI version: 0.33.1"
+        "summary_th": "Release sdk-typescript-v0.1.65: Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release bundles CLI version: 0.34.0"
       },
       {
         "title": "goose v1.64.0",
