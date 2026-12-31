@@ -94,6 +94,13 @@ section:first-child h2{border-top:none;margin-top:14px;padding-top:4px}
 .rtable td{padding:6px 8px 6px 0;border-top:1px solid var(--border);vertical-align:top;color:#e5e7eb}
 .rtable td:first-child{font-weight:800;white-space:nowrap;color:#facc15}
 .rtable td b{color:var(--accent);font-weight:700}
+.signals ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.signals li{font-size:0.76rem;color:#e5e7eb;line-height:1.45;padding-left:10px;position:relative}
+.signals li:before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.signals li strong{color:#facc15}
+.signals .src{color:var(--muted);font-size:0.7rem}
+.signals .src a{color:#93c5fd;text-decoration:none}
+.signals .src a:hover{text-decoration:underline}
 .insight .foot{font-size:0.68rem;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .insight .foot a{color:#93c5fd;text-decoration:none}
 .insight .foot a:hover{text-decoration:underline}
@@ -130,6 +137,14 @@ footer{padding:20px var(--gap) 32px;text-align:center;color:var(--muted);font-si
       <tr><td>Top Tier (Hard Bugs)</td><td>GPT-6.3 Astra / Claude Fable 5.2 (<b>$8–$40/1M</b>)</td><td>Complex architecture &amp; tough refactors only</td></tr>
     </table>
     <div class="foot"><span>Sources:</span><a href="https://benchlm.ai" target="_blank" rel="noopener">BenchLM</a><span>·</span><a href="https://opencode.ai/docs/changelog" target="_blank" rel="noopener">OpenCode changelog</a></div>
+  </section>
+  <section class="insight signals" id="market">
+    <h3>Market &amp; Capital Signals <span class="tag">Q4 2026 · update quarterly</span></h3>
+    <ul>
+      <li><strong>AI VC Concentration:</strong> Jan–Sep 2026 startups raised $495.6B (~71% of global VC); OpenAI $122B (val $852B, Mar 2026), Anthropic Series H $65B (val $965B, May 2026). <span class="src"><a href="https://incrypted.com/en/the-ai-bill" target="_blank" rel="noopener">Incrypted</a>, 2026-12-24</span></li>
+      <li><strong>YC Top 100 (2026):</strong> 65/100 in AI/Dev tools (23), B2B software (22), Fintech/Insurance (20). <span class="src"><a href="https://techsauce.co/tech-and-biz/yc-top-100-companies-2026" target="_blank" rel="noopener">Techsauce</a> / <a href="https://www.ycombinator.com/top-companies" target="_blank" rel="noopener">Y Combinator</a>, 2026-12-18</span></li>
+      <li><strong>What Gets Funded:</strong> production vulnerability/fix, code review/org bottleneck, proprietary/post-training data (not generic wrappers). <span class="src"><a href="https://eu.36kr.com/en/p/4077579654812545" target="_blank" rel="noopener">36Kr</a>, 2026-11-20</span></li>
+    </ul>
   </section>
   <section id="s1"></section>
   <section id="s2"></section>
