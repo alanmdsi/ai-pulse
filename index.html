@@ -89,10 +89,11 @@ section:first-child h2{border-top:none;margin-top:14px;padding-top:4px}
 .insight{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
 .insight h3{font-size:0.9rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .insight .tag{font-size:0.64rem;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:2px 7px}
-.insight ul{list-style:none;display:flex;flex-direction:column;gap:6px}
-.insight li{font-size:0.8rem;color:#e5e7eb;line-height:1.45;padding-left:12px;position:relative}
-.insight li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
-.insight .rule{font-size:0.8rem;font-weight:700;color:#fca5a5;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.3);border-radius:8px;padding:6px 9px}
+.rtable{width:100%;border-collapse:collapse;font-size:0.76rem;line-height:1.4}
+.rtable th{text-align:left;font-size:0.64rem;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);padding:0 8px 4px 0;font-weight:800}
+.rtable td{padding:6px 8px 6px 0;border-top:1px solid var(--border);vertical-align:top;color:#e5e7eb}
+.rtable td:first-child{font-weight:800;white-space:nowrap;color:#facc15}
+.rtable td b{color:var(--accent);font-weight:700}
 .insight .foot{font-size:0.68rem;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .insight .foot a{color:#93c5fd;text-decoration:none}
 .insight .foot a:hover{text-decoration:underline}
@@ -121,21 +122,14 @@ footer{padding:20px var(--gap) 32px;text-align:center;color:var(--muted);font-si
 </div>
 <main>
   <section class="insight" id="routing">
-    <h3>Model Routing <span class="tag">verified 2026-12-31</span></h3>
-    <ul>
-      <li><strong>Routine edits</strong> → Free / Flash tier (fast, cheap, single-file patches)</li>
-      <li><strong>Multi-file refactors</strong> → high-tier reasoning model (planning, architecture, debugging)</li>
-    </ul>
+    <h3>Model Routing <span class="tag">Verified: 2026-12-31</span></h3>
+    <table class="rtable">
+      <tr><th>Tier</th><th>Models &amp; Price</th><th>Use For</th></tr>
+      <tr><td>Free / Best Value</td><td>DeepSeek V4.1 Flash (<b>1214 Free</b> / $0.30/1M)</td><td>Routine edits, single-file patches, scripts (~75% success, lowest cost)</td></tr>
+      <tr><td>Balanced Paid</td><td>Claude Sonnet 5.5 / Gemini 4 Neon (<b>$2–$3/1M</b>)</td><td>Daily multi-file dev, large context</td></tr>
+      <tr><td>Top Tier (Hard Bugs)</td><td>GPT-6.3 Astra / Claude Fable 5.2 (<b>$8–$40/1M</b>)</td><td>Complex architecture &amp; tough refactors only</td></tr>
+    </table>
     <div class="foot"><span>Sources:</span><a href="https://benchlm.ai" target="_blank" rel="noopener">BenchLM</a><span>·</span><a href="https://opencode.ai/docs/changelog" target="_blank" rel="noopener">OpenCode changelog</a></div>
-  </section>
-  <section class="insight" id="market">
-    <h3>Market Signals <span class="tag">2026</span></h3>
-    <ul>
-      <li>YC Top 100 (2026): AI/Dev tools 23 + Fintech 20 = 43 of 100 spots (Y Combinator).</li>
-      <li>Global AI VC share hit 79% of Q1 2026 venture dollars ($242B of $305B, Crunchbase), easing to 64% in Q3.</li>
-      <li>Bottleneck is verification, not generation: curated/verified data and eval quality gate agent products.</li>
-    </ul>
-    <div class="rule">Do Not Build: no generic LLM wrappers — ship proprietary data, verification, or workflow depth.</div>
   </section>
   <section id="s1"></section>
   <section id="s2"></section>
