@@ -86,6 +86,16 @@ section:first-child h2{border-top:none;margin-top:14px;padding-top:4px}
 .dl{color:#34d399;text-decoration:none;font-weight:700}
 .dl:hover{text-decoration:underline}
 .summary{color:#e5e7eb;font-size:0.88rem;line-height:1.5}
+.insight{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.insight h3{font-size:0.9rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.insight .tag{font-size:0.64rem;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:2px 7px}
+.insight ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.insight li{font-size:0.8rem;color:#e5e7eb;line-height:1.45;padding-left:12px;position:relative}
+.insight li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.insight .rule{font-size:0.8rem;font-weight:700;color:#fca5a5;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.3);border-radius:8px;padding:6px 9px}
+.insight .foot{font-size:0.68rem;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.insight .foot a{color:#93c5fd;text-decoration:none}
+.insight .foot a:hover{text-decoration:underline}
 .empty{padding:20px 8px;color:var(--muted);font-size:0.86rem}
 footer{padding:20px var(--gap) 32px;text-align:center;color:var(--muted);font-size:0.75rem;border-top:1px solid var(--border)}
 @media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
@@ -110,6 +120,23 @@ footer{padding:20px var(--gap) 32px;text-align:center;color:var(--muted);font-si
   <input class="search" id="q" type="search" placeholder="ค้นหาเครื่องมือ, CLI, MCP, ฟรี...">
 </div>
 <main>
+  <section class="insight" id="routing">
+    <h3>Model Routing <span class="tag">verified 2026-12-31</span></h3>
+    <ul>
+      <li><strong>Routine edits</strong> → Free / Flash tier (fast, cheap, single-file patches)</li>
+      <li><strong>Multi-file refactors</strong> → high-tier reasoning model (planning, architecture, debugging)</li>
+    </ul>
+    <div class="foot"><span>Sources:</span><a href="https://benchlm.ai" target="_blank" rel="noopener">BenchLM</a><span>·</span><a href="https://opencode.ai/docs/changelog" target="_blank" rel="noopener">OpenCode changelog</a></div>
+  </section>
+  <section class="insight" id="market">
+    <h3>Market Signals <span class="tag">2026</span></h3>
+    <ul>
+      <li>YC Top 100 (2026): AI/Dev tools 23 + Fintech 20 = 43 of 100 spots (Y Combinator).</li>
+      <li>Global AI VC share hit 79% of Q1 2026 venture dollars ($242B of $305B, Crunchbase), easing to 64% in Q3.</li>
+      <li>Bottleneck is verification, not generation: curated/verified data and eval quality gate agent products.</li>
+    </ul>
+    <div class="rule">Do Not Build: no generic LLM wrappers — ship proprietary data, verification, or workflow depth.</div>
+  </section>
   <section id="s1"></section>
   <section id="s2"></section>
   <section id="s3"></section>
