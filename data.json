@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:03:17.697461+07:00",
+  "generated_at": "2027-01-01T14:27:34.652694+07:00",
   "categories": {
     "Free AI CLI & Agents": [
       {
@@ -7,56 +7,56 @@
         "source": "GitHub",
         "url": "https://github.com/mattpocock/skills",
         "download_url": "https://github.com/mattpocock/skills/releases",
-        "score": "★ 362,775",
+        "score": "★ 363,857",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "Skills for Real Engineers. Straight from my .agents directory. [MIT]"
+        "summary_th": "เก็บสกิลวิศวกรจริงไว้ใน .agents directory ใช้ฟรี MIT แก้ปัญหา Agent ทำงานมั่วไม่มีมาตรฐาน"
       },
       {
         "title": "obra/superpowers",
         "source": "GitHub",
         "url": "https://github.com/obra/superpowers",
         "download_url": "https://github.com/obra/superpowers/releases",
-        "score": "★ 346,294",
+        "score": "★ 346,661",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "An agentic skills framework & software development methodology that works. [MIT]"
+        "summary_th": "เฟรมเวิร์กสกิลและระเบียบวิธีพัฒนา Agent ที่ใช้ได้จริง ฟรี MIT แก้ปัญหา Agent ขาดวินัยและทำงานไม่เป็นระบบ"
       },
       {
         "title": "affaan-m/ECC",
         "source": "GitHub",
         "url": "https://github.com/affaan-m/ECC",
         "download_url": "https://github.com/affaan-m/ECC/releases",
-        "score": "★ 332,372",
+        "score": "★ 332,812",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. [MIT]"
+        "summary_th": "ระบบเพิ่มประสิทธิภาพ Agent harness ครบทั้ง skills, memory, security รองรับหลาย CLI ฟรี MIT แก้ปัญหา Agent เปลือง Token และไร้ความจำ"
       },
       {
         "title": "NousResearch/hermes-agent",
         "source": "GitHub",
         "url": "https://github.com/NousResearch/hermes-agent",
         "download_url": "https://github.com/NousResearch/hermes-agent/releases",
-        "score": "★ 278,392",
+        "score": "★ 278,626",
         "badges": [],
-        "summary_th": "The agent that grows with you"
+        "summary_th": "Agent ที่โตไปพร้อมคุณ แก้ปัญหา Agent จำกัดความสามารถและไม่พัฒนาตามงานที่ยากขึ้น"
       },
       {
         "title": "anomalyco/opencode",
         "source": "GitHub",
         "url": "https://github.com/anomalyco/opencode",
         "download_url": "https://github.com/anomalyco/opencode/releases",
-        "score": "★ 238,105",
+        "score": "★ 238,415",
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "The open source coding agent. [MIT]"
+        "summary_th": "Coding Agent โอเพนซอร์สแบบ MIT แก้ปัญหาต้องพึ่งเครื่องมือปิดและจ่ายแพง"
       }
     ],
     "MCP, Skills & Workflows": [
@@ -65,36 +65,36 @@
         "source": "GitHub",
         "url": "https://github.com/punkpeye/awesome-mcp-servers",
         "download_url": "https://github.com/punkpeye/awesome-mcp-servers/releases",
-        "score": "★ 99,777",
+        "score": "★ 99,798",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "A collection of MCP servers. [MIT]"
+        "summary_th": "รวม MCP servers ไว้ที่เดียว ฟรี MIT แก้ปัญหาเสียเวลาหา MCP ที่ใช้ได้จริง"
       },
       {
         "title": "koala73/worldmonitor",
         "source": "GitHub",
         "url": "https://github.com/koala73/worldmonitor",
         "download_url": "https://github.com/koala73/worldmonitor/releases",
-        "score": "★ 96,604",
+        "score": "★ 96,684",
         "badges": [
           "FREE/OSS",
           "MCP/AGENT"
         ],
-        "summary_th": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. [AGPL-3.0]"
+        "summary_th": "แดชบอร์ดข่าวกรองโลกรีลไทม์พร้อม REST API และ MCP server ฟรี AGPL แก้ปัญหาข้อมูลภูมิรัฐศาสตร์กระจัดกระจาย"
       },
       {
         "title": "modelcontextprotocol/servers",
         "source": "GitHub",
         "url": "https://github.com/modelcontextprotocol/servers",
         "download_url": "https://github.com/modelcontextprotocol/servers/releases",
-        "score": "★ 93,333",
+        "score": "★ 93,350",
         "badges": [
           "MCP/AGENT",
           "TOKEN SAVER"
         ],
-        "summary_th": "Model Context Protocol Reference Servers"
+        "summary_th": "MCP Reference Servers ทางการ แก้ปัญหาเริ่มต้นสร้าง MCP server ไม่มีตัวอย่างอ้างอิง"
       }
     ],
     "Token Saver & Free APIs": [
@@ -103,32 +103,32 @@
         "source": "GitHub",
         "url": "https://github.com/earendil-works/pi",
         "download_url": "https://github.com/earendil-works/pi/releases",
-        "score": "★ 130,790",
+        "score": "★ 130,958",
         "badges": [
           "FREE/OSS",
           "CLI"
         ],
-        "summary_th": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI [MIT]"
+        "summary_th": "ชุดเครื่องมือ Agent รวม unified LLM API, TUI และ coding CLI ฟรี MIT แก้ปัญหาต้องต่อ API หลายเจ้าและประหยัด Token"
       },
       {
         "title": "BerriAI/litellm",
         "source": "GitHub",
         "url": "https://github.com/BerriAI/litellm",
         "download_url": "https://github.com/BerriAI/litellm/releases",
-        "score": "★ 66,456",
+        "score": "★ 66,490",
         "badges": [],
-        "summary_th": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,"
+        "summary_th": "AI Gateway เร็วที่สุด เรียก 100+ LLM API ในรูปแบบเดียว พร้อมติดตามค่าใช้จ่าย แก้ปัญหาสลับผู้ให้บริการยุ่งยากและคุมต้นทุนไม่ได้"
       },
       {
         "title": "QuantumNous/new-api",
         "source": "GitHub",
         "url": "https://github.com/QuantumNous/new-api",
         "download_url": "https://github.com/QuantumNous/new-api/releases",
-        "score": "★ 54,471",
+        "score": "★ 54,503",
         "badges": [
           "FREE/OSS"
         ],
-        "summary_th": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting. [AGPL-3.0]"
+        "summary_th": "Self-hosted LLM gateway รองรับ OpenAI/Claude/Gemini routing และคิดต้นทุน แก้ปัญหาควบคุมการเข้าถึงและค่าใช้จ่ายเอง"
       },
       {
         "title": "Prime Intellect: INTELLECT-4 [FREE]",
@@ -139,7 +139,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic wo"
+        "summary_th": "โมเดล 284B MoE ฟรี context 1M Token เหมาะกับงาน Agent ระยะยาว แก้ปัญหา Token แพงและ context สั้น"
       },
       {
         "title": "Particle AI: Particle-1 [FREE]",
@@ -151,7 +151,7 @@
           "TOKEN SAVER",
           "RELEASE"
         ],
-        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as t"
+        "summary_th": "โมเดล coding Agent ประหยัด Token จาก Particle AI ฟรี context 1M แก้ปัญหางาน software engineering เปลือง Token"
       },
       {
         "title": "Z.ai: GLM Latest [FREE]",
@@ -162,7 +162,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — This model always redirects to the latest GLM model from Z.ai."
+        "summary_th": "ชี้ไปโมเดล GLM ล่าสุดอัตโนมัติ ฟรี context 1M แก้ปัญหาไม่ต้องตามอัปเดตโมเดลเอง"
       },
       {
         "title": "Z.ai: GLM 5.3 [FREE]",
@@ -173,7 +173,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "Context 1,048,576 tokens ($0.00/1M) — GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with"
+        "summary_th": "โมเดล reasoning ขนาดใหญ่สำหรับ software engineering และงาน Agent ระยะยาว ฟรี context 1M แก้ปัญหางานซับซ้อนที่โมเดลเล็กทำไม่ได้"
       },
       {
         "title": "NVIDIA: Nemotron 3.5 Super VL [FREE]",
@@ -184,7 +184,7 @@
           "FREE/OSS",
           "TOKEN SAVER"
         ],
-        "summary_th": "Context 1,000,000 tokens ($0.00/1M) — NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, do"
+        "summary_th": "โมเดล multimodal MoE โอเพนจาก NVIDIA ฟรี context 1M แก้ปัญหาต้องจ่ายแพงเพื่อประมวลผลภาพและข้อความ"
       }
     ],
     "Trends, Releases & Niches": [
@@ -198,7 +198,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release v2.7.0: Highlights - Call OpenCode from Code Mode: Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\"), controlled by the new opencodeapi permission. (#76688, #76081, #77067, #7"
+        "summary_th": "เปิดให้ script เรียก OpenCode API ผ่าน fetch พร้อม permission ใหม่ แก้ปัญหาต้องสลับเครื่องมือและคุมสิทธิ์ไม่ละเอียด"
       },
       {
         "title": "codex rust-v0.180.0",
@@ -211,19 +211,19 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release rust-v0.180.0: New Features - Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) - Control service tier, appro"
+        "summary_th": "ตั้ง reasoning effort ด้วย --effort และรองรับ --verbosity, --reasoning-summary ใน Local run แก้ปัญหาคุมความละเอียดการคิดและประหยัด Token"
       },
       {
-        "title": "qwen-code sdk-typescript-v0.1.66",
+        "title": "qwen-code v0.36.0",
         "source": "CLI Release",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
-        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
-        "score": "sdk-typescript-v0.1.66",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+        "download_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+        "score": "v0.36.0",
         "badges": [
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release sdk-typescript-v0.1.66: Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same branch/ref as SDK) --- Bundled CLI Version This SDK release bundles CLI version: 0.35.0"
+        "summary_th": "แสดงสถานะ \"Waiting for workspace access\" พร้อมเวลาเมื่อ tool ติด workspace mount แก้ปัญหางานค้างโดยไม่รู้สาเหตุ"
       },
       {
         "title": "goose v1.64.0",
@@ -235,7 +235,7 @@
           "CLI",
           "RELEASE"
         ],
-        "summary_th": "Release v1.64.0: ✨ Features - Pass the tool result and the error to PostToolUse hooks #13624 - One provider list backed by the models.dev catalog #14122 🐛 Bug Fixes - Deepseek: send thinking disabled when thinking is off"
+        "summary_th": "ส่ง tool result และ error เข้า PostToolUse hooks พร้อม provider list จาก models.dev แก้ปัญหา debug Agent ยากและรายชื่อ provider ไม่ตรง"
       }
     ]
   }
